@@ -372,7 +372,10 @@ function robeParts(c) {
   const tiger = R.pattern === 'tiger' ? F(`M -20,-90 L -14,-90 L -18,${H + 4} Z M -4,-90 L 2,-90 L -2,${H + 4} Z M 12,-90 L 18,-90 L 14,${H + 4} Z M 26,-90 L 31,-90 L 29,${H + 4} Z`, '#2a1a10', 'style="stroke:none"') : '';
   const skirtUp = F('M -23,-162 L 23,-162 C 25,-132 27,-108 29,-84 L -27,-84 C -25,-108 -24,-132 -23,-162 Z', R.bottom)
     + LN('M 20,-152 L 26,-86', '#1f0e07', 1.2, 'style="opacity:.6"');
+  let scales = '';
+  if (c.carve !== false) for (let y = -80, r = 0; y < H - 16; y += 11, r++) for (let x = -26 + (r % 2) * 6; x < 30; x += 12) scales += `M ${x},${y} q 6,7 12,0 `;   // 鱼鳞刻线
   const hem = F(`M -28,-92 L 30,-92 C 32,-62 35,-36 37,${H} L -33,${H} C -32,-36 -30,-62 -28,-92 Z ${holes}`, R.bottom)
+    + (scales ? LN(scales, '#fbecc4', 1.1, 'style="opacity:.45"') : '')
     + tiger + F(`M -32.6,${H - 9} L 36.6,${H - 9} L 37,${H} L -33,${H} Z`, R.trim, 'style="stroke-width:1.4"')
     + LN(`M 26,-90 L 32,${H - 10}`, '#1f0e07', 1.2, 'style="opacity:.6"');
 
@@ -383,6 +386,11 @@ function robeParts(c) {
     F('M -10,-239 L 7,-242 L 11,-236 L -5,-232 Z', '#f6ead0', 'style="stroke-width:1.2"'),            // 护领
     LN('M -4,-236 C 2,-224 8,-212 17,-202', R.trim, 3.2),                                                // 交领
   ];
+  // 镂空刻花（皮影的味道）：透光的钱纹、刻线。carve:false 可关
+  const LIGHT = '#fbecc4', CARVE = 'style="fill-opacity:.62;stroke:#1f0e07;stroke-width:1"';
+  const coin = (x, y, r) => F(circ(x, y, r), LIGHT, CARVE) + F(`M ${x - r * .38},${y - r * .38} L ${x + r * .38},${y - r * .38} L ${x + r * .38},${y + r * .38} L ${x - r * .38},${y + r * .38} Z`, R.top, 'style="stroke:#1f0e07;stroke-width:.8"');
+  if (c.carve !== false && R.pattern !== 'buzi') top.push(coin(4, -214, 5.2), coin(6, -192, 5.2), coin(-14, -204, 4.4));
+  if (c.carve !== false) top.push(LN('M -16,-170 C -6,-174 8,-174 20,-168', LIGHT, 1.6, 'style="opacity:.7"'));
   if (R.pattern === 'buzi') top.push(F('M -14,-212 L 12,-212 L 12,-184 L -14,-184 Z ' + tuanhua(-1, -198, 9, 6), '#e9b232', 'style="stroke-width:1.4"'));   // 补子
   if (R.belt === 'yudai') top.push(F('M -28,-170 L 34,-176 L 36,-162 L -26,-156 Z', '#e9b232', 'style="stroke-width:1.6"'), F(dots(-18, -162.5, 28, -167.5, 6, 2.3), '#c8281f', 'style="stroke-width:.8"'));
   if (R.belt === 'sash') top.push(F('M -23,-163 L 24,-163 L 24,-155 L -23,-155 Z', R.trim, 'style="stroke-width:1.4"'));
@@ -393,9 +401,10 @@ function robeParts(c) {
   const narrow = c.sleeveStyle === 'narrow';
   const upper = narrow ? F('M -8,-234 C 3,-239 13,-234 12,-222 L 11,-176 C 11,-168 -6,-168 -7,-176 Z', R.top)
     : F('M -10,-234 C 4,-240 17,-234 16,-220 L 16,-176 C 16,-166 -8,-166 -10,-176 Z', R.top);
-  const fore = narrow ? F('M -7,-178 C -7,-170 11,-170 11,-178 L 11,-130 L -6,-130 Z', R.top) + F('M -8,-134 L 13,-134 L 14,-123 L -8,-123 Z', R.trim, 'style="stroke-width:1.4"')
+  const carveSl = c.carve !== false ? LN('M -8,-160 L 15,-160 M -8,-152 L 15,-152', '#fbecc4', 1.3, 'style="opacity:.6"') : '';
+  const fore = carveSl + (narrow ? F('M -7,-178 C -7,-170 11,-170 11,-178 L 11,-130 L -6,-130 Z', R.top) + F('M -8,-134 L 13,-134 L 14,-123 L -8,-123 Z', R.trim, 'style="stroke-width:1.4"')
     : F('M -10,-178 C -10,-168 16,-168 16,-178 L 18,-128 L -12,-128 Z', R.top)
-    + F('M -12,-133 L 18,-133 L 18,-123 L -12,-123 Z', c.sleeve ? '#f6ead0' : R.trim, 'style="stroke-width:1.4"');
+    + F('M -12,-133 L 18,-133 L 18,-123 L -12,-123 Z', c.sleeve ? '#f6ead0' : R.trim, 'style="stroke-width:1.4"'));
   const sleeveShape = L => F(`M -12,-128 L 18,-128 C 20,-110 22,${-128 + L * .6} 20,${-128 + L} C 8,${-128 + L + 7} -4,${-128 + L + 4} -14,${-128 + L - 2} C -15,${-128 + L * .5} -13,-112 -12,-128 Z`, c.sleeve, 'style="fill-opacity:.82;stroke-width:1.4"')
     + LN(`M 2,-124 C 4,${-128 + L * .4} 3,${-128 + L * .7} 2,${-128 + L}`, '#7a6a50', 1, 'style="opacity:.5"');
   return { hs, thigh, shin, shoe, skirtUp, hem, top, upper, fore, sleeveShape };
