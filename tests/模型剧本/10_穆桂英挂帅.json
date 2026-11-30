@@ -1,0 +1,190 @@
+{
+ "title": "穆桂英挂帅",
+ "sub": "挂帅出征",
+ "scene": "厅堂",
+ "cast": {
+  "guiying": {
+   "role": "老旦",
+   "name": "穆桂英",
+   "head": "老旦髻",
+   "robe": {
+    "top": "#4a3728",
+    "bottom": "#4a3728"
+   }
+  },
+  "hong": {
+   "role": "武生",
+   "name": "杨文广",
+   "robe": {
+    "top": "#c0392b",
+    "bottom": "#2c3e50"
+   }
+  },
+  "longtao": {
+   "role": "龙套",
+   "name": "众将",
+   "robe": {
+    "top": "#555555",
+    "bottom": "#555555"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "旁白",
+   "text": "大宋年间，杨家退隐。年过半百的穆桂英闲居府中。"
+  },
+  {
+   "who": "guiying",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "guiying",
+   "do": "坐",
+   "at": "右椅"
+  },
+  {
+   "who": "guiying",
+   "do": "做针线",
+   "sec": 2
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "hong",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "hong",
+   "do": "说",
+   "text": "母亲！朝廷又下旨，命我杨家出征！",
+   "mood": "急"
+  },
+  {
+   "who": "guiying",
+   "do": "惊"
+  },
+  {
+   "who": "guiying",
+   "do": "起身"
+  },
+  {
+   "who": "guiying",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "guiying",
+   "do": "说",
+   "text": "昏君无道，忠良寒心，不去！",
+   "mood": "怒"
+  },
+  {
+   "who": "hong",
+   "do": "跪",
+   "to": "guiying"
+  },
+  {
+   "who": "hong",
+   "do": "捧",
+   "what": "书信"
+  },
+  {
+   "who": "hong",
+   "do": "说",
+   "text": "边关告急，番兵犯境，百姓遭殃啊！",
+   "mood": "悲"
+  },
+  {
+   "who": "guiying",
+   "do": "转身"
+  },
+  {
+   "who": "guiying",
+   "do": "停",
+   "sec": 1.5
+  },
+  {
+   "who": "guiying",
+   "do": "唱",
+   "text": "听一言来心如焚，怎忍苍生受刀兵！",
+   "mood": "悲"
+  },
+  {
+   "who": "guiying",
+   "do": "扶",
+   "to": "hong"
+  },
+  {
+   "who": "guiying",
+   "do": "接",
+   "what": "书信"
+  },
+  {
+   "who": "guiying",
+   "do": "举",
+   "what": "书信"
+  },
+  {
+   "who": "guiying",
+   "do": "说",
+   "text": "传我将令，擂鼓聚将！",
+   "mood": "急"
+  },
+  {
+   "who": "hong",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "guiying",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "do": "换场",
+   "scene": "营帐",
+   "text": "校场点兵"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "longtao",
+   "do": "站班"
+  },
+  {
+   "who": "guiying",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "guiying",
+   "do": "亮相",
+   "name": "穆桂英挂帅"
+  },
+  {
+   "who": "guiying",
+   "do": "唱",
+   "text": "五十三岁再挂帅，不扫狼烟誓不还！",
+   "mood": "喜"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  {
+   "who": "guiying",
+   "do": "下场",
+   "to": "左"
+  }
+ ]
+}

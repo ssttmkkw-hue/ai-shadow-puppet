@@ -1,0 +1,263 @@
+{
+ "title": "三顾茅庐",
+ "sub": "隆中对",
+ "scene": "院门",
+ "cast": {
+  "liubei": {
+   "role": "老生",
+   "name": "刘备",
+   "head": "纶巾",
+   "beard": {
+    "kind": "san",
+    "color": "#2a2a2a"
+   },
+   "prop": "扇"
+  },
+  "guanyu": {
+   "role": "红生",
+   "name": "关羽",
+   "head": "绿巾",
+   "beard": {
+    "kind": "man",
+    "color": "#2a2a2a"
+   },
+   "prop": "青龙偃月刀"
+  },
+  "zhangfei": {
+   "role": "净",
+   "name": "张飞",
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   },
+   "prop": "鞭"
+  },
+  "kongming": {
+   "role": "老生",
+   "name": "诸葛亮",
+   "head": "八卦巾",
+   "prop": "羽扇"
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "guanyu",
+    "do": "上场",
+    "to": "左",
+    "from": "left"
+   },
+   {
+    "who": "zhangfei",
+    "do": "上场",
+    "to": "右外",
+    "from": "right"
+   }
+  ],
+  {
+   "do": "旁白",
+   "text": "刘关张三人三顾茅庐，再访隆中。"
+  },
+  {
+   "who": "liubei",
+   "do": "走",
+   "to": "门口"
+  },
+  {
+   "who": "liubei",
+   "do": "开门"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "先生可在家中？备特来拜谒。",
+   "mood": "平"
+  },
+  {
+   "who": "kongming",
+   "do": "偷看",
+   "from": "右"
+  },
+  {
+   "do": "旁白",
+   "text": "童子答曰：先生正在草堂午睡。"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "既如此，切勿惊扰。我在此恭候。",
+   "mood": "平"
+  },
+  {
+   "who": "liubei",
+   "do": "跪"
+  },
+  [
+   {
+    "who": "guanyu",
+    "do": "停",
+    "sec": 2
+   },
+   {
+    "who": "zhangfei",
+    "do": "怒"
+   }
+  ],
+  {
+   "who": "zhangfei",
+   "do": "说",
+   "text": "这村夫好大架子！待我放把火烧他出来！",
+   "mood": "怒"
+  },
+  {
+   "who": "guanyu",
+   "do": "摆手",
+   "to": "zhangfei"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "三弟休得无礼！大哥诚心求贤，不可造次。",
+   "mood": "急"
+  },
+  {
+   "who": "zhangfei",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "zhangfei",
+   "do": "摇头"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "停",
+    "sec": 3
+   },
+   {
+    "who": "kongming",
+    "do": "起身"
+   }
+  ],
+  {
+   "who": "kongming",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "kongming",
+   "do": "捋髯"
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "大梦谁先觉，平生我自知。",
+   "mood": "平"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "草堂春睡足，窗外日迟迟。",
+   "mood": "喜"
+  },
+  {
+   "who": "kongming",
+   "do": "走",
+   "to": "门口"
+  },
+  {
+   "who": "liubei",
+   "do": "起身"
+  },
+  {
+   "who": "liubei",
+   "do": "作揖",
+   "to": "kongming"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "汉室末胄刘备，恳请先生出山相助！",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "作揖",
+   "to": "liubei"
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "亮一介村夫，蒙将军三顾之恩。",
+   "mood": "平"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "愿效犬马之劳，共图天下三分！",
+   "mood": "喜"
+  },
+  {
+   "who": "liubei",
+   "do": "笑"
+  },
+  {
+   "who": "guanyu",
+   "do": "点头"
+  },
+  {
+   "who": "zhangfei",
+   "do": "擦汗"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "亮相",
+    "name": "三顾茅庐"
+   },
+   {
+    "who": "kongming",
+    "do": "亮相",
+    "delay": 0.2
+   }
+  ],
+  [
+   {
+    "who": "zhangfei",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "guanyu",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "liubei",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "kongming",
+    "do": "下场",
+    "to": "右"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

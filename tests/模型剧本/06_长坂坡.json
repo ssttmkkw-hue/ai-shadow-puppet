@@ -1,0 +1,242 @@
+{
+ "title": "长坂坡",
+ "sub": "单骑救主",
+ "scene": "城楼",
+ "cast": {
+  "zhaoyun": {
+   "role": "武生",
+   "name": "赵云",
+   "head": "武生巾",
+   "prop": "剑",
+   "beard": null,
+   "robe": {
+    "top": "#f0f0f0",
+    "bottom": "#f0f0f0"
+   }
+  },
+  "liubei": {
+   "role": "老生",
+   "name": "刘备",
+   "head": "夫子盔",
+   "beard": {
+    "kind": "san",
+    "color": "#2a2a2a"
+   },
+   "robe": {
+    "top": "#8b6914",
+    "bottom": "#8b6914"
+   }
+  },
+  "caobing": {
+   "role": "龙套",
+   "name": "曹兵",
+   "beard": null,
+   "robe": {
+    "top": "#333333",
+    "bottom": "#333333"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "do": "旁白",
+   "text": "长坂坡前，曹军漫山遍野。赵云怀抱幼主，匹马单枪，杀入重围。"
+  },
+  {
+   "who": "caobing",
+   "do": "站班"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "骑马",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "勒马"
+  },
+  {
+   "who": "caobing",
+   "do": "对打",
+   "to": "zhaoyun",
+   "n": 3
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "收势"
+  },
+  {
+   "who": "caobing",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "唱",
+   "text": "血染征袍透甲红，当阳谁敢与争锋！",
+   "mood": "急"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "唱",
+   "text": "古来冲阵扶危主，只有常山赵子龙！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "骑马",
+   "to": "左",
+   "from": "中"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "caobing",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "do": "换场",
+   "scene": "营帐",
+   "text": "刘备营中"
+  },
+  {
+   "who": "liubei",
+   "do": "上场",
+   "to": "左",
+   "from": "左"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "上场",
+   "to": "右",
+   "from": "右"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "走",
+   "to": "右中"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "跪"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "说",
+   "text": "主公！云万死救出小主人在此！",
+   "to": "liubei",
+   "mood": "急"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "捧",
+   "what": "婴儿"
+  },
+  {
+   "who": "liubei",
+   "do": "走",
+   "to": "左中"
+  },
+  {
+   "who": "liubei",
+   "do": "接",
+   "what": "婴儿"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "为你这孺子，几损我一员大将！",
+   "mood": "怒"
+  },
+  {
+   "who": "liubei",
+   "do": "丢",
+   "what": "婴儿"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "惊"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "起身"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "拾",
+   "what": "婴儿"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "哭"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "说",
+   "text": "云虽肝脑涂地，不能报也！",
+   "to": "liubei",
+   "mood": "悲"
+  },
+  {
+   "who": "liubei",
+   "do": "走",
+   "to": "zhaoyun"
+  },
+  {
+   "who": "liubei",
+   "do": "扶",
+   "to": "zhaoyun"
+  },
+  {
+   "who": "liubei",
+   "do": "走",
+   "to": "左中"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "子龙一身是胆，真将军也！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "亮相",
+   "name": "单骑救主"
+  },
+  {
+   "who": "liubei",
+   "do": "亮相"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  {
+   "who": "zhaoyun",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "liubei",
+   "do": "下场",
+   "to": "左"
+  }
+ ]
+}

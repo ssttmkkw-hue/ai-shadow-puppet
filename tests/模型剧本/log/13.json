@@ -1,0 +1,41 @@
+{
+ "id": "13",
+ "story": {
+  "title": "林冲夜奔",
+  "story": "林冲被高俅陷害，风雪夜里杀了仇人，独自奔逃投奔梁山。一路上他悲愤交加，边走边唱，最后望见梁山方向，提枪而去。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 12373,
+   "usage": {
+    "completion_tokens": 574,
+    "prompt_tokens": 3165,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 3165
+    },
+    "total_tokens": 3739
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 88.31631578947375,
+    "warnings": [
+     "林冲 没有髯口，\"捋髯\"只做手势"
+    ]
+   },
+   "reply": "{\"title\":\"林冲夜奔\",\"sub\":\"雪夜投山\",\"scene\":\"院门\",\"cast\":{\"linchong\":{\"role\":\"武生\",\"name\":\"林冲\",\"head\":\"扎巾\",\"prop\":\"马鞭\",\"beard\":null,\"robe\":{\"top\":\"#2a3a4a\",\"bottom\":\"#1a1a2a\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"八十万禁军教头林冲，遭高俅陷害，风雪夜手刃仇人，仓皇出逃。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"linchong\",\"do\":\"上场\",\"from\":\"右\",\"to\":\"中\"},{\"who\":\"linchong\",\"do\":\"停\",\"sec\":1.5},{\"who\":\"linchong\",\"do\":\"张望\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"可恨高俅老贼，害得我家破人亡！\",\"mood\":\"怒\"},{\"who\":\"linchong\",\"do\":\"怒\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"风雪漫天透骨寒，英雄末路泪不干。\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"满腔热血化冰雪，一腔冤屈诉苍天！\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"摇头\"},{\"who\":\"linchong\",\"do\":\"擦汗\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"天地之大，竟无我林冲容身之处！\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"哭\"},{\"who\":\"linchong\",\"do\":\"停\",\"sec\":1},{\"who\":\"linchong\",\"do\":\"起身\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"罢！唯有梁山泊，可安此身。\",\"mood\":\"急\"},{\"who\":\"linchong\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"linchong\",\"do\":\"惊\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"看那前方云雾之中，莫非就是水泊梁山？\",\"mood\":\"喜\"},{\"who\":\"linchong\",\"do\":\"捋髯\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"提枪直奔梁山去，誓扫奸佞报深仇！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"linchong\",\"do\":\"亮相\",\"name\":\"夜奔梁山\"},{\"who\":\"linchong\",\"do\":\"骑马\",\"to\":\"左\",\"from\":\"左中\"},{\"who\":\"linchong\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "bestRound": 1,
+ "final": {
+  "ok": true,
+  "dur": 88.31631578947375,
+  "warnings": [
+   "林冲 没有髯口，\"捋髯\"只做手势"
+  ]
+ },
+ "pass": true
+}

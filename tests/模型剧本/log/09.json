@@ -1,0 +1,55 @@
+{
+ "id": "09",
+ "story": {
+  "title": "拷红",
+  "story": "崔夫人发现女儿莺莺与张生私会，叫来丫鬟红娘拷问。红娘不慌不忙，反过来数落老夫人言而无信，老夫人无言以对，只好答应婚事。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 19498,
+   "usage": {
+    "completion_tokens": 830,
+    "prompt_tokens": 3166,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 3166
+    },
+    "total_tokens": 3996
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected property name or '}' in JSON at position 376 (line 1 column 377)；出错位置附近：…ind\":\"急急风\"},{\"who\":\"furen\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"左\"},{⟦这里⟧who:\"furen\",\"do\":\"坐\",\"at\":\"左椅\"…"
+   },
+   "reply": "{\"title\":\"西厢记\",\"sub\":\"拷红\",\"scene\":\"厅堂\",\"cast\":{\"furen\":{\"role\":\"老旦\",\"name\":\"崔夫人\",\"head\":\"老旦髻\",\"prop\":\"拐杖\"},\"hongniang\":{\"role\":\"花旦\",\"name\":\"红娘\"},\"yingying\":{\"role\":\"闺门旦\",\"name\":\"崔莺莺\",\"head\":\"发髻\"},\"zhangsheng\":{\"role\":\"小生\",\"name\":\"张生\",\"head\":\"文生巾\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"崔夫人察觉女儿莺莺与张生月下私会，怒不可遏。\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"furen\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"左\"},{who:\"furen\",\"do\":\"坐\",\"at\":\"左椅\"},{who:\"furen\",\"do\":\"怒\"},{who:\"furen\",\"do\":\"说\",\"text\":\"红娘！与我滚出来！\",\"mood\":\"怒\"},{who:\"hongniang\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{who:\"hongniang\",\"do\":\"跪\",\"to\":\"furen\"},{who:\"furen\",\"do\":\"说\",\"text\":\"你引小姐夜奔西厢，该当何罪！\",\"to\":\"hongniang\",\"mood\":\"怒\"},{who:\"hongniang\",\"do\":\"起身\"},{who:\"hongniang\",\"do\":\"说\",\"text\":\"夫人息怒，听红娘一言。\",\"mood\":\"平\"},{who:\"hongniang\",\"do\":\"说\",\"text\":\"当日孙飞虎围寺，夫人亲口许婚。\",\"to\":\"furen\"},{who:\"hongniang\",\"do\":\"指\",\"to\":\"furen\"},{who:\"hongniang\",\"do\":\"唱\",\"text\":\"贼退之后您赖了婚，逼得张生病缠身！\",\"to\":\"furen\",\"mood\":\"急\"},{who:\"hongniang\",\"do\":\"唱\",\"text\":\"非是红娘敢大胆，皆因夫人失信在先！\",\"to\":\"furen\",\"mood\":\"怒\"},{who:\"furen\",\"do\":\"惊\"},{who:\"furen\",\"do\":\"摇头\"},{who:\"furen\",\"do\":\"说\",\"text\":\"这……这……\",\"mood\":\"悲\"},{who:\"furen\",\"do\":\"捋髯\"},{who:\"furen\",\"do\":\"说\",\"text\":\"罢了罢了！依你便是。\",\"mood\":\"平\"},{who:\"hongniang\",\"do\":\"笑\"},[{who:\"yingying\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{who:\"zhangsheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"}],[{who:\"yingying\",\"do\":\"害羞\"},{who:\"zhangsheng\",\"do\":\"作揖\",\"to\":\"furen\"}],{who:\"furen\",\"do\":\"摆手\",\"to\":\"zhangsheng\"},{who:\"furen\",\"do\":\"说\",\"text\":\"明日备下聘礼，择日成亲吧。\",\"mood\":\"平\"},[{who:\"zhangsheng\",\"do\":\"跪\",\"to\":\"furen\"},{who:\"yingying\",\"do\":\"跪\",\"to\":\"furen\"}],[{who:\"zhangsheng\",\"do\":\"说\",\"text\":\"多谢岳母大人！\",\"mood\":\"喜\"},{who:\"yingying\",\"do\":\"说\",\"text\":\"多谢母亲成全。\",\"mood\":\"喜\"}],{who:\"hongniang\",\"do\":\"扶\",\"to\":\"yingying\"},{who:\"hongniang\",\"do\":\"亮相\",\"name\":\"拷红\"},{do\":\"锣鼓\",\"kind\":\"收头\"},[{who:\"furen\",\"do\":\"下场\",\"to\":\"左\"},{who:\"yingying\",\"do\":\"下场\",\"to\":\"右\"},{who:\"zhangsheng\",\"do\":\"下场\",\"to\":\"左\"},{who:\"hongniang\",\"do\":\"下场\",\"to\":\"右\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 15733,
+   "usage": {
+    "completion_tokens": 794,
+    "prompt_tokens": 4099,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 4099
+    },
+    "total_tokens": 4893
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 96.59499242424246,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"西厢记\",\"sub\":\"拷红\",\"scene\":\"厅堂\",\"cast\":{\"furen\":{\"role\":\"老旦\",\"name\":\"崔夫人\",\"head\":\"老旦髻\",\"prop\":\"拐杖\"},\"hongniang\":{\"role\":\"花旦\",\"name\":\"红娘\"},\"yingying\":{\"role\":\"闺门旦\",\"name\":\"崔莺莺\",\"head\":\"发髻\"},\"zhangsheng\":{\"role\":\"小生\",\"name\":\"张生\",\"head\":\"文生巾\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"崔夫人察觉女儿莺莺与张生月下私会，怒不可遏。\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"furen\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"左\"},{\"who\":\"furen\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"furen\",\"do\":\"怒\"},{\"who\":\"furen\",\"do\":\"说\",\"text\":\"红娘！与我滚出来！\",\"mood\":\"怒\"},{\"who\":\"hongniang\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"hongniang\",\"do\":\"跪\",\"to\":\"furen\"},{\"who\":\"furen\",\"do\":\"说\",\"text\":\"你引小姐夜奔西厢，该当何罪！\",\"to\":\"hongniang\",\"mood\":\"怒\"},{\"who\":\"hongniang\",\"do\":\"起身\"},{\"who\":\"hongniang\",\"do\":\"说\",\"text\":\"夫人息怒，听红娘一言。\",\"mood\":\"平\"},{\"who\":\"hongniang\",\"do\":\"说\",\"text\":\"当日孙飞虎围寺，夫人亲口许婚。\",\"to\":\"furen\"},{\"who\":\"hongniang\",\"do\":\"指\",\"to\":\"furen\"},{\"who\":\"hongniang\",\"do\":\"唱\",\"text\":\"贼退之后您赖了婚，逼得张生病缠身！\",\"to\":\"furen\",\"mood\":\"急\"},{\"who\":\"hongniang\",\"do\":\"唱\",\"text\":\"非是红娘敢大胆，皆因夫人失信在先！\",\"to\":\"furen\",\"mood\":\"怒\"},{\"who\":\"furen\",\"do\":\"惊\"},{\"who\":\"furen\",\"do\":\"摇头\"},{\"who\":\"furen\",\"do\":\"说\",\"text\":\"这……这……\",\"mood\":\"悲\"},{\"who\":\"furen\",\"do\":\"说\",\"text\":\"罢了罢了！依你便是。\",\"mood\":\"平\"},{\"who\":\"hongniang\",\"do\":\"笑\"},[{\"who\":\"yingying\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"zhangsheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"}],[{\"who\":\"yingying\",\"do\":\"害羞\"},{\"who\":\"zhangsheng\",\"do\":\"作揖\",\"to\":\"furen\"}],{\"who\":\"furen\",\"do\":\"摆手\",\"to\":\"zhangsheng\"},{\"who\":\"furen\",\"do\":\"说\",\"text\":\"明日备下聘礼，择日成亲吧。\",\"mood\":\"平\"},[{\"who\":\"zhangsheng\",\"do\":\"跪\",\"to\":\"furen\"},{\"who\":\"yingying\",\"do\":\"跪\",\"to\":\"furen\"}],[{\"who\":\"zhangsheng\",\"do\":\"说\",\"text\":\"多谢岳母大人！\",\"mood\":\"喜\"},{\"who\":\"yingying\",\"do\":\"说\",\"text\":\"多谢母亲成全。\",\"mood\":\"喜\"}],{\"who\":\"hongniang\",\"do\":\"扶\",\"to\":\"yingying\"},{\"who\":\"hongniang\",\"do\":\"亮相\",\"name\":\"拷红\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"furen\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"yingying\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"zhangsheng\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"hongniang\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  }
+ ],
+ "bestRound": 2,
+ "final": {
+  "ok": true,
+  "dur": 96.59499242424246,
+  "warnings": []
+ },
+ "pass": true
+}
