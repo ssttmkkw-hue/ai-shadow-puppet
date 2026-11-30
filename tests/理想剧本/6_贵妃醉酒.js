@@ -1,0 +1,30 @@
+/* 理想剧本：考"身段"——醉步、卧鱼、衔杯、抖袖这类表演性程式 */
+IDEAL.push({
+  title: '贵妃醉酒', sub: '百花亭', scene: '花园',
+  cast: {
+    fei: { role: '旦', name: '杨贵妃', head: '凤冠', robe: { top: '#c8281f', bottom: '#d9a62b' } },
+    gao: { role: '丑', name: '高力士' },
+    gong: { role: '旦', name: '宫女', robe: { top: '#5a8fc8', bottom: '#5a8fc8' } },
+  },
+  script: [
+    [{ do: '旁白', text: '百花亭中，杨贵妃候驾不至。' }, { who: 'gong', do: '上场', to: '右' }],
+    { who: 'fei', do: '上场', to: '中', from: '左' },
+    { who: 'fei', do: '抖袖' },
+    { who: 'fei', do: '整冠' },
+    { who: 'fei', do: '唱', text: '海岛冰轮初转腾，见玉兔，玉兔又早东升。' },
+    { who: 'gao', do: '上场', to: '左中', from: '左' },
+    { who: 'gao', do: '跪', to: 'fei' },
+    { who: 'gao', do: '说', text: '启禀娘娘，万岁爷驾转西宫了。' },
+    { who: 'fei', do: '惊' },
+    { who: 'fei', do: '摊手' },
+    { who: 'gao', do: '起身' },
+    { who: 'fei', do: '捧', what: '酒杯' },
+    { who: 'fei', do: '衔杯' },
+    { who: 'fei', do: '醉步', sec: 3 },
+    { who: 'fei', do: '卧鱼' },
+    { who: 'fei', do: '唱', text: '人生在世如春梦，且自开怀饮几盅。', mood: '悲' },
+    { who: 'gong', do: '扶', to: 'fei' },
+    [{ who: 'fei', do: '下场', to: '右' }, { who: 'gong', do: '下场', to: '右', delay: .3 }],
+    { who: 'gao', do: '摇头' },
+  ],
+});

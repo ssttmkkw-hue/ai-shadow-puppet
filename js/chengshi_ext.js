@@ -11,7 +11,7 @@ function needHold(A, what, C, t) {
   if (want && C) { C.warnings.push(`${A.name} 手里没有${what}，自动先"捧"上`); A.hold = want; A.go(t, t + .001, { it: A.itemIndex(want) }); return want; }
   throw new Error(`${A.name} 手里没有${what || '东西'}（先"捧"或"拾"；或者写 what 说明是什么物件）`);
 }
-const weapon = A => !!A.cfg.prop && ['sword', 'dao'].includes(A.cfg.prop);
+const weapon = A => !!A.cfg.prop && ['sword', 'dao', 'bang'].includes(A.cfg.prop);
 
 Object.assign(DO, {
   /* ---------- 看 ---------- */
@@ -316,6 +316,107 @@ Object.assign(DO, {
     } },
   收起: { need: 'on', args: 'what?', doc: '把手里的物件收起来',
     run(A, t) { A.go(t, t + .4, { it: 0 }, 'hold'); A.hold = null; return A.rest(t + .1, .5); } },
+
+  /* ---------- 身段（v1.3：抖袖、整冠、醉步以模型草稿为初稿，人工修订） ---------- */
+  摊手: { need: 'on', args: 'to?', doc: '两手一摊（无奈、没办法）',
+    run(A, t, a, C) {
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const rp = A.restPose();
+      A.go(t, t + .35, { shN: 52, elN: 64, shF: -14, elF: 56, hN: 0, hF: 0, head: rp.head + 8, lean: rp.lean - 3, slN: -20 }, 'out');
+      A.go(t + .35, t + .55, { elN: 52, elF: 46, head: rp.head + 12 }, 'in');   // 往下一落
+      A.go(t + .9, t + 1.3, { head: rp.head + 2 }); A.go(t + 1.3, t + 1.6, { head: rp.head + 10 });
+      return A.rest(t + 1.8, .45);
+    } },
+  抖袖: { need: 'on', args: '', doc: '向下猛一抖水袖（决断、生气、收拾心情）',
+    run(A, t, a, C) {
+      const rp = A.restPose();
+      A.go(t, t + .45, { shN: 25, elN: 130, lean: rp.lean - 4, head: rp.head - 5, slN: 0 });
+      A.go(t + .45, t + .7, { shN: 55, elN: 70, slN: -60, lean: rp.lean + 8, head: rp.head + 5 }, 'in'); C.cue(t + .6, 'whoosh', .7);
+      A.go(t + .7, t + 1.0, { shN: 15, elN: 15, slN: 80, lean: rp.lean + 12, head: rp.head + 8 }, 'out'); C.cue(t + .95, 'clap', .6);
+      return A.rest(t + 1.5, .5);
+    } },
+  整冠: { need: 'on', args: '', doc: '双手抬起整理头上的冠帽（整理仪容、准备见人）',
+    run(A, t, a, C) {
+      const rp = A.restPose();
+      A.go(t, t + .45, { shN: 135, elN: 140, shF: 128, elF: 140, hN: 0, hF: 0, lean: rp.lean + 2 });
+      A.go(t + .45, t + .8, { head: rp.head - 8, shN: 152, elN: 150, shF: 146, elF: 148 }, 'out'); C.cue(t + .75, 'clap', .5);
+      A.go(t + .9, t + 1.3, { head: rp.head + 4, shN: 146, elN: 144 });
+      return A.rest(t + 1.4, .55);
+    } },
+  衔杯: { need: 'on', args: 'what?', doc: '仰身举杯饮酒（醉酒戏）；手里没杯会自动捧上酒杯',
+    run(A, t, a, C) {
+      needHold(A, a.what || '酒杯', C, t); const rp = A.restPose();
+      A.go(t, t + .5, { shN: 62, elN: 142, shF: 30, elF: 70, lean: rp.lean - 6, head: rp.head - 6 });
+      A.go(t + .5, t + 1.1, { lean: rp.lean - 22, head: rp.head - 24, dip: 10, knN: 20, knF: 20 }, 'io'); C.cue(t + 1.0, 'clap', .5);
+      A.go(t + 1.1, t + 1.2, { shake: .3 }); A.go(t + 1.7, t + 1.8, { shake: 0 });
+      return A.rest(t + 1.9, .6);
+    } },
+  醉步: { need: 'stand', args: 'sec?', doc: '醉步：东倒西歪、欲跌还起',
+    run(A, t, a, C) {
+      const rp = A.restPose(), n = Math.max(2, Math.round((+a.sec || 3) / 1.1));
+      C.cue(t, 'drum');
+      for (let i = 0; i < n; i++) {
+        const k = i % 2 ? -1 : 1;
+        A.go(t, t + .5, { lean: rp.lean + (k > 0 ? 18 : -12), head: rp.head + (k > 0 ? 12 : -10), dip: 16, thN: k > 0 ? 30 : -6, knN: k > 0 ? 30 : 10, shN: k > 0 ? -16 : 30, elN: 50, shF: k > 0 ? 34 : -10, elF: 60 }, 'io');
+        const te = Math.max(stepTo(A, t, A.x + A.face * (k > 0 ? 50 : -20)), t + .55);
+        if (i === 1) C.cue(t + .3, 'gong', .4);
+        t = te + .05;
+      }
+      A.go(t, t + .3, { shake: .3 }); A.go(t + .6, t + .7, { shake: 0 });
+      return A.rest(t + .7, .6);
+    } },
+  卧鱼: { need: 'stand', args: '', doc: '卧鱼：拧身慢慢卧倒在地、仰面嗅花（旦角，醉态或闻花）',
+    run(A, t, a, C) {
+      const rp = A.restPose();
+      t = turnTo(A, t, -A.face);   // 背过身去再卧
+      A.go(t, t + .8, { dip: 46, thN: 28, knN: 118, thF: -18, knF: 112, lean: rp.lean - 10, head: rp.head - 14, shF: 140, elF: 60, shN: 40, elN: 90 }, 'io');
+      A.go(t + .8, t + 1.6, { dip: 78, lean: -22, head: -24, shF: 156, elF: 40, slF: -30 }, 'io'); C.cue(t + 1.5, 'gong', .6);
+      A.go(t + 1.6, t + 2.6, { head: -16, lean: -18 });
+      A.go(t + 2.6, t + 3.4, { ...A.restPose(), lean: rp.lean + 4 }, 'io');
+      t = turnTo(A, t + 3.4, -A.face);
+      return A.rest(t, .3);
+    } },
+  上马: { need: 'stand', args: '', doc: '上马（抬腿跨上虚拟的马、扬鞭）；之后是骑马的身段',
+    run(A, t, a, C) {
+      if (A.cfg.prop !== 'whip') C.warnings.push(`${A.name} 手里没有马鞭，上马只做身段`);
+      A.go(t, t + .35, { shF: 60, elF: 70, hF: 2, shN: 120, elN: 60, lean: A.restPose().lean + 4 });
+      A.go(t + .35, t + .75, { thN: 78, knN: 96, dip: 6 }, 'out'); C.cue(t + .7, 'clap');
+      A.go(t + .75, t + 1.05, { thN: 20, knN: 28 }, 'in'); C.cue(t + 1.05, 'drum');
+      A.riding = true; return A.rest(t + 1.1, .4);
+    } },
+  抓耳挠腮: { need: 'on', args: '', doc: '猴的身段：抓耳挠腮、东张西望',
+    run(A, t, a, C) {
+      const rp = A.restPose();
+      A.go(t, t + .3, { shN: 76, elN: 150, hN: 0, shF: 40, elF: 120, head: rp.head + 8 });
+      t = wave(A, t + .3, 4, .11, { elN: 150, head: rp.head + 8 }, { elN: 138, head: rp.head - 4 });
+      A.go(t, t + .25, { shN: 30, elN: 140, shF: 70, elF: 150 });   // 换手挠腮
+      t = wave(A, t + .25, 3, .11, { elF: 150 }, { elF: 136 });
+      A.go(t, t + .2, { shake: .3 }); A.go(t + .5, t + .6, { shake: 0 });
+      return A.rest(t + .6, .4);
+    } },
+  耍棍: { need: 'stand', args: 'sec?', doc: '耍棍：棍在手里抡圆（猴王、武生；手里要有棍或枪）',
+    run(A, t, a, C) {
+      if (!weapon(A)) C.warnings.push(`${A.name} 手里没有棍，耍棍只做身段`);
+      const rp = A.restPose(), T = clamp(+a.sec || 2.4, 1.2, 5);
+      t = keepSpace(A, t, nearest(C, A), 1.7);
+      A.go(t, t + .3, { shN: 150, elN: 30, prg: 0, pr: 0, lean: rp.lean - 6 });
+      A.go(t + .3, t + .3 + T * .5, { pr: 720 }, 'lin'); C.cue(t + .4, 'whoosh'); C.cue(t + .3 + T * .25, 'whoosh');
+      A.go(t + .3 + T * .5, t + .5 + T * .5, { shN: 92, elN: 10, lean: rp.lean + 8 });
+      A.go(t + .3 + T * .5, t + .3 + T, { pr: 1440 }, 'lin'); C.cue(t + .3 + T * .7, 'whoosh');
+      A.go(t + .3 + T, t + .301 + T, { pr: 0 });   // 转了整数圈，换回 0 看不出来
+      A.go(t + .35 + T, t + .7 + T, { shN: 160, elN: 20, head: rp.head - 10, dip: 8 }, 'snap'); C.cue(t + .6 + T, 'gong', 1); C.shake(t + .65 + T, 2);
+      return A.rest(t + 1.6 + T, .5);
+    } },
+  腾云: { need: 'stand', args: 'to?', doc: '驾云：脚下生云，升起，飞下场（神仙、妖怪）',
+    run(A, t, a, C) {
+      const dir = a.to === '左' ? -1 : a.to === '右' ? 1 : A.face;
+      t = turnTo(A, t, dir);
+      A.go(t, t + .5, { cloud: 1 }); C.cue(t, 'roll', .8);
+      A.go(t + .3, t + 1.1, { y: -110, dip: 10, knN: 30, knF: 30, lean: 6, shN: 120, elN: 40, shF: -20 }, 'out');
+      A.go(t + 1.2, t + 3.0, { x: dir > 0 ? MARKS.右外 + 120 : MARKS.左外 - 120 }, 'in'); C.cue(t + 1.3, 'whoosh');
+      A.posture = 'off'; A.go(t + 3.0, t + 3.01, { cloud: 0, y: 0, ...A.stand });
+      return t + 3.05;
+    } },
 
   /* ---------- 群体 ---------- */
   站班: { need: null, args: '', doc: '龙套分两边上场站班（who 写一组人）',

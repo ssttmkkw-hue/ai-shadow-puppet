@@ -47,6 +47,11 @@ function faceShapes(c) {
     out.push(F('M 1,-279 C 8,-281 16,-281 19,-277 L 25,-262 L 21,-259 C 14,-256 6,-257 2,-260 Z', '#fbf6ea', 'style="fill-opacity:.92;stroke-width:1.4"'));
     out.push(LN('M 5,-270 Q 10,-273 15,-270', '#2b150c', 2), LN('M 4,-276 L 12,-274', '#2b150c', 2.2));
   }
+  if (c.face.mark === '猴') {      // 猴脸：金脸上一块红色心形（眼鼻）、白眼圈、尖嘴线
+    out.push(F('M 1,-283 C 8,-290 18,-289 21,-281 L 27,-266 C 25,-258 19,-254 12,-256 C 4,-258 -1,-266 0,-274 Z', '#c8281f', 'style="stroke-width:1.4"'));
+    out.push(F(ell(11, -272, 6, 5), '#fbf6ea', 'style="stroke-width:1.2"'), F(circ(12.5, -272, 2.2), '#1a0c06', 'style="stroke:none"'));
+    out.push(LN('M 20,-258 C 16,-254 12,-253 8,-255', '#1a0c06', 1.6), LN('M -2,-262 C 2,-258 2,-250 -2,-246', '#7a4a1c', 1.4));
+  }
   if (c.face.mark === '彩旦') {    // 彩旦（媒婆）：红脸蛋、嘴角一颗痣
     out.push(F(circ(6, -257, 6), '#e0548a', 'style="stroke:none;fill-opacity:.7"'), F(circ(15, -250, 1.8), '#1a0c06', 'style="stroke:none"'));
   }
@@ -173,6 +178,28 @@ Object.assign(HEADWEAR, {
     ],
     tailPivot: [-18, -298], tails: [LN('M -18,-298 L -26,-276', '#d0231a', 2)],
   }),
+  // 猴王：金箍 + 短毛 + 两根长翎子
+  houwang: c => ({
+    shapes: [
+      F('M 18,-284 C 12,-298 -6,-306 -20,-300 C -30,-292 -32,-276 -26,-262 L -16,-264 C -16,-276 -4,-283 18,-280 Z', '#a8642a'),
+      LN('M 10,-292 L 6,-298 M 0,-296 L -4,-302 M -10,-296 L -14,-302 M -20,-290 L -26,-294', '#7a4a1c', 1.6),
+      F('M 20,-287 C 4,-294 -14,-293 -28,-284 L -28,-277 C -14,-286 4,-287 20,-281 Z', '#e9b232', 'style="stroke-width:1.4"'),
+      F(circ(10, -288, 2.6), '#c8281f', 'style="stroke-width:.8"'),
+    ],
+    tailPivot: [-10, -300],
+    tails: [LN('M -10,-300 C -40,-330 -80,-336 -120,-318', '#c89a3a', 3.4), LN('M -6,-302 C -30,-342 -70,-356 -110,-348', '#b8862a', 3), LN('M -120,-318 L -126,-312 M -110,-348 L -116,-342', '#1a0c06', 2)],
+  }),
+  // 凤冠（贵妃、皇后）：发髻上金冠、凤鸟、两侧珠串
+  fengguan: c => ({
+    shapes: [
+      F('M 17,-284 C 10,-297 -10,-303 -22,-295 C -31,-286 -31,-268 -23,-251 L -14,-253 C -16,-266 -12,-280 17,-280 Z', '#1c1210'),
+      F('M 18,-287 C 12,-306 -10,-316 -30,-306 L -32,-292 C -14,-300 4,-298 18,-282 Z', '#e1b04a', 'style="stroke-width:1.4"'),
+      F('M -4,-314 C 4,-326 16,-326 20,-318 C 14,-318 10,-314 8,-308 Z M -4,-314 C -12,-322 -22,-320 -26,-312 L -14,-310 Z', '#e1b04a', 'style="stroke-width:1.2"'),
+      F(dots(14, -290, -26, -300, 6, 2.4), '#c8281f', 'style="stroke-width:.8"'), F(circ(6, -318, 2.4), '#2f7d5a', 'style="stroke-width:.8"'),
+    ],
+    tailPivot: [-28, -296],
+    tails: [LN('M -28,-296 L -30,-250 M -22,-298 L -22,-256', '#e9d9a8', 1.4), F(dots(-30, -286, -30, -252, 5, 2.2) + dots(-22, -288, -22, -258, 4, 2.2), '#f6ead0', 'style="stroke-width:.6"')],
+  }),
   // 老旦：灰白低髻、黑勒子（额带）
   laodan: c => ({
     shapes: [
@@ -193,7 +220,7 @@ Object.assign(HEADWEAR, {
     tailPivot: [-26, -268], tails: [''],
   }),
 });
-const HEAD_ALIAS = { 老旦髻: 'laodan', 夫子盔: 'zajin', 绿巾: 'zajin', 文生巾: 'jin', 发髻: 'dan', 纱帽: 'shamao', 乌纱: 'shamao', 扎巾: 'zajin', 八卦巾: 'bagua', 纶巾: 'bagua', 霸王盔: 'bawang', 王帽: 'wangmao', 罗帽: 'luomao', 武生巾: 'wusheng', 童子髻: 'tongzi', 彩旦髻: 'caidan' };
+const HEAD_ALIAS = { 凤冠: 'fengguan', 凤冠霞帔: 'fengguan', 猴帽: 'houwang', 金箍: 'houwang', 老旦髻: 'laodan', 夫子盔: 'zajin', 绿巾: 'zajin', 文生巾: 'jin', 发髻: 'dan', 纱帽: 'shamao', 乌纱: 'shamao', 扎巾: 'zajin', 八卦巾: 'bagua', 纶巾: 'bagua', 霸王盔: 'bawang', 王帽: 'wangmao', 罗帽: 'luomao', 武生巾: 'wusheng', 童子髻: 'tongzi', 彩旦髻: 'caidan' };
 
 /* ---------- 髯口 ---------- */
 const BEARD = {
@@ -217,6 +244,7 @@ Object.assign(PROPS, {
   yushan: [F('M 2,-112 L 6,-112 L 6,-80 L 2,-80 Z', '#6a3b22'), F('M 4,-80 C -14,-70 -16,-40 -6,-26 C 2,-20 8,-20 14,-26 C 24,-40 22,-70 4,-80 Z', '#f6ecd6', 'style="stroke-width:1.4"'),
     LN('M 4,-78 L -6,-30 M 4,-78 L 4,-24 M 4,-78 L 14,-30', '#8a7a5a', 1)],
   lantern: [LN('M 3,-112 L 3,-40', '#6a3b22', 3)],
+  bang: [F('M 0,-290 L 6,-290 L 6,70 L 0,70 Z', '#c8281f', 'style="stroke-width:1.4"'), F('M -1,-290 L 7,-290 L 7,-262 L -1,-262 Z M -1,42 L 7,42 L 7,70 L -1,70 Z', '#e9b232', 'style="stroke-width:1.2"')],
   guaizhang: [LN('M 3,-124 L 3,-8', '#6a3b22', 4), LN('M -6,-124 C -4,-132 8,-132 10,-124', '#6a3b22', 4)],
   yandai: [LN('M 3,-112 L 3,-20', '#3a2a1a', 3.2), F('M -1,-24 L 9,-24 L 9,-14 L -1,-14 Z', '#c0a060'), F('M 0,-116 L 6,-116 L 6,-110 L 0,-110 Z', '#2f7d5a')],
 });
@@ -225,7 +253,7 @@ const PROP_HANG = {
   lantern: { pivot: [3, -40], shapes: [LN('M 3,-40 L 3,-30', '#2b150c', 1.2), F('M -8,-30 L 14,-30 C 22,-18 22,4 14,14 L -8,14 C -16,4 -16,-18 -8,-30 Z', '#e0482a', 'style="fill-opacity:.85"'),
     LN('M -12,-14 L 18,-14 M -12,0 L 18,0', '#2b150c', 1, 'style="opacity:.5"'), F(ell(3, -8, 7, 9), '#ffe9a0', 'style="stroke:none;fill-opacity:.7"'), LN('M 3,14 L 3,22', '#c8281f', 2)] },
 };
-const PROP_ALIAS = { 拐杖: 'guaizhang', 拐棍: 'guaizhang', 龙头拐杖: 'guaizhang', 青龙偃月刀: 'dao', 偃月刀: 'dao', 扇: 'fan', 扇子: 'fan', 折扇: 'fan', 剑: 'sword', 宝剑: 'sword', 双剑: 'sword', 马鞭: 'whip', 鞭: 'whip', 刀: 'dao', 单刀: 'dao', 大刀: 'dao', 羽扇: 'yushan', 鹅毛扇: 'yushan', 灯: 'lantern', 灯笼: 'lantern', 烟袋: 'yandai', 烟袋锅: 'yandai' };
+const PROP_ALIAS = { 金箍棒: 'bang', 如意金箍棒: 'bang', 棍: 'bang', 棒: 'bang', 齐眉棍: 'bang', 拐杖: 'guaizhang', 拐棍: 'guaizhang', 龙头拐杖: 'guaizhang', 青龙偃月刀: 'dao', 偃月刀: 'dao', 扇: 'fan', 扇子: 'fan', 折扇: 'fan', 剑: 'sword', 宝剑: 'sword', 双剑: 'sword', 马鞭: 'whip', 鞭: 'whip', 刀: 'dao', 单刀: 'dao', 大刀: 'dao', 羽扇: 'yushan', 鹅毛扇: 'yushan', 灯: 'lantern', 灯笼: 'lantern', 烟袋: 'yandai', 烟袋锅: 'yandai' };
 const propOf = n => n && (PROPS[n] ? n : PROP_ALIAS[n]);
 
 /* ---------- 物件：可以拿在手里、递给别人、丢在地上、捡起来（"道具"是一直拿着的兵器扇子，"物件"会换手） ---------- */
@@ -268,6 +296,11 @@ const ROLES = {
     robe: { top: '#2f7d5a', bottom: '#2f7d5a', trim: '#e9b232', hem: -16, belt: 'yudai', pattern: 'tuan' }, sleeve: '#f6ead0', sleeveLen: 60,
     legs: '#1d1512', shoe: 'boot', prop: null,
     rest: { lean: -4, head: -4, shN: 12, elN: 54, shF: 14, elF: 50, thN: 6, thF: -8 } },
+  猴: { s: 1.0, stride: 110, gait: 1, speed: 210,
+    face: { kind: 'solid', skin: '#e1a83a', mark: '猴' }, head: 'houwang', beard: null, handSkin: '#d8a050',
+    robe: { top: '#e1b04a', bottom: '#e08a2a', trim: '#c8281f', hem: -52, belt: 'sash', pattern: 'tiger' }, sleeve: null, sleeveStyle: 'narrow',
+    legs: '#e1b04a', shoe: 'boot', prop: null,
+    rest: { lean: 12, head: -6, dip: 14, thN: 16, knN: 28, thF: 6, knF: 26, shN: 32, elN: 104, shF: 22, elF: 84, hN: 0 } },
   老旦: { s: 1.02, stride: 70, gait: .6, speed: 110, fem: 1,
     face: { kind: 'hollow', skin: '#ecc897' }, head: 'laodan',
     robe: { top: '#6b5a3a', bottom: '#6b5a3a', trim: '#e9d9a8', hem: -8, belt: 'sash', pattern: null }, sleeve: '#f6ead0', sleeveLen: 60,
@@ -300,7 +333,7 @@ const ROLES = {
     legs: '#1d1512', shoe: 'boot', prop: null,
     rest: { lean: -1, head: 0, shN: 6, elN: 22, hN: 2, shF: 6, elF: 18, hF: 2, thN: 4, thF: -4 } },
 };
-const ROLE_ALIAS = { 武旦: '旦', 刀马旦: '旦', 小旦: '旦', 正旦: '旦', 老生角: '老生', 关公: '红生', 红净: '红生', 老太太: '老旦', 老夫人: '老旦', 小生: '生', 巾生: '生', 青衣: '旦', 花旦: '旦', 闺门旦: '旦', 须生: '老生', 花脸: '净', 大花脸: '净', 小花脸: '丑', 文丑: '丑', 武丑: '丑', 彩旦: '丑', 皇帝: '帝王', 王: '帝王', 娃娃生: '童子', 书童: '童子', 琴童: '童子', 兵: '龙套', 武士: '龙套', 侍卫: '龙套' };
+const ROLE_ALIAS = { 猴王: '猴', 美猴王: '猴', 猴子: '猴', 孙悟空: '猴', 武旦: '旦', 刀马旦: '旦', 小旦: '旦', 正旦: '旦', 老生角: '老生', 关公: '红生', 红净: '红生', 老太太: '老旦', 老夫人: '老旦', 小生: '生', 巾生: '生', 青衣: '旦', 花旦: '旦', 闺门旦: '旦', 须生: '老生', 花脸: '净', 大花脸: '净', 小花脸: '丑', 文丑: '丑', 武丑: '丑', 彩旦: '丑', 皇帝: '帝王', 王: '帝王', 娃娃生: '童子', 书童: '童子', 琴童: '童子', 兵: '龙套', 武士: '龙套', 侍卫: '龙套' };
 
 // 合并：行当预设 ← 角色覆盖（robe 等对象做一层浅合并）
 function roleCfg(spec) {
@@ -336,10 +369,11 @@ function robeParts(c) {
   // 下摆：上段（腰→膝）随大腿，下段（膝→底边）跪/坐时会折
   const H = R.hem, mid = -88;
   const holes = R.pattern === 'tuan' ? tuanhua(2, (mid + H) / 2 - 4, 12, 6) : R.pattern === 'dots' ? dots(-14, (mid + H) / 2, 18, (mid + H) / 2, 4, 2.6) : '';
+  const tiger = R.pattern === 'tiger' ? F(`M -20,-90 L -14,-90 L -18,${H + 4} Z M -4,-90 L 2,-90 L -2,${H + 4} Z M 12,-90 L 18,-90 L 14,${H + 4} Z M 26,-90 L 31,-90 L 29,${H + 4} Z`, '#2a1a10', 'style="stroke:none"') : '';
   const skirtUp = F('M -23,-162 L 23,-162 C 25,-132 27,-108 29,-84 L -27,-84 C -25,-108 -24,-132 -23,-162 Z', R.bottom)
     + LN('M 20,-152 L 26,-86', '#1f0e07', 1.2, 'style="opacity:.6"');
   const hem = F(`M -28,-92 L 30,-92 C 32,-62 35,-36 37,${H} L -33,${H} C -32,-36 -30,-62 -28,-92 Z ${holes}`, R.bottom)
-    + F(`M -32.6,${H - 9} L 36.6,${H - 9} L 37,${H} L -33,${H} Z`, R.trim, 'style="stroke-width:1.4"')
+    + tiger + F(`M -32.6,${H - 9} L 36.6,${H - 9} L 37,${H} L -33,${H} Z`, R.trim, 'style="stroke-width:1.4"')
     + LN(`M 26,-90 L 32,${H - 10}`, '#1f0e07', 1.2, 'style="opacity:.6"');
 
   // 上身
@@ -395,6 +429,7 @@ function assembleBones(c, { hs, thigh, shin, shoe, skirtUp, hem, top, upper, for
     { id: 'armN', parent: 'torso', pivot: PV.shoulder, z: 3, shapes: [upper] },
     { id: 'foreN', parent: 'armN', pivot: PV.elbow, z: 1, shapes: [fore, hands('N')] },
   ];
+  bones.push({ id: 'cloud', parent: 'root', pivot: [0, 0], z: 9, shapes: [`<g class="cloudFt" style="opacity:0">${F('M -70,-4 C -92,-6 -96,-30 -72,-36 C -70,-58 -38,-64 -24,-46 C -12,-70 26,-68 34,-42 C 56,-50 80,-30 66,-14 C 86,-10 82,6 60,6 L -60,6 C -84,6 -90,-2 -70,-4 Z', '#f6f2e8', 'style="fill-opacity:.92;stroke:#5a7fa3;stroke-width:2"')}${LN('M -50,-14 C -36,-20 -26,-14 -18,-18 M 14,-12 C 26,-18 38,-12 48,-16', '#5a7fa3', 1.6)}</g>`] });   // 腾云用的脚下云，平时不显示
   if (c.sleeve) {
     bones.push({ id: 'sleeveF', parent: 'foreF', pivot: [3, -126], z: -1, far: 1, shapes: [sleeveShape(c.sleeveLen)] });
     bones.push({ id: 'sleeveN', parent: 'foreN', pivot: [3, -126], z: -1, shapes: [sleeveShape(c.sleeveLen)] });
@@ -419,12 +454,12 @@ function assembleBones(c, { hs, thigh, shin, shoe, skirtUp, hem, top, upper, for
 const HU_DEF = { x: -400, y: 0, face: 1, s: 1.12, walk: 0, lean: 0, head: 0,
   thN: 0, knN: 0, thF: 0, knF: 0, foot: 0, shN: 0, elN: 0, shF: 0, elF: 0,
   slN: 0, slF: 0, hN: 0, hF: 0, pr: 0, dip: 0, tilt: 0, talk: 0, shake: 0,
-  fl: 0, bh: 0, it: 0, prg: 0 };   // fl 所在高度（城楼上为负）；bh 画在桌后；it 手里拿着第几个物件（0 = 空手）
+  fl: 0, bh: 0, it: 0, prg: 0, cloud: 0 };   // fl 所在高度（城楼上为负）；bh 画在桌后；it 手里拿着第几个物件（0 = 空手）
 
 function initHuman(pp) {
   pp.hand = { N: [0, 1, 2].map(i => pp.root.querySelector('.hN' + i)), F: [0, 1, 2].map(i => pp.root.querySelector('.hF' + i)) };
   pp.handNow = { N: 0, F: 0 };
-  pp.items = [...pp.root.querySelectorAll('.itm')]; pp.itNow = 0;
+  pp.items = [...pp.root.querySelectorAll('.itm')]; pp.itNow = 0; pp.cloudFt = pp.root.querySelector('.cloudFt'); pp.cloudNow = -1;
 }
 
 const smooth = (a, b, v) => { const u = clamp((v - a) / (b - a)); return u * u * (3 - 2 * u); };
@@ -472,6 +507,7 @@ function rigHuman(P, t, pp, c) {
   if (pp.gs.beard) rot('beard', -headW * .75 * gk + 2 * Math.sin(TAU * .6 * t + seed) + .6 * talk);
   if (pp.gs.prop) rot('prop', P.pr * (1 - P.prg) + P.prg * (-(base + aN - P.elN) + 6));   // prg=1：兵器自然下垂（不用时），prg=0：按 pr 端着
   if (pp.gs.propHang) { const pa = P.pr * (1 - P.prg) + P.prg * (-(base + aN - P.elN) + 6); rot('propHang', -(base + aN - P.elN + pa) + 3 * Math.sin(TAU * .8 * t + seed)); }
+  if (pp.cloudFt && P.cloud !== pp.cloudNow) { pp.cloudFt.style.opacity = clamp(P.cloud).toFixed(2); pp.cloudNow = P.cloud; }
   if (pp.items.length) { const want = Math.round(P.it); if (want !== pp.itNow) { pp.items.forEach((e, i) => { e.style.display = i + 1 === want ? '' : 'none'; }); pp.itNow = want; } }
 
 

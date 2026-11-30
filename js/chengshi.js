@@ -22,7 +22,7 @@ class Actor {
     this.id = id; this.name = spec.name || id;
     this.cfg = roleCfg(spec); this.cfg.seed = i * 1.7;
     this.s = this.cfg.s; this.fem = !!this.cfg.fem; this.role = this.cfg.role; this.seatH = 92;
-    this.stand = { ...Object.fromEntries(BODY.map(k => [k, 0])), pr: this.cfg.pr || 0, prg: ['sword', 'dao'].includes(propOf(this.cfg.prop)) ? 1 : 0, ...this.cfg.rest };
+    this.stand = { ...Object.fromEntries(BODY.map(k => [k, 0])), pr: this.cfg.pr || 0, prg: ['sword', 'dao', 'bang'].includes(propOf(this.cfg.prop)) ? 1 : 0, ...this.cfg.rest };
     this.rig = new Rig({ ...HU_DEF, ...this.stand, s: this.s, x: MARKS.左外 - 200 });
     this.x = MARKS.左外 - 200; this.face = 1; this.posture = 'off'; this.t = 0;
     this.fl = 0; this.hold = null; this.items = [];
@@ -368,7 +368,7 @@ const DO_ALIAS = { 进场: '上场', 入场: '上场', 登场: '上场', 退场:
   死: '倒地', 身亡: '倒地', 晕倒: '倒地', 摔倒: '倒地', 打人: '打', 推: '打',
   远望: '望', 眺望: '望', 四望: '张望', 环顾: '张望', 东张西望: '张望', 退: '后退', 退步: '后退', 捋须: '捋髯', 抚须: '捋髯', 拭汗: '擦汗', 抹汗: '擦汗',
   拿: '捧', 拿着: '捧', 双手捧: '捧', 托: '捧', 交给: '递', 递给: '递', 呈上: '递', 献: '递', 扔: '丢', 丢下: '丢', 掉: '丢', 捡: '拾', 捡起: '拾', 拾起: '拾', 举起: '举', 高举: '举',
-  端详: '看', 观看: '看', 收: '收起', 藏起: '收起', 弹琴: '抚琴', 打斗: '对打', 开打: '对打', 交手: '对打', 跟头: '翻', 翻跟头: '翻', 筋斗: '翻',
+  端详: '看', 观看: '看', 饮酒: '衔杯', 喝酒: '衔杯', 醉酒: '醉步', 踉跄: '醉步', 无奈: '摊手', 两手一摊: '摊手', 整衣: '整冠', 正冠: '整冠', 甩袖: '抖袖', 挠头: '抓耳挠腮', 驾云: '腾云', 腾空: '腾云', 舞棍: '耍棍', 耍棒: '耍棍', 跨马: '上马', 骑上马: '上马', 收: '收起', 藏起: '收起', 弹琴: '抚琴', 打斗: '对打', 开打: '对打', 交手: '对打', 跟头: '翻', 翻跟头: '翻', 筋斗: '翻',
   趟马: '骑马', 策马: '骑马', 打马: '骑马', 勒住马: '勒马', 拔剑自刎: '自刎', 偷听: '偷看', 窥看: '偷看', 拦: '摆手', 摇手: '摆手', 绣花: '做针线' };
 
 function compilePlay(json) {

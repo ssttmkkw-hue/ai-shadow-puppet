@@ -331,6 +331,66 @@ function animateCityWall(t, ST, refs) {
   if (refs.flagR) refs.flagR.setAttribute('transform', `rotate(${(1.5 * Math.sin(t * 2.3 + 1)).toFixed(2)} 923 ${CITY.top - 166})`);
 }
 
+// 山道（野外、郊外、华容道）：远山两重、坡路、一棵歪松、两块石头
+function buildMountain(L) {
+  const G = GROUND;
+  L.far.insertAdjacentHTML('beforeend', `
+    <path class="hill1" d="M0,430 C120,360 220,330 340,380 C440,420 520,300 640,320 C760,340 820,420 960,380 C1080,346 1180,330 1280,370 L1280,720 L0,720 Z"/>
+    <path class="hill2" d="M0,520 C160,470 300,500 420,470 C560,436 700,500 840,480 C980,460 1120,430 1280,470 L1280,720 L0,720 Z"/>
+    <path class="ln1" style="stroke:#2d5e5c;stroke-opacity:.45" d="M300,370 q14,-10 28,0 M560,330 q14,-10 28,0 M900,390 q14,-10 28,0 M180,500 q16,-12 32,0 M760,490 q16,-12 32,0"/>
+    ${cloudSVG(380, 150, .8, 'mc1')}${cloudSVG(1000, 200, .6, 'mc2')}`);
+  L.mid.insertAdjacentHTML('beforeend', `
+    <path class="bark" d="M1060,${G} C1050,560 1080,500 1040,440 C1010,400 1030,360 1070,330 L1084,342 C1050,370 1040,400 1066,436 C1100,490 1086,560 1094,${G} Z"/>
+    <path class="pine" d="${cluster(1000, 330, 80, 40, 6)}"/><path class="pine" d="${cluster(1120, 300, 70, 36, 6)}"/>
+    <path class="rock" d="M150,${G} C160,600 200,580 240,586 C270,590 290,620 292,${G} Z M860,${G} C870,620 900,606 930,612 C950,618 958,636 960,${G} Z"/>
+    <path class="ln1" style="stroke-opacity:.5" d="M180,610 L200,632 M900,626 L916,640"/>`);
+  L.ground.insertAdjacentHTML('beforeend', `
+    <path class="gnd2" d="M0,${G - 14} C200,${G - 26} 420,${G - 4} 640,${G - 12} C860,${G - 20} 1060,${G - 2} 1280,${G - 16} L1280,720 L0,720 Z"/>
+    <path class="gnd" d="M0,${G} C200,${G - 8} 420,${G + 8} 650,${G - 2} C880,${G - 12} 1080,${G + 6} 1280,${G - 6} L1280,720 L0,720 Z"/>`);
+  drawValance(L);
+}
+// 花园（百花亭、后花园）：亭子、栏杆、牡丹丛、太湖石、月亮
+function buildGarden(L) {
+  const G = GROUND;
+  let rail = '';
+  for (let x = 120; x <= 1160; x += 40) rail += `M${x},${G - 70} L${x},${G - 6} `;
+  let peony = '';
+  for (let i = 0; i < 7; i++) peony += circ(170 + i * 26 + (i % 2) * 8, G - 96 - (i % 3) * 14, 14 + (i % 2) * 4);
+  for (let i = 0; i < 6; i++) peony += circ(1010 + i * 26 + (i % 2) * 6, G - 90 - (i % 3) * 12, 13 + (i % 2) * 4);
+  L.far.insertAdjacentHTML('beforeend', `
+    <g transform="translate(980 150)"><circle r="120" fill="url(#moonGlow)"/><path class="moon" d="${circ(0, 0, 48)}"/></g>
+    <path class="tower" d="M470,${G - 30} L470,250 L810,250 L810,${G - 30} Z M500,270 L780,270 L780,${G - 60} L500,${G - 60} Z"/>
+    <path class="pillar" d="M480,${G - 30} L494,${G - 30} L494,252 L480,252 Z M786,${G - 30} L800,${G - 30} L800,252 L786,252 Z"/>
+    <path class="tile" d="M400,254 C440,252 460,240 480,220 L800,220 C820,240 840,252 880,254 C860,262 840,262 820,258 L460,258 C440,262 420,262 400,254 Z M500,220 L520,180 L760,180 L780,220 Z"/>
+    <path class="gold" d="M590,190 L690,190 L690,214 L590,214 Z"/>
+    <text x="640" y="209" text-anchor="middle" font-size="20" font-weight="700" fill="#4a1a0c" style="font-family:'Kaiti SC','STKaiti','KaiTi','Noto Serif CJK SC',serif">百花亭</text>`);
+  L.mid.insertAdjacentHTML('beforeend', `
+    <path class="rock" d="M300,${G - 6} C290,560 330,520 360,540 C390,500 430,530 420,570 C440,600 430,630 420,${G - 6} Z ${circ(350, 570, 9)}${circ(390, 590, 7)}"/>
+    <path class="leafy" d="M140,${G - 6} C140,${G - 80} 200,${G - 110} 260,${G - 90} C330,${G - 110} 360,${G - 60} 350,${G - 6} Z M980,${G - 6} C980,${G - 80} 1040,${G - 104} 1100,${G - 86} C1160,${G - 100} 1190,${G - 56} 1180,${G - 6} Z"/>
+    <path class="peony" d="${peony}"/>
+    <path class="wood2" d="M100,${G - 76} L1180,${G - 76} L1180,${G - 66} L100,${G - 66} Z"/>
+    <path class="ln1" style="stroke:#3a1a0c;stroke-width:3;stroke-opacity:.8" d="${rail}"/>`);
+  L.ground.insertAdjacentHTML('beforeend', `<path class="path" d="M0,${G - 6} L1280,${G - 6} L1280,720 L0,720 Z"/>
+    <path class="ln1" style="stroke:#7a5a3a;stroke-opacity:.35;stroke-width:1.4" d="M0,${G + 2} L1280,${G + 2} M0,${G + 30} L1280,${G + 30}"/>`);
+  drawValance(L);
+}
+// 天宫（天庭、南天门）：云海、南天门牌楼、几朵祥云
+function buildHeaven(L) {
+  const G = GROUND;
+  let sea = '';
+  for (let x = -40; x < 1320; x += 90) sea += `M${x},${G - 20} C${x + 10},${G - 70} ${x + 60},${G - 76} ${x + 80},${G - 40} C${x + 100},${G - 70} ${x + 140},${G - 50} ${x + 130},${G - 20} Z `;
+  L.far.insertAdjacentHTML('beforeend', `
+    <path class="heavenGate" d="M420,${G - 40} L420,230 L860,230 L860,${G - 40} L780,${G - 40} L780,330 C780,300 500,300 500,330 L500,${G - 40} Z"/>
+    <path class="tile" d="M380,234 C420,230 440,214 460,196 L820,196 C840,214 860,230 900,234 C880,242 860,242 840,238 L440,238 C420,242 400,242 380,234 Z M470,196 L490,160 L790,160 L810,196 Z"/>
+    <path class="gold" d="M570,250 L710,250 L710,290 L570,290 Z"/>
+    <text x="640" y="280" text-anchor="middle" font-size="28" font-weight="700" fill="#4a1a0c" style="font-family:'Kaiti SC','STKaiti','KaiTi','Noto Serif CJK SC',serif">南天门</text>
+    ${cloudSVG(200, 160, 1.1, 'hc1')}${cloudSVG(1090, 130, 1.0, 'hc2')}${cloudSVG(260, 420, .8, 'hc3')}${cloudSVG(1030, 400, .9, 'hc4')}`);
+  L.ground.insertAdjacentHTML('beforeend', `<path class="cloudFloor" d="M0,${G - 10} L1280,${G - 10} L1280,720 L0,720 Z"/>`);
+  L.fg.insertAdjacentHTML('beforeend', `<path class="cloudSea" d="${sea}"/>`);
+  drawValance(L);
+}
+function animateClouds(ids) { return t => ids.forEach(([id, x, y, v, sc]) => { const e = document.getElementById(id); if (!e) return; let nx = x - v * t; nx = ((nx + 260) % 1800 + 1800) % 1800 - 260; e.setAttribute('transform', `translate(${nx.toFixed(1)} ${y}) scale(${sc})`); }); }
+
 /* ====================================================================
    场景表。seats：座位（x、座面高 h、所在高度 floor、behind=人画在桌后）；marks：场景自带的站位（可以在高处）；
    highClip：高处/桌后那一层的裁切线（城楼上的人只画垛口以上）
@@ -342,11 +402,14 @@ const SCENES = {
   营帐: { build: buildTent, seats: { 左椅: { x: 455, h: 92 }, 右椅: { x: 825, h: 92 } } },
   店房: { build: buildInn, seats: { 左椅: { x: 455, h: 70 }, 右椅: { x: 825, h: 70 } } },
   院门: { build: buildGate, animate: animateGate, seats: { 右椅: { x: 800, h: 62 } }, marks: { 门口: { x: 960 } } },
+  山道: { build: buildMountain, animate: animateClouds([['mc1', 380, 150, 6, .8], ['mc2', 1000, 200, 4, .6]]) },
+  花园: { build: buildGarden, seats: { 右椅: { x: 360, h: 70 } } },
+  天宫: { build: buildHeaven, animate: animateClouds([['hc1', 200, 160, 8, 1.1], ['hc2', 1090, 130, 6, 1.0], ['hc3', 260, 420, 10, .8], ['hc4', 1030, 400, 9, .9]]) },
   城楼: { build: buildCityWall, animate: animateCityWall, highClip: CITY.top,
     marks: { 城楼: { x: 680, floor: CITY.top - GROUND }, 城楼左: { x: 450, floor: CITY.top - GROUND }, 城楼右: { x: 820, floor: CITY.top - GROUND } },
     seats: { 琴台: { x: 590, h: 58, floor: CITY.top - GROUND } } },
 };
-const SCENE_ALIAS = { jyg: '景阳冈', hall: '厅堂', 大殿: '宫殿', 金殿: '宫殿', 帐: '营帐', 军帐: '营帐', 客店: '店房', 店: '店房', 门前: '院门', 城上: '城楼' };
+const SCENE_ALIAS = { 野外: '山道', 郊外: '山道', 山路: '山道', 荒郊: '山道', 山林: '山道', 华容道: '山道', 林中: '山道', 后花园: '花园', 百花亭: '花园', 园中: '花园', 御花园: '花园', 天庭: '天宫', 南天门: '天宫', 凌霄殿: '天宫', 天上: '天宫', jyg: '景阳冈', hall: '厅堂', 大殿: '宫殿', 金殿: '宫殿', 帐: '营帐', 军帐: '营帐', 客店: '店房', 店: '店房', 门前: '院门', 城上: '城楼' };
 const sceneOf = name => SCENES[SCENE_ALIAS[name] || name];
 // 兼容旧名：座位表
 const SCENE_SEATS = new Proxy({}, { get: (o, k) => { const sc = sceneOf(k); return sc && sc.seats ? { at: Object.fromEntries(Object.entries(sc.seats).map(([n, v]) => [n, v.x])), h: (Object.values(sc.seats)[0] || {}).h } : undefined; } });
