@@ -1,0 +1,25 @@
+IDEAL.push({
+  title: '霸王别姬', sub: '垓下', scene: '营帐',
+  cast: {
+    xiang: { role: '净', name: '项羽', head: '霸王盔', robe: { top: '#1d1512', bottom: '#1d1512' } },
+    yu: { role: '旦', name: '虞姬', prop: '剑' },
+  },
+  script: [
+    [{ do: '旁白', text: '垓下，汉军四面楚歌。' }, { do: '锣鼓', kind: '楚歌' }],
+    { who: 'xiang', do: '上场', to: '左中' },
+    { who: 'xiang', do: '坐', at: '左椅' },
+    { who: 'yu', do: '上场', to: 'xiang', from: '右' },
+    { who: 'yu', do: '作揖', to: 'xiang' },
+    { who: 'xiang', do: '唱', text: '力拔山兮气盖世，时不利兮骓不逝。', mood: '悲' },
+    { who: 'xiang', do: '唱', text: '骓不逝兮可奈何，虞兮虞兮奈若何！', mood: '悲' },
+    { who: 'yu', do: '说', text: '大王，待妾舞剑一回，以解大王愁闷。' },
+    { who: 'yu', do: '舞剑', sec: 6 },
+    { who: 'xiang', do: '摇头' },
+    { who: 'yu', do: '唱', text: '汉兵已略地，四面楚歌声。君王意气尽，贱妾何聊生！', mood: '悲' },
+    { who: 'yu', do: '自刎' },
+    { who: 'xiang', do: '惊' },
+    { who: 'xiang', do: '扶', to: 'yu' },
+    { who: 'xiang', do: '哭' },
+    { do: '旁白', text: '虞姬自刎，霸王突围而去。' },
+  ],
+});

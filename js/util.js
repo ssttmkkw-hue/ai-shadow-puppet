@@ -67,3 +67,5 @@ const bump = (t, a, b, c, d) => t < a || t > d ? 0 : t < b ? EASE.io((t - a) / (
 
 /* 剧目注册表：js/plays/*.js 往里登记 { title, sub, build() → 剧本对象 } */
 const PLAYS = {};
+/* 理想剧本（tests/理想剧本/*.js 往里 push）：覆盖率验证用的五段戏，也注册成剧目 */
+var IDEAL = [];

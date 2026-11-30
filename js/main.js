@@ -21,15 +21,35 @@ S('rect', { width: 1280, height: 720, fill: 'url(#lamp)', x: 0, y: 0 }, svg);
 S('rect', { width: 1280, height: 720, filter: 'url(#fibre)', opacity: .75 }, svg);
 const cam = S('g', { id: 'cam' }, svg);
 const L = {};
-['far', 'tree', 'mid', 'ground', 'actors', 'fx', 'fg'].forEach(k => L[k] = S('g', { id: 'L_' + k }, cam));
+// 图层：high = 高处（城楼上）或桌后（坐正座）的人；wall = 挡在他们前面的垛口、桌子；actors = 台面上的人
+['far', 'tree', 'mid', 'ground', 'high', 'wall', 'actors', 'fx', 'fg'].forEach(k => L[k] = S('g', { id: 'L_' + k }, cam));
+let highClip = null;
 if (ST.clipFloor) {   // 地面以下不画（跪、倒地时伸到地下的部分），等于皮影幕布的下沿
   S('clipPath', { id: 'floorClip' }, defs, `<rect x="-4000" y="-4000" width="9000" height="${4000 + GROUND + 6}"/>`);
   L.actors.setAttribute('clip-path', 'url(#floorClip)');
+  highClip = S('clipPath', { id: 'highClip' }, defs, `<rect x="-4000" y="-4000" width="9000" height="${4000 + GROUND + 6}"/>`).firstChild;
+  L.high.setAttribute('clip-path', 'url(#highClip)');
 }
-const SCENE = SCENES[ST.scene || 'jyg'];
-SCENE.build(L);
-const CAST = ST.cast.map(c => { const pp = buildPuppet(L.actors, c.bones, c.id); c.init && c.init(pp); return { ...c, pp }; });
+// 场景：一出戏可以换场。每个场景画在自己的一组子图层里，按时间显示其中一个
+const SCENE_TL = ST.sceneTL || [[0, ST.scene || '景阳冈']];
+const SC = {};
+for (const [, name] of SCENE_TL) {
+  if (SC[name]) continue;
+  const spec = sceneOf(name); if (!spec) throw new Error('没有场景 ' + name);
+  const sub = {}; for (const k of ['far', 'tree', 'mid', 'ground', 'wall', 'fg']) sub[k] = S('g', null, L[k]);
+  const refs = spec.build(sub) || {};
+  for (const k in sub) sub[k].querySelectorAll('[data-ref]').forEach(e => { refs[e.dataset.ref] = e; });
+  SC[name] = { spec, sub, refs };
+}
+let shownScene = null;
+function showScene(name) {
+  if (shownScene === name) return; shownScene = name;
+  for (const n in SC) for (const k in SC[n].sub) SC[n].sub[k].style.display = n === name ? '' : 'none';
+  if (highClip) highClip.setAttribute('height', 4000 + (SC[name].spec.highClip || GROUND + 6));
+}
+const CAST = ST.cast.map(c => { const wrap = S('g', null, L.actors), pp = buildPuppet(wrap, c.bones, c.id); c.init && c.init(pp); return { ...c, pp, wrap }; });
 const castById = Object.fromEntries(CAST.map(c => [c.id, c]));
+const shade = S('rect', { width: 1280, height: 720, fill: '#070a18', opacity: 0 }, svg);   // 舞台灯光：暗场、换场时的暗转
 const vig = S('rect', { width: 1280, height: 720, fill: 'url(#vig)' }, svg);
 S('rect', { width: 1280, height: 720, filter: 'url(#grain)', opacity: .5, style: 'mix-blend-mode:multiply' }, svg);
 
@@ -122,9 +142,16 @@ function hud(t) {
 }
 
 function render(t) {
-  for (const c of CAST) c.pose(c.rig.at(t), t, c.pp);
+  const SP = ST.stage ? ST.stage.at(t) : null;
+  let cur = SCENE_TL[0][1]; for (const [ts, n] of SCENE_TL) if (t >= ts) cur = n;
+  showScene(cur);
+  for (const c of CAST) {
+    const P = c.rig.at(t); c.pose(P, t, c.pp);
+    if (c.layer) { const want = L[c.layer(P)]; if (c.wrap.parentNode !== want) want.appendChild(c.wrap); }
+  }
   FREE.forEach(o => { o.c.pp.gs[o.f.bone].style.display = t >= o.f.t ? 'none' : ''; });
-  SCENE.animate(t, ST);
+  if (SC[cur].spec.animate) SC[cur].spec.animate(t, ST, SC[cur].refs, SP);
+  shade.setAttribute('opacity', SP ? clamp((1 - SP.light) * .62 + SP.dark).toFixed(3) : 0);
   let dx = 0, dy = 0;
   for (const s of ST.shakes) if (t >= s.t) { const d = t - s.t, a = s.a * Math.exp(-d / (s.k || .22)); if (a > .05) { dx += a * Math.sin(d * 63); dy += a * .7 * Math.cos(d * 51); } }
   cam.setAttribute('transform', `translate(${dx.toFixed(2)} ${dy.toFixed(2)})`);

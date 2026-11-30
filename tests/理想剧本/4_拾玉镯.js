@@ -1,0 +1,28 @@
+IDEAL.push({
+  title: '拾玉镯', sub: '门前', scene: '院门',
+  cast: {
+    sun: { role: '旦', name: '孙玉姣' },
+    fu: { role: '生', name: '傅朋', prop: '扇' },
+    liu: { role: '丑', name: '刘媒婆', fem: 1, prop: '烟袋' },
+  },
+  script: [
+    { who: 'sun', do: '上场', to: '右中', from: '右' },
+    { who: 'sun', do: '开门' },
+    { who: 'sun', do: '喂鸡', sec: 3 },
+    { who: 'sun', do: '坐', at: '右椅' },
+    { who: 'sun', do: '做针线', sec: 3 },
+    { who: 'fu', do: '上场', to: '左中', from: '左' },
+    { who: 'fu', do: '望', to: 'sun' },
+    [{ who: 'fu', do: '作揖', to: 'sun' }, { who: 'sun', do: '害羞', delay: .5 }],
+    { who: 'fu', do: '丢', what: '玉镯' },
+    { who: 'fu', do: '走', to: '左' },
+    { who: 'sun', do: '起身' },
+    { who: 'sun', do: '张望' },
+    { who: 'sun', do: '拾', what: '玉镯' },
+    { who: 'sun', do: '害羞' },
+    { who: 'sun', do: '关门' },
+    { who: 'liu', do: '偷看', from: '左' },
+    { who: 'liu', do: '笑' },
+    { who: 'liu', do: '说', text: '哟！这姑娘拾了人家的镯子啦！' },
+  ],
+});

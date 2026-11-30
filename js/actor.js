@@ -43,6 +43,13 @@ function faceShapes(c) {
     if (p.forehead) out.push(FL('M 8,-292 L 13,-292 L 12,-280 L 9,-280 Z', p.forehead));                              // 印堂
     if (p.cheek) out.push(LN('M -2,-258 C 4,-252 10,-250 16,-252', p.cheek, 2.2));
   }
+  if (c.face.mark === '豆腐块') {   // 丑：眼鼻之间一块白
+    out.push(F('M 1,-279 C 8,-281 16,-281 19,-277 L 25,-262 L 21,-259 C 14,-256 6,-257 2,-260 Z', '#fbf6ea', 'style="fill-opacity:.92;stroke-width:1.4"'));
+    out.push(LN('M 5,-270 Q 10,-273 15,-270', '#2b150c', 2), LN('M 4,-276 L 12,-274', '#2b150c', 2.2));
+  }
+  if (c.face.mark === '彩旦') {    // 彩旦（媒婆）：红脸蛋、嘴角一颗痣
+    out.push(F(circ(6, -257, 6), '#e0548a', 'style="stroke:none;fill-opacity:.7"'), F(circ(15, -250, 1.8), '#1a0c06', 'style="stroke:none"'));
+  }
   out.push(LN('M -4,-268 C -10,-270 -11,-259 -5,-258', '#2b150c', 2));                 // 耳
   return out;
 }
@@ -103,6 +110,81 @@ const HEADWEAR = {
   }),
 };
 
+Object.assign(HEADWEAR, {
+  // 八卦巾（诸葛亮）：高软巾，前缀八卦纹，脑后两条巾带
+  bagua: c => ({
+    shapes: [
+      F('M 19,-283 C 18,-300 10,-314 -4,-320 C -18,-322 -30,-312 -32,-296 C -33,-284 -30,-272 -24,-264 L -16,-266 C -14,-276 -4,-282 19,-279 Z', c.hat || '#2a2a3a'),
+      LN('M 18,-281 C 4,-286 -10,-283 -18,-270', '#e9b232', 2.4),
+      LN('M -2,-308 L 8,-306 M -3,-302 L 2,-301.5 M 5,-301 L 9,-300.5 M -4,-296 L 9,-294', '#e9b232', 1.6),
+    ],
+    tailPivot: [-26, -300],
+    tails: [F('M -28,-302 C -38,-286 -44,-262 -46,-234 L -40,-232 C -38,-260 -32,-282 -24,-296 Z', c.hat || '#2a2a3a'),
+      F('M -30,-298 C -44,-286 -54,-266 -60,-240 L -54,-237 C -48,-262 -40,-282 -26,-292 Z', c.hat2 || '#3a3a4a')],
+  }),
+  // 霸王盔：黑盔金箍，顶上红缨，额前珠子，脑后两条红飘带
+  bawang: c => ({
+    shapes: [
+      F('M 20,-283 C 18,-300 4,-312 -10,-312 C -26,-310 -34,-294 -32,-276 L -24,-262 L -14,-266 C -14,-276 -2,-282 20,-279 Z', '#1d1512'),
+      F('M 20,-286 C 6,-292 -14,-292 -30,-282 L -30,-274 C -14,-284 6,-284 20,-278 Z', '#e1b04a', 'style="stroke-width:1.4"'),
+      F(dots(16, -282, -24, -278, 6, 2.2), '#c8281f', 'style="stroke-width:.8"'),
+      F('M -8,-312 L -4,-334 L 0,-312 Z', '#e1b04a', 'style="stroke-width:1.2"'),
+      F(circ(-4, -338, 7) + circ(-10, -332, 5) + circ(2, -332, 5), '#d0231a', 'style="stroke-width:1.2"'),
+    ],
+    tailPivot: [-28, -290],
+    tails: [F('M -30,-292 C -40,-270 -46,-240 -48,-206 L -42,-204 C -40,-238 -34,-268 -26,-288 Z', '#d0231a'), F('M -26,-288 C -32,-266 -36,-240 -36,-210 L -30,-210 C -30,-240 -26,-264 -22,-284 Z', '#b51c14')],
+  }),
+  // 王帽（帝王）：金色，前高后低，满缀珠子，两侧垂穗
+  wangmao: c => ({
+    shapes: [
+      F('M 20,-283 C 18,-296 8,-306 -4,-310 L -2,-326 L 8,-318 L 14,-330 L 18,-314 L 22,-300 Z', '#e1b04a', 'style="stroke-width:1.4"'),
+      F('M 20,-283 C 16,-300 -6,-310 -20,-304 C -32,-296 -34,-280 -28,-266 L -18,-266 C -16,-276 -4,-282 20,-279 Z', '#e1b04a'),
+      F(dots(14, -286, -20, -290, 6, 2.6) + dots(6, -298, -18, -300, 4, 2.2), '#c8281f', 'style="stroke-width:.8"'),
+      F(circ(8, -322, 3.5), '#2f7d5a', 'style="stroke-width:1"'),
+    ],
+    tailPivot: [-24, -284],
+    tails: [LN('M -24,-284 L -26,-246', '#e1b04a', 3), F(circ(-26, -242, 5) + circ(-26, -230, 4), '#c8281f', 'style="stroke-width:1"')],
+  }),
+  // 罗帽：软六角帽（丑、龙套常戴）
+  luomao: c => ({
+    shapes: [
+      F('M 19,-283 C 16,-298 0,-306 -14,-304 L -24,-312 L -30,-298 C -33,-288 -31,-274 -24,-264 L -16,-266 C -14,-276 -4,-282 19,-279 Z', c.hat || '#1d1512'),
+      LN('M 18,-281 C 4,-285 -10,-282 -18,-270', c.hatTrim || '#3a6ea5', 2.4),
+      ...(c.pompom ? [F(circ(-6, -308, 6), c.pompom, 'style="stroke-width:1"')] : []),
+    ],
+    tailPivot: [-24, -300], tails: [''],
+  }),
+  // 武生巾：硬巾，额前红绒球，脑后两条长穗
+  wusheng: c => ({
+    shapes: [
+      F('M 19,-284 C 12,-300 -12,-310 -27,-299 C -33,-289 -31,-273 -23,-263 L -14,-265 C -14,-277 -4,-283 19,-279 Z', c.hat || '#2a3a5a'),
+      LN('M 18,-281 C 4,-286 -10,-282 -18,-268', '#e9b232', 3),
+      F(circ(14, -290, 6), '#d0231a', 'style="stroke-width:1"'), F(circ(-8, -306, 5), '#d0231a', 'style="stroke-width:1"'),
+    ],
+    tailPivot: [-26, -290],
+    tails: [LN('M -26,-290 C -36,-268 -40,-240 -42,-210', '#d0231a', 3), LN('M -24,-288 C -30,-266 -32,-242 -32,-214', '#e9b232', 2.4)],
+  }),
+  // 童子髻：头顶两侧两个小髻，红头绳
+  tongzi: c => ({
+    shapes: [
+      F('M 17,-284 C 10,-297 -10,-302 -22,-294 C -30,-285 -30,-270 -23,-258 L -14,-260 C -15,-270 -12,-280 17,-280 Z', '#1c1210'),
+      F(circ(6, -300, 8) + circ(-18, -298, 8), '#1c1210'),
+      LN('M 0,-296 L 12,-296 M -24,-294 L -12,-294', '#d0231a', 2.4),
+    ],
+    tailPivot: [-18, -298], tails: [LN('M -18,-298 L -26,-276', '#d0231a', 2)],
+  }),
+  // 彩旦髻：低髻、大红花
+  caidan: c => ({
+    shapes: [
+      F('M 17,-284 C 10,-297 -10,-302 -22,-294 C -31,-286 -31,-268 -23,-251 L -14,-253 C -16,-266 -12,-280 17,-280 Z', '#1c1210'),
+      F(ell(-26, -268, 10, 13), '#1c1210'),
+      F(circ(-14, -298, 7) + circ(-6, -302, 5) + circ(-20, -304, 5), '#d0231a', 'style="stroke-width:1"'),
+    ],
+    tailPivot: [-26, -268], tails: [''],
+  }),
+});
+const HEAD_ALIAS = { 文生巾: 'jin', 发髻: 'dan', 纱帽: 'shamao', 乌纱: 'shamao', 扎巾: 'zajin', 八卦巾: 'bagua', 纶巾: 'bagua', 霸王盔: 'bawang', 王帽: 'wangmao', 罗帽: 'luomao', 武生巾: 'wusheng', 童子髻: 'tongzi', 彩旦髻: 'caidan' };
+
 /* ---------- 髯口 ---------- */
 const BEARD = {
   san: col => [F('M 13,-256 C 22,-255 25,-247 23,-236 C 22,-212 20,-192 17,-172 L 9,-176 C 10,-196 8,-220 4,-244 Z', col),
@@ -118,6 +200,33 @@ const PROPS = {
     F('M 1.5,-97 L 5.5,-97 L 5.5,-12 L 3.5,-4 L 1.5,-12 Z', '#e8eef0'), LN('M 3.5,-118 C 0,-128 -6,-134 -8,-146', '#c8281f', 2.4)],
   whip: [F('M 1,-118 L 6,-118 L 5,-30 L 2,-30 Z', '#a8622e'), F('M 3.5,-82 L 10,-76 L 3.5,-70 L -3,-76 Z M 3.5,-60 L 10,-54 L 3.5,-48 L -3,-54 Z', '#d0231a', 'style="stroke-width:1"')],
 };
+
+Object.assign(PROPS, {
+  dao: [F('M 0,-118 L 7,-118 L 7,-100 L 0,-100 Z', '#6a3b22'), F('M -5,-100 L 12,-100 L 12,-96 L -5,-96 Z', '#e9b232'),
+    F('M 1,-96 L 7,-96 C 14,-70 14,-40 6,-18 L 3,-16 C 6,-44 5,-70 1,-96 Z', '#e8eef0'), LN('M 3.5,-118 C 0,-128 -6,-132 -10,-142', '#c8281f', 2.4)],
+  yushan: [F('M 2,-112 L 6,-112 L 6,-80 L 2,-80 Z', '#6a3b22'), F('M 4,-80 C -14,-70 -16,-40 -6,-26 C 2,-20 8,-20 14,-26 C 24,-40 22,-70 4,-80 Z', '#f6ecd6', 'style="stroke-width:1.4"'),
+    LN('M 4,-78 L -6,-30 M 4,-78 L 4,-24 M 4,-78 L 14,-30', '#8a7a5a', 1)],
+  lantern: [LN('M 3,-112 L 3,-40', '#6a3b22', 3)],
+  yandai: [LN('M 3,-112 L 3,-20', '#3a2a1a', 3.2), F('M -1,-24 L 9,-24 L 9,-14 L -1,-14 Z', '#c0a060'), F('M 0,-116 L 6,-116 L 6,-110 L 0,-110 Z', '#2f7d5a')],
+});
+// 道具上会随重力下垂的部分（灯笼挂在杆头）：{ 挂点, 形状（以挂点为原点，向下） }
+const PROP_HANG = {
+  lantern: { pivot: [3, -40], shapes: [LN('M 3,-40 L 3,-30', '#2b150c', 1.2), F('M -8,-30 L 14,-30 C 22,-18 22,4 14,14 L -8,14 C -16,4 -16,-18 -8,-30 Z', '#e0482a', 'style="fill-opacity:.85"'),
+    LN('M -12,-14 L 18,-14 M -12,0 L 18,0', '#2b150c', 1, 'style="opacity:.5"'), F(ell(3, -8, 7, 9), '#ffe9a0', 'style="stroke:none;fill-opacity:.7"'), LN('M 3,14 L 3,22', '#c8281f', 2)] },
+};
+const PROP_ALIAS = { 扇: 'fan', 扇子: 'fan', 折扇: 'fan', 剑: 'sword', 宝剑: 'sword', 双剑: 'sword', 马鞭: 'whip', 鞭: 'whip', 刀: 'dao', 单刀: 'dao', 大刀: 'dao', 羽扇: 'yushan', 鹅毛扇: 'yushan', 灯: 'lantern', 灯笼: 'lantern', 烟袋: 'yandai', 烟袋锅: 'yandai' };
+const propOf = n => n && (PROPS[n] ? n : PROP_ALIAS[n]);
+
+/* ---------- 物件：可以拿在手里、递给别人、丢在地上、捡起来（"道具"是一直拿着的兵器扇子，"物件"会换手） ---------- */
+const ITEMS = {
+  璧: [F(circ(8, -100, 14) + circ(8, -100, 5), '#9fd0b0', 'style="stroke-width:1.4"'), LN(`M -2,-100 a10,10 0 0,1 20,0`, '#6aa080', 1)],
+  玉镯: [F(circ(8, -102, 8) + circ(8, -102, 5.5), '#a8e0c0', 'style="stroke-width:1.2"')],
+  书信: [F('M -2,-114 L 14,-114 L 14,-82 L -2,-82 Z', '#f6ecd2', 'style="stroke-width:1.2"'), LN('M 2,-108 L 10,-108 M 2,-102 L 10,-102 M 2,-96 L 8,-96', '#2b150c', 1)],
+  酒杯: [F('M 0,-112 L 16,-112 L 13,-100 L 3,-100 Z M 7,-100 L 9,-100 L 9,-94 L 7,-94 Z M 2,-94 L 14,-94 L 14,-91 L 2,-91 Z', '#e1b04a', 'style="stroke-width:1.2"')],
+  令箭: [F('M 6,-150 L 10,-150 L 10,-70 L 6,-70 Z', '#e9d9a8'), F('M 4,-150 L 8,-162 L 12,-150 Z', '#c8281f'), F('M 4,-80 L 12,-80 L 12,-66 L 4,-66 Z', '#c8281f')],
+};
+const ITEM_ALIAS = { 和氏璧: '璧', 玉璧: '璧', 镯子: '玉镯', 手镯: '玉镯', 信: '书信', 信件: '书信', 酒: '酒杯', 杯: '酒杯' };
+const itemOf = n => n && (ITEMS[n] ? n : ITEM_ALIAS[n]);
 
 /* ---------- 行当预设：身段（站姿/手位）、步幅、比例、默认行头 ---------- */
 const ROLES = {
@@ -142,15 +251,48 @@ const ROLES = {
     robe: { top: '#2f7d5a', bottom: '#2f7d5a', trim: '#e9b232', hem: -20, belt: 'yudai', pattern: 'tuan' }, sleeve: null,
     legs: '#1d1512', shoe: 'boot', prop: null,
     rest: { lean: -4, head: -3, shN: 8, elN: 50, shF: 12, elF: 46, thN: 8, knN: 6, thF: -10, knF: 6 } },
+  丑: { s: 1.0, stride: 84, gait: 1, speed: 160,
+    face: { kind: 'hollow', skin: '#f2d2a0', mark: '豆腐块' }, head: 'luomao', hat: '#1d1512',
+    robe: { top: '#3a6ea5', bottom: '#3a6ea5', trim: '#f6ead0', hem: -58, belt: 'sash', pattern: null }, sleeve: null, sleeveStyle: 'narrow',
+    legs: '#1d1512', shoe: 'small', prop: null,
+    femHead: 'caidan', femFace: { mark: '彩旦', skin: '#f6dcb4' },
+    rest: { lean: 7, head: 4, shN: 14, elN: 72, shF: 16, elF: 68, thN: 8, knN: 12, thF: -6, knF: 12, dip: 6 } },
+  武生: { s: 1.14, stride: 140, gait: 1, speed: 190,
+    face: { kind: 'hollow', skin: '#f0cf9c' }, head: 'wusheng', hat: '#2a3a5a',
+    robe: { top: '#1f3f6a', bottom: '#1f3f6a', trim: '#f6ead0', hem: -46, belt: 'sash', pattern: 'dots' }, sleeve: null, sleeveStyle: 'narrow',
+    legs: '#1d1512', shoe: 'boot', prop: null,
+    rest: { lean: -3, head: -3, shN: 10, elN: 30, hN: 2, shF: 12, elF: 26, hF: 2, thN: 9, thF: -11 } },
+  帝王: { s: 1.16, stride: 110, gait: .75, speed: 130,
+    face: { kind: 'hollow', skin: '#ecc897' }, head: 'wangmao', beard: { kind: 'san', color: '#1d1512' },
+    robe: { top: '#d9a62b', bottom: '#d9a62b', trim: '#c8281f', hem: -16, belt: 'yudai', pattern: 'tuan' }, sleeve: '#f6ead0', sleeveLen: 64,
+    legs: '#1d1512', shoe: 'boot', prop: null,
+    rest: { lean: -3, head: -2, shN: 14, elN: 56, shF: 10, elF: 50, thN: 4, thF: -4 } },
+  童子: { s: .82, stride: 70, gait: .9, speed: 140,
+    face: { kind: 'hollow', skin: '#f6dcb4' }, head: 'tongzi',
+    robe: { top: '#2f7d5a', bottom: '#e0548a', trim: '#f6ead0', hem: -48, belt: 'sash', pattern: null }, sleeve: null, sleeveStyle: 'narrow',
+    legs: '#e0548a', shoe: 'small', prop: null,
+    rest: { lean: 2, head: 2, shN: 10, elN: 40, shF: 8, elF: 36 } },
+  龙套: { s: 1.06, stride: 120, gait: .9, speed: 165,
+    face: { kind: 'hollow', skin: '#ecc897' }, head: 'luomao', hat: '#1d1512', hatTrim: '#e9b232', pompom: '#d0231a',
+    robe: { top: '#a3231a', bottom: '#a3231a', trim: '#e9b232', hem: -40, belt: 'sash', pattern: 'tuan' }, sleeve: null, sleeveStyle: 'narrow',
+    legs: '#1d1512', shoe: 'boot', prop: null,
+    rest: { lean: -1, head: 0, shN: 6, elN: 22, hN: 2, shF: 6, elF: 18, hF: 2, thN: 4, thF: -4 } },
 };
+const ROLE_ALIAS = { 小生: '生', 巾生: '生', 青衣: '旦', 花旦: '旦', 闺门旦: '旦', 须生: '老生', 花脸: '净', 大花脸: '净', 小花脸: '丑', 文丑: '丑', 武丑: '丑', 彩旦: '丑', 皇帝: '帝王', 王: '帝王', 娃娃生: '童子', 书童: '童子', 琴童: '童子', 兵: '龙套', 武士: '龙套', 侍卫: '龙套' };
 
 // 合并：行当预设 ← 角色覆盖（robe 等对象做一层浅合并）
 function roleCfg(spec) {
+  if (ROLE_ALIAS[spec.role]) spec = { ...spec, role: ROLE_ALIAS[spec.role], fem: spec.fem || (spec.role === '彩旦' ? 1 : undefined) };
   const base = ROLES[spec.role];
   if (!base) throw new Error(`未知行当 ${spec.role}（可用：${Object.keys(ROLES).join('、')}）`);
   const c = { ...base, ...spec };
   for (const k of ['robe', 'face', 'rest']) c[k] = { ...base[k], ...(spec[k] || {}) };
   if (spec.beard === null) c.beard = null;
+  if (HEAD_ALIAS[c.head]) c.head = HEAD_ALIAS[c.head];
+  if (!HEADWEAR[c.head]) throw new Error(`没有头茬 "${c.head}"（可用：${Object.keys(HEAD_ALIAS).join('、')}）`);
+  if (c.prop) { const p = propOf(c.prop); if (!p) throw new Error(`没有道具 "${c.prop}"（可用：${Object.keys(PROP_ALIAS).join('、')}）`); c.prop = p; }
+  if (c.fem && base.femHead && !spec.head) c.head = base.femHead;
+  if (c.fem && base.femFace) c.face = { ...c.face, ...base.femFace, ...(spec.face || {}) };
   return c;
 }
 
@@ -191,9 +333,12 @@ function robeParts(c) {
   if (R.belt === 'ribbon') top.push(F('M -23,-164 L 23,-164 L 23,-154 L -23,-154 Z', R.trim, 'style="stroke-width:1.4"'));
   if (c.back === 'thorns') top.push(LN('M -22,-206 L 22,-196 M -22,-178 L 23,-170', '#7a5a2a', 3.2));   // 绑荆条的绳
 
-  // 臂：宽袖
-  const upper = F('M -10,-234 C 4,-240 17,-234 16,-220 L 16,-176 C 16,-166 -8,-166 -10,-176 Z', R.top);
-  const fore = F('M -10,-178 C -10,-168 16,-168 16,-178 L 18,-128 L -12,-128 Z', R.top)
+  // 臂：宽袖；箭衣（武生、龙套）是窄袖加马蹄袖口
+  const narrow = c.sleeveStyle === 'narrow';
+  const upper = narrow ? F('M -8,-234 C 3,-239 13,-234 12,-222 L 11,-176 C 11,-168 -6,-168 -7,-176 Z', R.top)
+    : F('M -10,-234 C 4,-240 17,-234 16,-220 L 16,-176 C 16,-166 -8,-166 -10,-176 Z', R.top);
+  const fore = narrow ? F('M -7,-178 C -7,-170 11,-170 11,-178 L 11,-130 L -6,-130 Z', R.top) + F('M -8,-134 L 13,-134 L 14,-123 L -8,-123 Z', R.trim, 'style="stroke-width:1.4"')
+    : F('M -10,-178 C -10,-168 16,-168 16,-178 L 18,-128 L -12,-128 Z', R.top)
     + F('M -12,-133 L 18,-133 L 18,-123 L -12,-123 Z', c.sleeve ? '#f6ead0' : R.trim, 'style="stroke-width:1.4"');
   const sleeveShape = L => F(`M -12,-128 L 18,-128 C 20,-110 22,${-128 + L * .6} 20,${-128 + L} C 8,${-128 + L + 7} -4,${-128 + L + 4} -14,${-128 + L - 2} C -15,${-128 + L * .5} -13,-112 -12,-128 Z`, c.sleeve, 'style="fill-opacity:.82;stroke-width:1.4"')
     + LN(`M 2,-124 C 4,${-128 + L * .4} 3,${-128 + L * .7} 2,${-128 + L}`, '#7a6a50', 1, 'style="opacity:.5"');
@@ -233,7 +378,10 @@ function assembleBones(c, { hs, thigh, shin, shoe, skirtUp, hem, top, upper, for
     bones.push({ id: 'sleeveN', parent: 'foreN', pivot: [3, -126], z: -1, shapes: [sleeveShape(c.sleeveLen)] });
   }
   if (c.beard) bones.push({ id: 'beard', parent: 'head', pivot: [17, -254], z: 2, shapes: BEARD[c.beard.kind](c.beard.color) });
-  if (c.prop) bones.push({ id: 'prop', parent: 'foreN', pivot: PV.wrist, z: -2, shapes: PROPS[c.prop] });
+  if (c.prop) bones.push({ id: 'prop', parent: 'foreN', pivot: PV.wrist, z: -2, shapes: PROPS[propOf(c.prop)] });
+  if (c.prop && PROP_HANG[c.prop]) bones.push({ id: 'propHang', parent: 'prop', pivot: PROP_HANG[c.prop].pivot, z: 1, shapes: PROP_HANG[c.prop].shapes });
+  if (c.items && c.items.length) bones.push({ id: 'item', parent: 'foreN', pivot: PV.wrist, z: 2,
+    shapes: c.items.map((n, i) => `<g class="itm" style="display:none">${ITEMS[n].join('')}</g>`) });
   if (c.back === 'thorns') {
     let s = '';
     for (const [x0, y0, x1, y1] of [[-24, -150, -34, -300], [-18, -152, -14, -306], [-30, -156, -46, -286]]) {
@@ -248,11 +396,13 @@ function assembleBones(c, { hs, thigh, shin, shoe, skirtUp, hem, top, upper, for
 /* ---------- 参数（与武松同一套约定：肢体"向前为正"，躯干/头"前倾为正"） ---------- */
 const HU_DEF = { x: -400, y: 0, face: 1, s: 1.12, walk: 0, lean: 0, head: 0,
   thN: 0, knN: 0, thF: 0, knF: 0, foot: 0, shN: 0, elN: 0, shF: 0, elF: 0,
-  slN: 0, slF: 0, hN: 0, hF: 0, pr: 0, dip: 0, tilt: 0, talk: 0, shake: 0 };
+  slN: 0, slF: 0, hN: 0, hF: 0, pr: 0, dip: 0, tilt: 0, talk: 0, shake: 0,
+  fl: 0, bh: 0, it: 0, prg: 0 };   // fl 所在高度（城楼上为负）；bh 画在桌后；it 手里拿着第几个物件（0 = 空手）
 
 function initHuman(pp) {
   pp.hand = { N: [0, 1, 2].map(i => pp.root.querySelector('.hN' + i)), F: [0, 1, 2].map(i => pp.root.querySelector('.hF' + i)) };
   pp.handNow = { N: 0, F: 0 };
+  pp.items = [...pp.root.querySelectorAll('.itm')]; pp.itNow = 0;
 }
 
 const smooth = (a, b, v) => { const u = clamp((v - a) / (b - a)); return u * u * (3 - 2 * u); };
@@ -298,9 +448,11 @@ function rigHuman(P, t, pp, c) {
   const headW = base + hd;
   rot('tails', -headW * .8 * gk + 4 * Math.sin(TAU * .9 * t + seed) + 8 * w * Math.sin(2 * ph));
   if (pp.gs.beard) rot('beard', -headW * .75 * gk + 2 * Math.sin(TAU * .6 * t + seed) + .6 * talk);
-  if (pp.gs.prop) rot('prop', P.pr);
+  if (pp.gs.prop) rot('prop', P.pr * (1 - P.prg) + P.prg * (-(base + aN - P.elN) + 6));   // prg=1：兵器自然下垂（不用时），prg=0：按 pr 端着
+  if (pp.gs.propHang) { const pa = P.pr * (1 - P.prg) + P.prg * (-(base + aN - P.elN) + 6); rot('propHang', -(base + aN - P.elN + pa) + 3 * Math.sin(TAU * .8 * t + seed)); }
+  if (pp.items.length) { const want = Math.round(P.it); if (want !== pp.itNow) { pp.items.forEach((e, i) => { e.style.display = i + 1 === want ? '' : 'none'; }); pp.itNow = want; } }
 
 
-  const by = P.y + P.dip - w * 3.5 * (.5 + .5 * Math.cos(2 * ph));
+  const by = P.y + P.fl + P.dip - w * 3.5 * (.5 + .5 * Math.cos(2 * ph));
   pp.root.setAttribute('transform', `translate(${P.x.toFixed(1)} ${(GROUND + by).toFixed(1)}) rotate(${P.tilt.toFixed(2)}) scale(${(P.face * P.s).toFixed(3)} ${P.s})`);
 }

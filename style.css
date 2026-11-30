@@ -94,3 +94,23 @@ body.noui #frame{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;box-
 #plays a{font-size:1.9cqw;color:#f3cf86;text-decoration:none;border:1px solid #a7703a;border-radius:.4cqw;padding:.3cqw 1.2cqw;letter-spacing:.15em}
 #plays a.on{background:#5a2a14}
 
+.bkred{fill:#c0392b;fill-opacity:.22;stroke:#7a2a14;stroke-width:1.6;stroke-opacity:.6}
+.bkred2{fill:#e9b04a;fill-opacity:.22;stroke:#7a2a14;stroke-width:1.2;stroke-opacity:.5}
+.pillar{fill:#a3231a;fill-opacity:.9;stroke:#3a0c06;stroke-width:1.6}
+.yellowc{fill:#d9a62b;fill-opacity:.92;stroke:#4a2a0c;stroke-width:1.6}
+.bluec{fill:#2f5f7a;fill-opacity:.9;stroke:#14283a;stroke-width:1.6}
+.tent{fill:#5f7f6a;fill-opacity:.42;stroke:#1e3a3a;stroke-width:1.6;stroke-opacity:.6}
+.tent2{fill:#3f5f4a;fill-opacity:.7;stroke:#1e3a3a;stroke-width:1.4}
+.flag2{fill:#c8281f;fill-opacity:.9;stroke:#3a0c06;stroke-width:1.4}
+.flag3{fill:#2f6f9a;fill-opacity:.88;stroke:#14283a;stroke-width:1.4}
+.plank{fill:#a8703a;fill-opacity:.35;stroke:#3a2010;stroke-width:1.4;stroke-opacity:.6}
+.lattice{fill:#5a3418;fill-opacity:.6;stroke:#3a2010;stroke-width:1}
+.lantern{fill:#c8281f;fill-opacity:.75;stroke:#3a0c06;stroke-width:1.4}
+.wallc{fill:#d8c8a8;fill-opacity:.55;stroke:#5a4a30;stroke-width:1.4}
+.tile{fill:#3a3a40;fill-opacity:.85;stroke:#1a1a1e;stroke-width:1.2}
+.doorway{fill:#2a1a10;fill-opacity:.55}
+.door{fill:#8a3a1e;fill-opacity:.94;stroke:#2a1208;stroke-width:1.6}
+.tower{fill:#8a3a22;fill-opacity:.55;stroke:#3a1a10;stroke-width:1.4}
+.citywall{fill:#8a8478;fill-opacity:.9;stroke:#2a2420;stroke-width:1.6}
+.path{fill:#c9a77a;fill-opacity:.95}
+.tree2{fill:#4f8f6a;fill-opacity:.45;stroke:#2a5a3e;stroke-width:1.2;stroke-opacity:.5}
