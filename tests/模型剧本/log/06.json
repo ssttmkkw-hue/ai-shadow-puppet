@@ -1,0 +1,135 @@
+{
+ "id": "06",
+ "story": {
+  "title": "长坂坡",
+  "story": "长坂坡乱军之中，赵云怀抱阿斗，单枪匹马杀出重围，连斩曹军数将，回到刘备身边。刘备接过阿斗掷在地上：为你这孺子，几损我一员大将！"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 20470,
+   "usage": {
+    "completion_tokens": 945,
+    "prompt_tokens": 3421,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3421
+    },
+    "total_tokens": 4366
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 108.58352363513688,
+    "warnings": [
+     "赵云 手里没有马鞭，骑马只做身段",
+     "第19步后：赵云 与 曹将乙 站得太近（88px）",
+     "第20步后：赵云 与 曹将乙 站得太近（88px）",
+     "换场：赵云 还在台上，随暗转下场",
+     "换场：曹兵 还在台上，随暗转下场",
+     "换场：曹将甲 还在台上，随暗转下场",
+     "换场：曹将乙 还在台上，随暗转下场",
+     "刘备 手里没有婴儿，自动先\"捧\"上",
+     "第34步后：赵云 与 刘备 站得太近（84px）",
+     "第35步后：赵云 与 刘备 站得太近（84px）",
+     "第36步后：赵云 与 刘备 站得太近（84px）"
+    ]
+   },
+   "reply": "{\"title\":\"长坂坡\",\"sub\":\"单骑救主\",\"scene\":\"营帐\",\"cast\":{\"zhaoyun\":{\"role\":\"武生\",\"name\":\"赵云\",\"prop\":\"剑\",\"head\":\"武生巾\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"head\":\"夫子盔\",\"robe\":{\"top\":\"#4a6e3a\",\"bottom\":\"#4a6e3a\"}},\"caobing\":{\"role\":\"龙套\",\"name\":\"曹兵\"},\"caojiang1\":{\"role\":\"净\",\"name\":\"曹将甲\",\"face\":{\"skin\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#5a1a1a\",\"bottom\":\"#5a1a1a\"}},\"caojiang2\":{\"role\":\"净\",\"name\":\"曹将乙\",\"face\":{\"skin\":\"#8b0000\"},\"prop\":\"大刀\",\"robe\":{\"top\":\"#3a3a5a\",\"bottom\":\"#3a3a5a\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"建安十三年，长坂坡前，曹军如潮。赵子龙怀抱阿斗，单骑突围！\"},{\"who\":[\"caobing\"],\"do\":\"站班\"},{\"who\":\"caojiang1\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"勒马\"},{\"who\":\"caojiang1\",\"do\":\"指\",\"to\":\"zhaoyun\"},{\"who\":\"caojiang1\",\"do\":\"说\",\"text\":\"来将通名！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"常山赵子龙在此！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"下马\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang1\",\"n\":2},{\"who\":\"caojiang1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"caojiang2\",\"do\":\"打\",\"to\":\"zhaoyun\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang2\",\"n\":2},{\"who\":\"caojiang2\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"caobing\"],\"do\":\"后退\",\"n\":2},{\"who\":\"zhaoyun\",\"do\":\"收势\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\",\"name\":\"单骑救主\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"赵云杀出重围，来见刘备。\"},{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"zhaoyun\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"liubei\"},{\"who\":\"zhaoyun\",\"do\":\"跪\",\"to\":\"liubei\"},{\"who\":\"zhaoyun\",\"do\":\"捧\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"主公！阿斗在此，幸得保全！\",\"mood\":\"急\"},{\"who\":\"liubei\",\"do\":\"接\",\"what\":\"婴儿\",\"to\":\"zhaoyun\"},{\"who\":\"liubei\",\"do\":\"看\",\"what\":\"婴儿\"},{\"who\":\"liubei\",\"do\":\"丢\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"惊\"},{\"who\":\"liubei\",\"do\":\"怒\"},{\"who\":\"liubei\",\"do\":\"唱\",\"text\":\"为汝这孺子，几损我一员大将！\",\"mood\":\"悲\"},{\"who\":\"zhaoyun\",\"do\":\"拾\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"哭\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"云虽肝脑涂地，不能报也！\",\"mood\":\"悲\"},{\"who\":\"liubei\",\"do\":\"扶\",\"to\":\"zhaoyun\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"liubei\",\"do\":\"亮相\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 19808,
+   "usage": {
+    "completion_tokens": 1014,
+    "prompt_tokens": 4575,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4575
+    },
+    "total_tokens": 5589
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 127.11200558520437,
+    "warnings": [
+     "赵云 手里没有马鞭，骑马只做身段",
+     "第21步后：赵云 与 曹将乙 站得太近（88px）",
+     "第22步后：赵云 与 曹将乙 站得太近（88px）",
+     "刘备 手里没有婴儿，自动先\"捧\"上",
+     "第39步后：赵云 与 刘备 站得太近（84px）",
+     "第40步后：赵云 与 刘备 站得太近（84px）",
+     "第41步后：赵云 与 刘备 站得太近（84px）"
+    ]
+   },
+   "reply": "{\"title\":\"长坂坡\",\"sub\":\"单骑救主\",\"scene\":\"营帐\",\"cast\":{\"zhaoyun\":{\"role\":\"武生\",\"name\":\"赵云\",\"prop\":\"剑\",\"head\":\"武生巾\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"head\":\"夫子盔\",\"robe\":{\"top\":\"#4a6e3a\",\"bottom\":\"#4a6e3a\"}},\"caobing\":{\"role\":\"龙套\",\"name\":\"曹兵\"},\"caojiang1\":{\"role\":\"净\",\"name\":\"曹将甲\",\"face\":{\"skin\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#5a1a1a\",\"bottom\":\"#5a1a1a\"}},\"caojiang2\":{\"role\":\"净\",\"name\":\"曹将乙\",\"face\":{\"skin\":\"#8b0000\"},\"prop\":\"大刀\",\"robe\":{\"top\":\"#3a3a5a\",\"bottom\":\"#3a3a5a\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"建安十三年，长坂坡前，曹军如潮。赵子龙怀抱阿斗，单骑突围！\"},{\"who\":[\"caobing\"],\"do\":\"站班\"},{\"who\":\"caojiang1\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"勒马\"},{\"who\":\"caojiang1\",\"do\":\"指\",\"to\":\"zhaoyun\"},{\"who\":\"caojiang1\",\"do\":\"说\",\"text\":\"来将通名！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"常山赵子龙在此！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"下马\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"左\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang1\",\"n\":2},{\"who\":\"caojiang1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"caojiang2\",\"do\":\"打\",\"to\":\"zhaoyun\"},{\"who\":\"zhaoyun\",\"do\":\"后退\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang2\",\"n\":2},{\"who\":\"caojiang2\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"caobing\"],\"do\":\"后退\",\"n\":2},{\"who\":\"zhaoyun\",\"do\":\"收势\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\",\"name\":\"单骑救主\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"zhaoyun\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":[\"caobing\"],\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang1\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"赵云杀出重围，来见刘备。\"},{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"zhaoyun\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"跪\",\"to\":\"liubei\"},{\"who\":\"zhaoyun\",\"do\":\"捧\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"主公！阿斗在此，幸得保全！\",\"mood\":\"急\"},{\"who\":\"liubei\",\"do\":\"接\",\"what\":\"婴儿\",\"to\":\"zhaoyun\"},{\"who\":\"liubei\",\"do\":\"看\",\"what\":\"婴儿\"},{\"who\":\"liubei\",\"do\":\"丢\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"惊\"},{\"who\":\"liubei\",\"do\":\"怒\"},{\"who\":\"liubei\",\"do\":\"唱\",\"text\":\"为汝这孺子，几损我一员大将！\",\"mood\":\"悲\"},{\"who\":\"zhaoyun\",\"do\":\"拾\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"哭\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"云虽肝脑涂地，不能报也！\",\"mood\":\"悲\"},{\"who\":\"liubei\",\"do\":\"扶\",\"to\":\"zhaoyun\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"liubei\",\"do\":\"亮相\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 19310,
+   "usage": {
+    "completion_tokens": 1027,
+    "prompt_tokens": 5762,
+    "prompt_tokens_details": {
+     "cached_tokens": 4352,
+     "text_tokens": 5762
+    },
+    "total_tokens": 6789
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 139.61688847150668,
+    "warnings": [
+     "赵云 手里没有马鞭，骑马只做身段",
+     "刘备 手里没有婴儿，自动先\"捧\"上",
+     "第40步后：赵云 与 刘备 站得太近（84px）",
+     "第41步后：赵云 与 刘备 站得太近（84px）",
+     "第42步后：赵云 与 刘备 站得太近（84px）"
+    ]
+   },
+   "reply": "{\"title\":\"长坂坡\",\"sub\":\"单骑救主\",\"scene\":\"营帐\",\"cast\":{\"zhaoyun\":{\"role\":\"武生\",\"name\":\"赵云\",\"prop\":\"剑\",\"head\":\"武生巾\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"head\":\"夫子盔\",\"robe\":{\"top\":\"#4a6e3a\",\"bottom\":\"#4a6e3a\"}},\"caobing\":{\"role\":\"龙套\",\"name\":\"曹兵\"},\"caojiang1\":{\"role\":\"净\",\"name\":\"曹将甲\",\"face\":{\"skin\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#5a1a1a\",\"bottom\":\"#5a1a1a\"}},\"caojiang2\":{\"role\":\"净\",\"name\":\"曹将乙\",\"face\":{\"skin\":\"#8b0000\"},\"prop\":\"大刀\",\"robe\":{\"top\":\"#3a3a5a\",\"bottom\":\"#3a3a5a\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"建安十三年，长坂坡前，曹军如潮。赵子龙怀抱阿斗，单骑突围！\"},{\"who\":[\"caobing\"],\"do\":\"站班\"},{\"who\":\"caojiang1\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"勒马\"},{\"who\":\"caojiang1\",\"do\":\"指\",\"to\":\"zhaoyun\"},{\"who\":\"caojiang1\",\"do\":\"说\",\"text\":\"来将通名！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"常山赵子龙在此！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"下马\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"左外\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang1\",\"n\":2},{\"who\":\"caojiang1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"右外\"},{\"who\":\"caojiang2\",\"do\":\"打\",\"to\":\"zhaoyun\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang2\",\"n\":2},{\"who\":\"caojiang2\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"caobing\"],\"do\":\"后退\",\"n\":2},{\"who\":\"zhaoyun\",\"do\":\"收势\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\",\"name\":\"单骑救主\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"zhaoyun\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":[\"caobing\"],\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang1\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"赵云杀出重围，来见刘备。\"},{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"左\"},{\"who\":\"zhaoyun\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"跪\"},{\"who\":\"zhaoyun\",\"do\":\"捧\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"主公！阿斗在此，幸得保全！\",\"mood\":\"急\"},{\"who\":\"liubei\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"liubei\",\"do\":\"接\",\"what\":\"婴儿\",\"to\":\"zhaoyun\"},{\"who\":\"liubei\",\"do\":\"看\",\"what\":\"婴儿\"},{\"who\":\"liubei\",\"do\":\"丢\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"惊\"},{\"who\":\"liubei\",\"do\":\"怒\"},{\"who\":\"liubei\",\"do\":\"唱\",\"text\":\"为汝这孺子，几损我一员大将！\",\"mood\":\"悲\"},{\"who\":\"zhaoyun\",\"do\":\"拾\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"哭\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"云虽肝脑涂地，不能报也！\",\"mood\":\"悲\"},{\"who\":\"liubei\",\"do\":\"扶\",\"to\":\"zhaoyun\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"liubei\",\"do\":\"亮相\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\"}]}"
+  },
+  {
+   "round": 4,
+   "ms": 18576,
+   "usage": {
+    "completion_tokens": 1014,
+    "prompt_tokens": 6916,
+    "prompt_tokens_details": {
+     "cached_tokens": 5376,
+     "text_tokens": 6916
+    },
+    "total_tokens": 7930
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 138.3494282825728,
+    "warnings": [
+     "赵云 手里没有马鞭，骑马只做身段",
+     "刘备 手里没有婴儿，自动先\"捧\"上",
+     "第39步后：赵云 与 刘备 站得太近（84px）",
+     "第40步后：赵云 与 刘备 站得太近（84px）",
+     "第41步后：赵云 与 刘备 站得太近（84px）"
+    ]
+   },
+   "reply": "{\"title\":\"长坂坡\",\"sub\":\"单骑救主\",\"scene\":\"营帐\",\"cast\":{\"zhaoyun\":{\"role\":\"武生\",\"name\":\"赵云\",\"prop\":\"剑\",\"head\":\"武生巾\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"head\":\"夫子盔\",\"robe\":{\"top\":\"#4a6e3a\",\"bottom\":\"#4a6e3a\"}},\"caobing\":{\"role\":\"龙套\",\"name\":\"曹兵\"},\"caojiang1\":{\"role\":\"净\",\"name\":\"曹将甲\",\"face\":{\"skin\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#5a1a1a\",\"bottom\":\"#5a1a1a\"}},\"caojiang2\":{\"role\":\"净\",\"name\":\"曹将乙\",\"face\":{\"skin\":\"#8b0000\"},\"prop\":\"大刀\",\"robe\":{\"top\":\"#3a3a5a\",\"bottom\":\"#3a3a5a\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"建安十三年，长坂坡前，曹军如潮。赵子龙怀抱阿斗，单骑突围！\"},{\"who\":[\"caobing\"],\"do\":\"站班\"},{\"who\":\"caojiang1\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"勒马\"},{\"who\":\"caojiang1\",\"do\":\"指\",\"to\":\"zhaoyun\"},{\"who\":\"caojiang1\",\"do\":\"说\",\"text\":\"来将通名！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"常山赵子龙在此！\",\"mood\":\"怒\"},{\"who\":\"zhaoyun\",\"do\":\"下马\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"左外\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang1\",\"n\":2},{\"who\":\"caojiang1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"zhaoyun\",\"do\":\"走\",\"to\":\"右外\"},{\"who\":\"caojiang2\",\"do\":\"打\",\"to\":\"zhaoyun\"},{\"who\":\"zhaoyun\",\"do\":\"对打\",\"to\":\"caojiang2\",\"n\":2},{\"who\":\"caojiang2\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"caobing\"],\"do\":\"后退\",\"n\":2},{\"who\":\"zhaoyun\",\"do\":\"收势\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\",\"name\":\"单骑救主\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"zhaoyun\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":[\"caobing\"],\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang1\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"caojiang2\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"赵云杀出重围，来见刘备。\"},{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"zhaoyun\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhaoyun\",\"do\":\"跪\"},{\"who\":\"zhaoyun\",\"do\":\"捧\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"主公！阿斗在此，幸得保全！\",\"mood\":\"急\"},{\"who\":\"liubei\",\"do\":\"接\",\"what\":\"婴儿\",\"to\":\"zhaoyun\"},{\"who\":\"liubei\",\"do\":\"看\",\"what\":\"婴儿\"},{\"who\":\"liubei\",\"do\":\"丢\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"惊\"},{\"who\":\"liubei\",\"do\":\"怒\"},{\"who\":\"liubei\",\"do\":\"唱\",\"text\":\"为汝这孺子，几损我一员大将！\",\"mood\":\"悲\"},{\"who\":\"zhaoyun\",\"do\":\"拾\",\"what\":\"婴儿\"},{\"who\":\"zhaoyun\",\"do\":\"哭\"},{\"who\":\"zhaoyun\",\"do\":\"说\",\"text\":\"云虽肝脑涂地，不能报也！\",\"mood\":\"悲\"},{\"who\":\"liubei\",\"do\":\"扶\",\"to\":\"zhaoyun\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"liubei\",\"do\":\"亮相\"},{\"who\":\"zhaoyun\",\"do\":\"亮相\"}]}"
+  }
+ ],
+ "bestRound": 3,
+ "final": {
+  "ok": true,
+  "dur": 139.61688847150668,
+  "warnings": [
+   "赵云 手里没有马鞭，骑马只做身段",
+   "刘备 手里没有婴儿，自动先\"捧\"上",
+   "第40步后：赵云 与 刘备 站得太近（84px）",
+   "第41步后：赵云 与 刘备 站得太近（84px）",
+   "第42步后：赵云 与 刘备 站得太近（84px）"
+  ]
+ },
+ "pass": true
+}

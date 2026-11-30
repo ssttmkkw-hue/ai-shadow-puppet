@@ -1,0 +1,16 @@
+{
+ "id": "33",
+ "story": {
+  "title": "拾玉镯",
+  "story": "孙玉姣在门前喂鸡做针线，书生傅朋路过，故意丢下一只玉镯，孙玉姣害羞地拾起，被刘媒婆偷看到了。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}

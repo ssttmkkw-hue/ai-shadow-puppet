@@ -1,0 +1,64 @@
+{
+ "id": "13",
+ "story": {
+  "title": "林冲夜奔",
+  "story": "林冲被高俅陷害，风雪夜里杀了仇人，独自奔逃投奔梁山。一路上他悲愤交加，边走边唱，最后望见梁山方向，提枪而去。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 13492,
+   "usage": {
+    "completion_tokens": 577,
+    "prompt_tokens": 3413,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3413
+    },
+    "total_tokens": 3990
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 90.51974151944552,
+    "warnings": [
+     "第20步后：林冲 与 风雪 站得太近（14px）",
+     "第21步后：林冲 与 风雪 站得太近（14px）",
+     "第22步后：林冲 与 风雪 站得太近（14px）",
+     "第23步后：林冲 与 风雪 站得太近（14px）",
+     "第24步后：林冲 与 风雪 站得太近（14px）",
+     "第25步后：林冲 与 风雪 站得太近（14px）"
+    ]
+   },
+   "reply": "{\"title\":\"林冲夜奔\",\"sub\":\"风雪投山\",\"scene\":\"院门\",\"cast\":{\"linchong\":{\"role\":\"武生\",\"name\":\"林冲\",\"head\":\"扎巾\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2b3a4a\",\"bottom\":\"#2b3a4a\"}},\"gaopai\":{\"role\":\"丑\",\"name\":\"高俅爪牙\"},\"longtao\":{\"role\":\"龙套\",\"name\":\"风雪\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"林冲遭高俅陷害，风雪之夜手刃仇人，连夜奔逃。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"longtao\",\"do\":\"上场\",\"from\":\"左\"},{\"who\":\"linchong\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"linchong\",\"do\":\"停\",\"sec\":1},{\"who\":\"linchong\",\"do\":\"张望\"},{\"who\":\"linchong\",\"do\":\"擦汗\"},{\"who\":\"linchong\",\"do\":\"怒\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"高俅老贼！害我夫妻离散，家破人亡！\",\"mood\":\"怒\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"风雪漫天路茫茫，英雄末路走他乡。\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"满腔冤屈无处诉，一腔热血洒寒霜。\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"逼上梁山非我愿，从此天涯是故乡！\",\"mood\":\"急\"},{\"who\":\"gaopai\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"gaopai\",\"do\":\"指\",\"to\":\"linchong\"},{\"who\":\"gaopai\",\"do\":\"说\",\"text\":\"反贼林冲，哪里走！\",\"mood\":\"急\"},{\"who\":\"linchong\",\"do\":\"转身\"},{\"who\":\"linchong\",\"do\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"linchong\",\"do\":\"对打\",\"to\":\"gaopai\",\"n\":3},{\"who\":\"gaopai\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"linchong\",\"do\":\"收势\"},{\"who\":\"linchong\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"linchong\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"看那前方，便是梁山泊了！\",\"mood\":\"喜\"},{\"who\":\"linchong\",\"do\":\"亮相\",\"name\":\"夜奔梁山\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"linchong\",\"do\":\"下场\",\"to\":\"左\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 11732,
+   "usage": {
+    "completion_tokens": 596,
+    "prompt_tokens": 4186,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4186
+    },
+    "total_tokens": 4782
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 89.43120344129562,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"林冲夜奔\",\"sub\":\"风雪投山\",\"scene\":\"院门\",\"cast\":{\"linchong\":{\"role\":\"武生\",\"name\":\"林冲\",\"head\":\"扎巾\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2b3a4a\",\"bottom\":\"#2b3a4a\"}},\"gaopai\":{\"role\":\"丑\",\"name\":\"高俅爪牙\"},\"longtao\":{\"role\":\"龙套\",\"name\":\"风雪\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"旁白\",\"text\":\"林冲遭高俅陷害，风雪之夜手刃仇人，连夜奔逃。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"longtao\",\"do\":\"上场\",\"to\":\"左外\",\"from\":\"左\"},{\"who\":\"linchong\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"linchong\",\"do\":\"停\",\"sec\":1},{\"who\":\"linchong\",\"do\":\"张望\"},{\"who\":\"linchong\",\"do\":\"擦汗\"},{\"who\":\"linchong\",\"do\":\"怒\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"高俅老贼！害我夫妻离散，家破人亡！\",\"mood\":\"怒\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"风雪漫天路茫茫，英雄末路走他乡。\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"满腔冤屈无处诉，一腔热血洒寒霜。\",\"mood\":\"悲\"},{\"who\":\"linchong\",\"do\":\"唱\",\"text\":\"逼上梁山非我愿，从此天涯是故乡！\",\"mood\":\"急\"},{\"who\":\"gaopai\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"左\"},{\"who\":\"gaopai\",\"do\":\"指\",\"to\":\"linchong\"},{\"who\":\"gaopai\",\"do\":\"说\",\"text\":\"反贼林冲，哪里走！\",\"mood\":\"急\"},{\"who\":\"linchong\",\"do\":\"转身\"},{\"who\":\"linchong\",\"do\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"linchong\",\"do\":\"对打\",\"to\":\"gaopai\",\"n\":3},{\"who\":\"gaopai\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"linchong\",\"do\":\"收势\"},{\"who\":\"linchong\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"longtao\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"linchong\",\"do\":\"望\",\"to\":\"右\"},{\"who\":\"linchong\",\"do\":\"说\",\"text\":\"看那前方，便是梁山泊了！\",\"mood\":\"喜\"},{\"who\":\"linchong\",\"do\":\"亮相\",\"name\":\"夜奔梁山\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"linchong\",\"do\":\"下场\",\"to\":\"右\"}]}"
+  }
+ ],
+ "bestRound": 2,
+ "final": {
+  "ok": true,
+  "dur": 89.43120344129562,
+  "warnings": []
+ },
+ "pass": true
+}

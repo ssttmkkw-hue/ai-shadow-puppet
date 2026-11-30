@@ -1,0 +1,41 @@
+{
+ "id": "14",
+ "story": {
+  "title": "倒拔垂杨柳",
+  "story": "鲁智深在菜园里，一群泼皮来捣乱，被他摔进粪坑后都服了。泼皮们嫌树上老鸦吵闹，鲁智深走到树下，竟把一棵垂杨柳连根拔起，众泼皮跪地拜服。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 17007,
+   "usage": {
+    "completion_tokens": 730,
+    "prompt_tokens": 3428,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3428
+    },
+    "total_tokens": 4158
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 93.33533653846158,
+    "warnings": [
+     "鲁智深 没有髯口，\"捋髯\"只做手势"
+    ]
+   },
+   "reply": "{\"title\":\"倒拔垂杨柳\",\"sub\":\"菜园伏众\",\"scene\":\"院门\",\"cast\":{\"luzhishen\":{\"role\":\"净\",\"name\":\"鲁智深\",\"head\":\"扎巾\",\"face\":{\"skin\":\"#c47a5a\"},\"beard\":null,\"prop\":\"拐杖\"},\"popi1\":{\"role\":\"丑\",\"name\":\"泼皮甲\"},\"popi2\":{\"role\":\"丑\",\"name\":\"泼皮乙\"},\"popi3\":{\"role\":\"丑\",\"name\":\"泼皮丙\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"鲁智深看管大相国寺菜园，众泼皮常来捣乱。\"},{\"who\":\"luzhishen\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"popi1\",\"do\":\"说\",\"text\":\"新来的和尚，快出来孝敬爷爷们！\",\"mood\":\"怒\"},{\"who\":\"luzhishen\",\"do\":\"怒\"},{\"who\":\"luzhishen\",\"do\":\"走\",\"to\":\"popi1\"},{\"who\":\"luzhishen\",\"do\":\"打\",\"to\":\"popi1\"},{\"who\":\"popi1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"popi2\",\"do\":\"惊\"},{\"who\":\"popi3\",\"do\":\"惊\"},{\"who\":\"luzhishen\",\"do\":\"指\",\"to\":\"popi2\"},{\"who\":\"luzhishen\",\"do\":\"说\",\"text\":\"再敢撒野，统统丢进粪坑去！\",\"mood\":\"怒\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"跪\",\"to\":\"luzhishen\"},{\"who\":\"popi2\",\"do\":\"说\",\"text\":\"师父饶命！我等服了！\",\"mood\":\"悲\"},{\"who\":\"popi3\",\"do\":\"望\",\"to\":\"右外\"},{\"who\":\"popi3\",\"do\":\"说\",\"text\":\"树上老鸦聒噪得很，烦死人了！\"},{\"who\":\"luzhishen\",\"do\":\"起身\"},{\"who\":\"luzhishen\",\"do\":\"捋髯\"},{\"who\":\"luzhishen\",\"do\":\"说\",\"text\":\"待洒家拔了这柳树，教它安静！\",\"mood\":\"喜\"},{\"who\":\"luzhishen\",\"do\":\"走\",\"to\":\"右外\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"luzhishen\",\"do\":\"停\",\"sec\":1.5},{\"who\":\"luzhishen\",\"do\":\"亮相\",\"name\":\"倒拔垂杨柳\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"惊\"},{\"who\":\"popi1\",\"do\":\"说\",\"text\":\"我的娘！神力也！\",\"mood\":\"急\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"跪\",\"to\":\"luzhishen\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"说\",\"text\":\"师父真乃罗汉降世，我等愿终身追随！\"},{\"who\":\"luzhishen\",\"do\":\"笑\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"luzhishen\",\"do\":\"亮相\"},{\"who\":[\"popi1\",\"popi2\",\"popi3\"],\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"luzhishen\",\"do\":\"下场\",\"to\":\"右\"}]}"
+  }
+ ],
+ "bestRound": 1,
+ "final": {
+  "ok": true,
+  "dur": 93.33533653846158,
+  "warnings": [
+   "鲁智深 没有髯口，\"捋髯\"只做手势"
+  ]
+ },
+ "pass": true
+}

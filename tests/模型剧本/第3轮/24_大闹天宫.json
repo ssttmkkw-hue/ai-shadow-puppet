@@ -1,0 +1,184 @@
+{
+ "title": "大闹天宫",
+ "sub": "反天",
+ "scene": "宫殿",
+ "cast": {
+  "wukong": {
+   "role": "武生",
+   "name": "孙悟空",
+   "head": "扎巾",
+   "prop": "马鞭"
+  },
+  "yudi": {
+   "role": "帝王",
+   "name": "玉帝",
+   "head": "王帽"
+  },
+  "nezha": {
+   "role": "武生",
+   "name": "哪吒",
+   "prop": "剑"
+  },
+  "tianbing": {
+   "role": "龙套",
+   "name": "天兵"
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "who": [
+    "tianbing"
+   ],
+   "do": "站班"
+  },
+  {
+   "who": "yudi",
+   "do": "上场",
+   "to": "正座",
+   "from": "右"
+  },
+  {
+   "who": "yudi",
+   "do": "坐",
+   "at": "正座"
+  },
+  {
+   "who": "yudi",
+   "do": "说",
+   "text": "宣弼马温上殿。",
+   "mood": "平"
+  },
+  {
+   "who": "wukong",
+   "do": "上场",
+   "to": "中",
+   "from": "左"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "俺老孙当的什么弼马温？",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "原来是个养马的末等小官！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "yudi",
+   "do": "惊"
+  },
+  {
+   "who": "yudi",
+   "do": "说",
+   "text": "大胆泼猴，竟敢造反！",
+   "mood": "急"
+  },
+  {
+   "who": "yudi",
+   "do": "挥手",
+   "to": "nezha"
+  },
+  {
+   "who": "yudi",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "nezha",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "wukong",
+   "do": "对打",
+   "to": "nezha",
+   "n": 3
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "nezha"
+  },
+  {
+   "who": "nezha",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "wukong",
+   "do": "走",
+   "to": "左中"
+  },
+  {
+   "who": [
+    "tianbing"
+   ],
+   "do": "走",
+   "to": "wukong"
+  },
+  {
+   "who": "wukong",
+   "do": "翻"
+  },
+  {
+   "who": "wukong",
+   "do": "望",
+   "to": "左"
+  },
+  {
+   "who": "wukong",
+   "do": "笑"
+  },
+  {
+   "who": "wukong",
+   "do": "亮相",
+   "name": "齐天大圣"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": [
+    "tianbing"
+   ],
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "nezha",
+   "do": "起身"
+  },
+  {
+   "who": "nezha",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "wukong",
+   "do": "下场",
+   "to": "left"
+  }
+ ]
+}

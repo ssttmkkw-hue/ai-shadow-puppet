@@ -1,0 +1,258 @@
+{
+ "title": "宇宙锋",
+ "sub": "装疯拒婚",
+ "scene": "厅堂",
+ "cast": {
+  "zhaogao": {
+   "role": "净",
+   "name": "赵高",
+   "head": "纱帽",
+   "face": {
+    "skin": "#f5f5f0"
+   },
+   "beard": {
+    "kind": "san",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#2b2b2b",
+    "bottom": "#2b2b2b"
+   }
+  },
+  "yanrong": {
+   "role": "旦",
+   "name": "赵艳容",
+   "head": "发髻",
+   "robe": {
+    "top": "#d4382c",
+    "bottom": "#e8c96a"
+   }
+  },
+  "shizhe": {
+   "role": "丑",
+   "name": "内侍",
+   "head": "罗帽",
+   "robe": {
+    "top": "#6b5a3a",
+    "bottom": "#6b5a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "do": "旁白",
+   "text": "秦时，赵高欲将女儿艳容献与二世为妃。"
+  },
+  {
+   "who": "zhaogao",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "yanrong",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "zhaogao",
+   "do": "说",
+   "text": "我儿！圣上恩旨，纳你入宫为妃。",
+   "mood": "喜"
+  },
+  {
+   "who": "yanrong",
+   "do": "惊"
+  },
+  {
+   "who": "yanrong",
+   "do": "说",
+   "text": "爹爹！女儿誓死不从！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhaogao",
+   "do": "怒"
+  },
+  {
+   "who": "zhaogao",
+   "do": "说",
+   "text": "抗旨不遵，满门抄斩！",
+   "mood": "怒"
+  },
+  {
+   "who": "yanrong",
+   "do": "哭"
+  },
+  {
+   "do": "停",
+   "sec": 1
+  },
+  {
+   "do": "旁白",
+   "text": "艳容无奈，心生一计，决意装疯。"
+  },
+  {
+   "who": "yanrong",
+   "do": "笑"
+  },
+  {
+   "who": "yanrong",
+   "do": "唱",
+   "text": "忽听得玉皇爷驾临凡间！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhaogao",
+   "do": "惊"
+  },
+  {
+   "who": "zhaogao",
+   "do": "说",
+   "text": "我儿，你这是怎么了？",
+   "mood": "急"
+  },
+  {
+   "who": "yanrong",
+   "do": "指",
+   "to": "zhaogao"
+  },
+  {
+   "who": "yanrong",
+   "do": "说",
+   "text": "你是何方妖魔，敢来见我！",
+   "mood": "怒"
+  },
+  {
+   "who": "yanrong",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "zhaogao",
+   "do": "后退"
+  },
+  {
+   "who": "yanrong",
+   "do": "转身"
+  },
+  {
+   "who": "yanrong",
+   "do": "唱",
+   "text": "天兵天将听我言，拿住那老贼下油锅！",
+   "mood": "怒"
+  },
+  {
+   "who": "shizhe",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "shizhe",
+   "do": "捧",
+   "what": "令箭"
+  },
+  {
+   "who": "shizhe",
+   "do": "说",
+   "text": "相爷，万岁催妆来了！",
+   "mood": "急"
+  },
+  {
+   "who": "yanrong",
+   "do": "张望"
+  },
+  {
+   "who": "yanrong",
+   "do": "扑空",
+   "to": "shizhe"
+  },
+  {
+   "who": "shizhe",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "shizhe",
+   "do": "丢",
+   "what": "令箭"
+  },
+  {
+   "who": "zhaogao",
+   "do": "擦汗"
+  },
+  {
+   "who": "shizhe",
+   "do": "起身"
+  },
+  {
+   "who": "shizhe",
+   "do": "说",
+   "text": "疯了疯了！待咱家回禀万岁！",
+   "mood": "急"
+  },
+  {
+   "who": "shizhe",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "zhaogao",
+   "do": "摇头"
+  },
+  {
+   "who": "zhaogao",
+   "do": "说",
+   "text": "罢罢罢，家门不幸啊！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhaogao",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "zhaogao",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "yanrong",
+   "do": "停",
+   "sec": 1.5
+  },
+  {
+   "who": "yanrong",
+   "do": "转身"
+  },
+  {
+   "who": "yanrong",
+   "do": "哭"
+  },
+  {
+   "who": "yanrong",
+   "do": "唱",
+   "text": "纵然是装疯卖傻，也难掩满腔血泪。",
+   "mood": "悲"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "凄凉"
+  },
+  {
+   "who": "yanrong",
+   "do": "亮相",
+   "name": "装疯拒婚"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

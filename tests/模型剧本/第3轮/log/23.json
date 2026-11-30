@@ -1,0 +1,59 @@
+{
+ "id": "23",
+ "story": {
+  "title": "霸王别姬",
+  "story": "楚汉相争，项羽被围垓下，四面楚歌。虞姬为项羽舞剑解愁，随后拔剑自刎，项羽抚尸痛哭。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 14153,
+   "usage": {
+    "completion_tokens": 563,
+    "prompt_tokens": 3408,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3408
+    },
+    "total_tokens": 3971
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 82.52615384615389,
+    "warnings": [
+     "第3步「坐」：项羽 还没上场，自动补\"上场\""
+    ]
+   },
+   "reply": "{\"title\":\"霸王别姬\",\"sub\":\"垓下悲歌\",\"scene\":\"营帐\",\"cast\":{\"xiangyu\":{\"role\":\"净\",\"name\":\"项羽\",\"head\":\"霸王盔\",\"face\":{\"skin\":\"#c4a882\"},\"beard\":{\"kind\":\"san\",\"color\":\"#1a1a1a\"},\"prop\":\"剑\",\"robe\":{\"top\":\"#2b2b2b\",\"bottom\":\"#2b2b2b\"}},\"yuji\":{\"role\":\"旦\",\"name\":\"虞姬\",\"head\":\"发髻\",\"prop\":\"双剑\",\"robe\":{\"top\":\"#e83030\",\"bottom\":\"#f5f5dc\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"do\":\"旁白\",\"text\":\"楚汉相争，项羽兵困垓下，四面楚歌。\"},{\"who\":\"xiangyu\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"xiangyu\",\"do\":\"说\",\"text\":\"力拔山兮气盖世，时不利兮骓不逝。\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"唱\",\"text\":\"骓不逝兮可奈何，虞兮虞兮奈若何！\",\"mood\":\"悲\"},{\"who\":\"yuji\",\"do\":\"上场\",\"from\":\"右\"},{\"who\":\"yuji\",\"do\":\"走\",\"to\":\"xiangyu\"},{\"who\":\"yuji\",\"do\":\"说\",\"text\":\"大王休要忧虑，妾身舞剑解忧。\",\"mood\":\"平\"},{\"who\":\"xiangyu\",\"do\":\"点头\"},{\"who\":\"yuji\",\"do\":\"后退\",\"n\":1},{\"who\":\"yuji\",\"do\":\"舞剑\",\"sec\":5},{\"who\":\"xiangyu\",\"do\":\"捋髯\"},{\"who\":\"yuji\",\"do\":\"收势\"},{\"who\":\"yuji\",\"do\":\"面向\",\"to\":\"xiangyu\"},{\"who\":\"yuji\",\"do\":\"唱\",\"text\":\"汉兵已略地，四方楚歌声。\",\"mood\":\"悲\"},{\"who\":\"yuji\",\"do\":\"唱\",\"text\":\"大王意气尽，贱妾何聊生！\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"惊\"},{\"who\":\"yuji\",\"do\":\"自刎\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"xiangyu\",\"do\":\"起身\"},{\"who\":\"xiangyu\",\"do\":\"跪\",\"to\":\"yuji\"},{\"who\":\"xiangyu\",\"do\":\"哭\"},{\"who\":\"xiangyu\",\"do\":\"说\",\"text\":\"虞姬！虞姬！痛煞孤也！\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"亮相\",\"name\":\"霸王别姬\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 11767,
+   "usage": {
+    "completion_tokens": 583,
+    "prompt_tokens": 4053,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4053
+    },
+    "total_tokens": 4636
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 82.91115384615387,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"霸王别姬\",\"sub\":\"垓下悲歌\",\"scene\":\"营帐\",\"cast\":{\"xiangyu\":{\"role\":\"净\",\"name\":\"项羽\",\"head\":\"霸王盔\",\"face\":{\"skin\":\"#c4a882\"},\"beard\":{\"kind\":\"san\",\"color\":\"#1a1a1a\"},\"prop\":\"剑\",\"robe\":{\"top\":\"#2b2b2b\",\"bottom\":\"#2b2b2b\"}},\"yuji\":{\"role\":\"旦\",\"name\":\"虞姬\",\"head\":\"发髻\",\"prop\":\"双剑\",\"robe\":{\"top\":\"#e83030\",\"bottom\":\"#f5f5dc\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"do\":\"旁白\",\"text\":\"楚汉相争，项羽兵困垓下，四面楚歌。\"},{\"who\":\"xiangyu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"xiangyu\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"xiangyu\",\"do\":\"说\",\"text\":\"力拔山兮气盖世，时不利兮骓不逝。\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"唱\",\"text\":\"骓不逝兮可奈何，虞兮虞兮奈若何！\",\"mood\":\"悲\"},{\"who\":\"yuji\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"yuji\",\"do\":\"走\",\"to\":\"xiangyu\"},{\"who\":\"yuji\",\"do\":\"说\",\"text\":\"大王休要忧虑，妾身舞剑解忧。\",\"mood\":\"平\"},{\"who\":\"xiangyu\",\"do\":\"点头\"},{\"who\":\"yuji\",\"do\":\"后退\"},{\"who\":\"yuji\",\"do\":\"舞剑\",\"sec\":5},{\"who\":\"xiangyu\",\"do\":\"捋髯\"},{\"who\":\"yuji\",\"do\":\"收势\"},{\"who\":\"yuji\",\"do\":\"面向\",\"to\":\"xiangyu\"},{\"who\":\"yuji\",\"do\":\"唱\",\"text\":\"汉兵已略地，四方楚歌声。\",\"mood\":\"悲\"},{\"who\":\"yuji\",\"do\":\"唱\",\"text\":\"大王意气尽，贱妾何聊生！\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"惊\"},{\"who\":\"yuji\",\"do\":\"自刎\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"xiangyu\",\"do\":\"起身\"},{\"who\":\"xiangyu\",\"do\":\"跪\",\"to\":\"yuji\"},{\"who\":\"xiangyu\",\"do\":\"哭\"},{\"who\":\"xiangyu\",\"do\":\"说\",\"text\":\"虞姬！虞姬！痛煞孤也！\",\"mood\":\"悲\"},{\"who\":\"xiangyu\",\"do\":\"亮相\",\"name\":\"霸王别姬\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "bestRound": 2,
+ "final": {
+  "ok": true,
+  "dur": 82.91115384615387,
+  "warnings": []
+ },
+ "pass": true
+}

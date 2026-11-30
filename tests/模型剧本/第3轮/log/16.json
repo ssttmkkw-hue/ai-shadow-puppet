@@ -1,0 +1,37 @@
+{
+ "id": "16",
+ "story": {
+  "title": "贵妃醉酒",
+  "story": "杨贵妃约唐明皇在百花亭赏花饮酒，明皇却去了别处。贵妃独自饮酒，越喝越醉，又是伤心又是嗔怪，由宫女搀扶着回宫。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 14268,
+   "usage": {
+    "completion_tokens": 609,
+    "prompt_tokens": 3413,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3413
+    },
+    "total_tokens": 4022
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 88.13271794871798,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"贵妃醉酒\",\"sub\":\"百花亭\",\"scene\":\"厅堂\",\"cast\":{\"guifei\":{\"role\":\"旦\",\"name\":\"杨贵妃\",\"head\":\"发髻\",\"prop\":\"扇\",\"robe\":{\"top\":\"#c41e3a\",\"bottom\":\"#f8e8d0\"}},\"minghuang\":{\"role\":\"帝王\",\"name\":\"唐明皇\",\"head\":\"王帽\",\"robe\":{\"top\":\"#ffd700\",\"bottom\":\"#ffd700\"}},\"gongnv1\":{\"role\":\"旦\",\"name\":\"宫女甲\"},\"gongnv2\":{\"role\":\"旦\",\"name\":\"宫女乙\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":\"guifei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":[\"gongnv1\",\"gongnv2\"],\"do\":\"站班\"}],{\"who\":\"guifei\",\"do\":\"说\",\"text\":\"万岁约我百花亭赏花饮酒，好不欢喜。\",\"mood\":\"喜\"},{\"who\":\"guifei\",\"do\":\"坐\",\"at\":\"右椅\"},{\"who\":\"guifei\",\"do\":\"望\",\"to\":\"左\"},{\"do\":\"停\",\"sec\":2},{\"who\":\"guifei\",\"do\":\"张望\"},{\"who\":\"guifei\",\"do\":\"说\",\"text\":\"天色已晚，万岁为何还不来？\",\"mood\":\"急\"},{\"who\":\"gongnv1\",\"do\":\"说\",\"text\":\"启禀娘娘，万岁驾转西宫梅妃处去了。\"},{\"who\":\"guifei\",\"do\":\"惊\"},{\"who\":\"guifei\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"guifei\",\"do\":\"唱\",\"text\":\"恼恨万岁太无情，撇下妾身独自行。\",\"mood\":\"悲\"},{\"who\":\"guifei\",\"do\":\"转身\"},{\"who\":\"guifei\",\"do\":\"捧\",\"what\":\"酒杯\"},{\"who\":\"guifei\",\"do\":\"说\",\"text\":\"取酒来！\",\"mood\":\"怒\"},{\"who\":\"guifei\",\"do\":\"唱\",\"text\":\"人生在世如春梦，且自开怀饮几盅。\",\"mood\":\"悲\"},{\"who\":\"guifei\",\"do\":\"擦汗\"},{\"who\":\"guifei\",\"do\":\"笑\"},{\"who\":\"guifei\",\"do\":\"哭\"},{\"who\":\"guifei\",\"do\":\"起身\"},{\"who\":\"guifei\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"gongnv1\",\"gongnv2\"],\"do\":\"扶\",\"to\":\"guifei\"},{\"who\":\"guifei\",\"do\":\"说\",\"text\":\"搀扶回宫去吧……\",\"mood\":\"悲\"},{\"who\":\"guifei\",\"do\":\"亮相\",\"name\":\"贵妃醉酒\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"guifei\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":[\"gongnv1\",\"gongnv2\"],\"do\":\"下场\",\"to\":\"右\"}]]}"
+  }
+ ],
+ "bestRound": 1,
+ "final": {
+  "ok": true,
+  "dur": 88.13271794871798,
+  "warnings": []
+ },
+ "pass": true
+}

@@ -1,0 +1,37 @@
+{
+ "id": "27",
+ "story": {
+  "title": "坐宫",
+  "story": "杨四郎流落辽邦十五年，想回宋营看望老母，向铁镜公主吐露真情，公主答应帮他盗取令箭。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 16770,
+   "usage": {
+    "completion_tokens": 784,
+    "prompt_tokens": 3404,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3404
+    },
+    "total_tokens": 4188
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 109.11826923076931,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"四郎探母\",\"sub\":\"坐宫盗令\",\"scene\":\"厅堂\",\"cast\":{\"silang\":{\"role\":\"老生\",\"name\":\"杨四郎\",\"head\":\"扎巾\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"robe\":{\"top\":\"#4a6741\",\"bottom\":\"#4a6741\"}},\"gongzhu\":{\"role\":\"旦\",\"name\":\"铁镜公主\",\"head\":\"发髻\",\"robe\":{\"top\":\"#c93756\",\"bottom\":\"#e8b960\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"do\":\"旁白\",\"text\":\"杨四郎流落辽邦十五载，思母心切。\"},{\"who\":\"silang\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"杨延辉坐宫院自思自叹，\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"思老母想兄弟泪洒胸前。\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"捋髯\"},{\"who\":\"silang\",\"do\":\"摇头\"},{\"who\":\"gongzhu\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"gongzhu\",\"do\":\"说\",\"text\":\"驸马今日为何愁眉不展？\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"转身\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"公主！我有一事相瞒。\",\"mood\":\"急\"},{\"who\":\"gongzhu\",\"do\":\"惊\"},{\"who\":\"silang\",\"do\":\"跪\",\"to\":\"gongzhu\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"我本是杨家将名唤延辉，\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"流落番邦十五秋未归故里。\",\"mood\":\"悲\"},{\"who\":\"gongzhu\",\"do\":\"后退\"},{\"who\":\"gongzhu\",\"do\":\"停\",\"sec\":1.5},{\"who\":\"gongzhu\",\"do\":\"走\",\"to\":\"silang\"},{\"who\":\"gongzhu\",\"do\":\"扶\",\"to\":\"silang\"},{\"who\":\"gongzhu\",\"do\":\"说\",\"text\":\"既知真情，妾身岂能怪你。\",\"mood\":\"平\"},{\"who\":\"silang\",\"do\":\"起身\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"欲回宋营探母，奈何无令箭出关。\",\"mood\":\"急\"},{\"who\":\"gongzhu\",\"do\":\"点头\"},{\"who\":\"gongzhu\",\"do\":\"说\",\"text\":\"待我去母后帐中，盗取令箭！\",\"mood\":\"喜\"},{\"who\":\"silang\",\"do\":\"作揖\",\"to\":\"gongzhu\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"多谢公主大恩！\",\"mood\":\"喜\"},{\"who\":\"gongzhu\",\"do\":\"捧\",\"what\":\"令箭\"},{\"who\":\"gongzhu\",\"do\":\"递\",\"to\":\"silang\",\"what\":\"令箭\"},{\"who\":\"silang\",\"do\":\"接\",\"what\":\"令箭\"},{\"who\":\"silang\",\"do\":\"举\",\"what\":\"令箭\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},[{\"who\":\"silang\",\"do\":\"亮相\"},{\"who\":\"gongzhu\",\"do\":\"亮相\"}],{\"do\":\"旁白\",\"text\":\"四郎得令，连夜奔往宋营探母。\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"silang\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"gongzhu\",\"do\":\"下场\",\"to\":\"左\"}]}"
+  }
+ ],
+ "bestRound": 1,
+ "final": {
+  "ok": true,
+  "dur": 109.11826923076931,
+  "warnings": []
+ },
+ "pass": true
+}

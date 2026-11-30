@@ -1,0 +1,16 @@
+{
+ "id": "35",
+ "story": {
+  "title": "醉打山门",
+  "story": "鲁智深在五台山出家，下山喝醉了酒，回来砸坏山门、打倒金刚，长老无奈把他送走。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}

@@ -1,0 +1,79 @@
+{
+ "id": "24",
+ "story": {
+  "title": "大闹天宫",
+  "story": "孙悟空嫌弼马温官小，大闹天宫，与天兵天将交战，一个筋斗翻出重围。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 12652,
+   "usage": {
+    "completion_tokens": 492,
+    "prompt_tokens": 3399,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3399
+    },
+    "total_tokens": 3891
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "error": "第9步「丢」（孙悟空）：没有物件 \"马鞭\""
+   },
+   "reply": "{\"title\":\"大闹天宫\",\"sub\":\"反天\",\"scene\":\"宫殿\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"马鞭\"},\"yudi\":{\"role\":\"帝王\",\"name\":\"玉帝\",\"head\":\"王帽\"},\"nezha\":{\"role\":\"武生\",\"name\":\"哪吒\",\"prop\":\"剑\"},\"tianbing\":{\"role\":\"龙套\",\"name\":\"天兵\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":[\"tianbing\"],\"do\":\"站班\"},{\"who\":\"yudi\",\"do\":\"上场\",\"to\":\"正座\",\"from\":\"右\"},{\"who\":\"yudi\",\"do\":\"坐\",\"at\":\"正座\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"宣弼马温上殿。\",\"mood\":\"平\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"俺老孙当的什么弼马温？\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"原来是个养马的末等小官！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"丢\",\"what\":\"马鞭\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"yudi\",\"do\":\"惊\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"大胆泼猴，竟敢造反！\",\"mood\":\"急\"},{\"who\":\"yudi\",\"do\":\"挥手\",\"to\":\"nezha\"},{\"who\":\"yudi\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nezha\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"wukong\",\"do\":\"对打\",\"to\":\"nezha\",\"n\":3},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"nezha\"},{\"who\":\"nezha\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"tianbing\"],\"do\":\"走\",\"to\":\"wukong\"},{\"who\":\"wukong\",\"do\":\"翻\"},{\"who\":\"wukong\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"wukong\",\"do\":\"笑\"},{\"who\":\"wukong\",\"do\":\"亮相\",\"name\":\"齐天大圣\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 12367,
+   "usage": {
+    "completion_tokens": 492,
+    "prompt_tokens": 3933,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3933
+    },
+    "total_tokens": 4425
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 77.03004827628517,
+    "warnings": [
+     "第21步后：孙悟空 与 哪吒 站得太近（57px）",
+     "第22步后：孙悟空 与 哪吒 站得太近（57px）",
+     "第23步后：孙悟空 与 哪吒 站得太近（57px）"
+    ]
+   },
+   "reply": "{\"title\":\"大闹天宫\",\"sub\":\"反天\",\"scene\":\"宫殿\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"马鞭\"},\"yudi\":{\"role\":\"帝王\",\"name\":\"玉帝\",\"head\":\"王帽\"},\"nezha\":{\"role\":\"武生\",\"name\":\"哪吒\",\"prop\":\"剑\"},\"tianbing\":{\"role\":\"龙套\",\"name\":\"天兵\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":[\"tianbing\"],\"do\":\"站班\"},{\"who\":\"yudi\",\"do\":\"上场\",\"to\":\"正座\",\"from\":\"右\"},{\"who\":\"yudi\",\"do\":\"坐\",\"at\":\"正座\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"宣弼马温上殿。\",\"mood\":\"平\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"俺老孙当的什么弼马温？\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"原来是个养马的末等小官！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"yudi\",\"do\":\"惊\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"大胆泼猴，竟敢造反！\",\"mood\":\"急\"},{\"who\":\"yudi\",\"do\":\"挥手\",\"to\":\"nezha\"},{\"who\":\"yudi\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nezha\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"wukong\",\"do\":\"对打\",\"to\":\"nezha\",\"n\":3},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"nezha\"},{\"who\":\"nezha\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"tianbing\"],\"do\":\"走\",\"to\":\"wukong\"},{\"who\":\"wukong\",\"do\":\"翻\"},{\"who\":\"wukong\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"wukong\",\"do\":\"笑\"},{\"who\":\"wukong\",\"do\":\"亮相\",\"name\":\"齐天大圣\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 14334,
+   "usage": {
+    "completion_tokens": 543,
+    "prompt_tokens": 4552,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4552
+    },
+    "total_tokens": 5095
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 88.2203052386211,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"大闹天宫\",\"sub\":\"反天\",\"scene\":\"宫殿\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"马鞭\"},\"yudi\":{\"role\":\"帝王\",\"name\":\"玉帝\",\"head\":\"王帽\"},\"nezha\":{\"role\":\"武生\",\"name\":\"哪吒\",\"prop\":\"剑\"},\"tianbing\":{\"role\":\"龙套\",\"name\":\"天兵\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":[\"tianbing\"],\"do\":\"站班\"},{\"who\":\"yudi\",\"do\":\"上场\",\"to\":\"正座\",\"from\":\"右\"},{\"who\":\"yudi\",\"do\":\"坐\",\"at\":\"正座\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"宣弼马温上殿。\",\"mood\":\"平\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"俺老孙当的什么弼马温？\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"原来是个养马的末等小官！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"yudi\",\"do\":\"惊\"},{\"who\":\"yudi\",\"do\":\"说\",\"text\":\"大胆泼猴，竟敢造反！\",\"mood\":\"急\"},{\"who\":\"yudi\",\"do\":\"挥手\",\"to\":\"nezha\"},{\"who\":\"yudi\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nezha\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"wukong\",\"do\":\"对打\",\"to\":\"nezha\",\"n\":3},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"nezha\"},{\"who\":\"nezha\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"wukong\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":[\"tianbing\"],\"do\":\"走\",\"to\":\"wukong\"},{\"who\":\"wukong\",\"do\":\"翻\"},{\"who\":\"wukong\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"wukong\",\"do\":\"笑\"},{\"who\":\"wukong\",\"do\":\"亮相\",\"name\":\"齐天大圣\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":[\"tianbing\"],\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nezha\",\"do\":\"起身\"},{\"who\":\"nezha\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"left\"}]}"
+  }
+ ],
+ "bestRound": 3,
+ "final": {
+  "ok": true,
+  "dur": 88.2203052386211,
+  "warnings": []
+ },
+ "pass": true
+}

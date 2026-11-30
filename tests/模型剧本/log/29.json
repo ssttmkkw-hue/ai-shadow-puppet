@@ -1,0 +1,46 @@
+{
+ "id": "29",
+ "story": {
+  "title": "赵氏孤儿",
+  "story": "程婴为保住赵氏孤儿，用自己的儿子顶替，公孙杵臼舍命相助，屠岸贾被骗。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 21446,
+   "usage": {
+    "completion_tokens": 905,
+    "prompt_tokens": 3397,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3397
+    },
+    "total_tokens": 4302
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "miss": [
+     {
+      "kind": "行当",
+      "where": "bing"
+     }
+    ]
+   },
+   "reply": "{\"title\":\"赵氏孤儿\",\"sub\":\"搜孤救孤\",\"scene\":\"厅堂\",\"cast\":{\"chengying\":{\"role\":\"老生\",\"name\":\"程婴\",\"beard\":{\"kind\":\"san\",\"color\":\"#333333\"},\"robe\":{\"top\":\"#4a5d7a\",\"bottom\":\"#4a5d7a\"}},\"gongsun\":{\"role\":\"老生\",\"name\":\"公孙杵臼\",\"beard\":{\"kind\":\"man\",\"color\":\"#e8e2d4\"},\"robe\":{\"top\":\"#6b5a3a\",\"bottom\":\"#6b5a3a\"}},\"tujia\":{\"role\":\"净\",\"name\":\"屠岸贾\",\"face\":{\"skin\":\"#f0f0f0\"},\"robe\":{\"top\":\"#8b1a1a\",\"bottom\":\"#8b1a1a\"}},\"bing\":[\"龙套\",\"龙套\"]},\"script\":[{\"do\":\"旁白\",\"text\":\"晋国权臣屠岸贾，灭赵氏满门。\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},[{\"who\":\"chengying\",\"do\":\"上场\",\"from\":\"左\",\"to\":\"左中\"},{\"who\":\"gongsun\",\"do\":\"上场\",\"from\":\"右\",\"to\":\"右中\"}],{\"who\":\"chengying\",\"do\":\"捧\",\"what\":\"婴儿\"},{\"who\":\"chengying\",\"do\":\"跪\",\"to\":\"gongsun\"},{\"who\":\"chengying\",\"do\":\"说\",\"text\":\"赵氏仅存此孤，求老丈设法保全！\",\"mood\":\"悲\"},{\"who\":\"gongsun\",\"do\":\"扶\",\"to\":\"chengying\"},{\"who\":\"gongsun\",\"do\":\"说\",\"text\":\"老夫拼却性命，也要保忠良之后！\",\"mood\":\"急\"},{\"who\":\"chengying\",\"do\":\"哭\"},{\"who\":\"chengying\",\"do\":\"说\",\"text\":\"我有一子，与孤儿同庚……\",\"mood\":\"悲\"},{\"who\":\"chengying\",\"do\":\"唱\",\"text\":\"舍亲生，换赵孤，天理昭昭！\",\"mood\":\"悲\"},{\"who\":\"gongsun\",\"do\":\"惊\"},{\"who\":\"gongsun\",\"do\":\"摇头\"},{\"who\":\"gongsun\",\"do\":\"说\",\"text\":\"壮哉程婴！老夫愿以死相护！\",\"mood\":\"悲\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"屠岸贾帅帐\"},[{\"who\":\"bing\",\"do\":\"站班\"},{\"who\":\"tujia\",\"do\":\"上场\",\"to\":\"中\"}],{\"who\":\"tujia\",\"do\":\"怒\"},{\"who\":\"tujia\",\"do\":\"说\",\"text\":\"搜遍全城，定要斩草除根！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"chengying\",\"do\":\"上场\",\"from\":\"左\",\"to\":\"左中\"},{\"who\":\"chengying\",\"do\":\"跪\",\"to\":\"tujia\"},{\"who\":\"chengying\",\"do\":\"说\",\"text\":\"小人知赵氏孤儿藏处，特来告发。\",\"mood\":\"平\"},{\"who\":\"tujia\",\"do\":\"笑\"},{\"who\":\"tujia\",\"do\":\"指\",\"to\":\"chengying\"},{\"who\":\"tujia\",\"do\":\"说\",\"text\":\"好！带路！\",\"mood\":\"喜\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"gongsun\",\"do\":\"上场\",\"from\":\"右\",\"to\":\"右中\"},{\"who\":\"tujia\",\"do\":\"走\",\"to\":\"gongsun\"},{\"who\":\"tujia\",\"do\":\"打\",\"to\":\"gongsun\"},{\"who\":\"gongsun\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"gongsun\",\"do\":\"唱\",\"text\":\"奸贼休狂，忠魂不灭！\",\"mood\":\"怒\"},{\"who\":\"gongsun\",\"do\":\"自刎\"},{\"who\":\"tujia\",\"do\":\"笑\"},{\"who\":\"tujia\",\"do\":\"说\",\"text\":\"赵氏已绝，哈哈哈！\",\"mood\":\"喜\"},{\"who\":\"chengying\",\"do\":\"擦汗\"},{\"who\":\"chengying\",\"do\":\"转身\"},{\"who\":\"chengying\",\"do\":\"唱\",\"text\":\"忍看故友赴黄泉，留得孤儿在人间。\",\"mood\":\"悲\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"chengying\",\"do\":\"亮相\",\"name\":\"忍辱负重\"},{\"who\":\"chengying\",\"do\":\"下场\",\"to\":\"左\"}]}"
+  },
+  {
+   "round": 2,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": {
+  "miss": [
+   {
+    "kind": "行当",
+    "where": "bing"
+   }
+  ]
+ },
+ "pass": false
+}

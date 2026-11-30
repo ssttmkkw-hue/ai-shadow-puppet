@@ -1,0 +1,88 @@
+{
+ "id": "17",
+ "story": {
+  "title": "蒋干盗书",
+  "story": "蒋干奉曹操之命过江劝降周瑜。周瑜假装醉酒，与蒋干同榻而眠，故意让他偷看一封伪造的书信。蒋干盗书连夜逃回，曹操中计斩了蔡瑁、张允。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 20480,
+   "usage": {
+    "completion_tokens": 950,
+    "prompt_tokens": 3424,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3424
+    },
+    "total_tokens": 4374
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected ',' or ']' after array element in JSON at position 2182 (line 1 column 2183)；出错位置附近：…\",\"dir\":\"后\"},{\"who\":\"zhangyun\",\"do\":\"倒地\",\"dir\":\"后\"}],\"pause\"⟦这里⟧:1},{\"who\":\"caocao\",\"do\":\"摇头\"}…"
+   },
+   "reply": "{\"title\":\"群英会\",\"sub\":\"蒋干盗书\",\"scene\":\"营帐\",\"cast\":{\"zhouyu\":{\"role\":\"武生\",\"name\":\"周瑜\",\"head\":\"武生巾\",\"prop\":\"扇\"},\"jianggan\":{\"role\":\"丑\",\"name\":\"蒋干\",\"head\":\"文生巾\",\"prop\":\"折扇\"},\"caocao\":{\"role\":\"净\",\"name\":\"曹操\",\"face\":{\"skin\":\"#f5f5f0\"},\"beard\":{\"kind\":\"man\",\"color\":\"#2a2a2a\"},\"head\":\"纱帽\"},\"caimao\":{\"role\":\"净\",\"name\":\"蔡瑁\",\"face\":{\"skin\":\"#d4a574\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}},\"zhangyun\":{\"role\":\"净\",\"name\":\"张允\",\"face\":{\"skin\":\"#c8956e\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"赤壁之战前夕，蒋干奉曹操之命，过江劝降周瑜。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"zhouyu\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"右\"},{\"who\":\"zhouyu\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"蒋干此来，必为曹操作说客。\",\"mood\":\"平\"},{\"who\":\"zhouyu\",\"do\":\"笑\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"jianggan\",\"do\":\"作揖\",\"to\":\"zhouyu\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"公瑾别来无恙！干特来叙旧。\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"起身\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"子翼辛苦，今夜你我同榻畅饮！\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"拂袖\",\"turn\":true},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"夜深，周瑜佯装大醉，与蒋干同榻而眠。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"zhouyu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"jianggan\",\"do\":\"张望\"},{\"who\":\"jianggan\",\"do\":\"摸黑\",\"sec\":2},{\"who\":\"jianggan\",\"do\":\"拾\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"哎呀！蔡瑁张允竟暗通东吴！\",\"mood\":\"急\"},{\"who\":\"jianggan\",\"do\":\"收起\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"擦汗\"},{\"who\":\"jianggan\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"蒋干连夜逃回江北，将书信献与曹操。\"},{\"do\":\"灯光\",\"state\":\"亮\"},{\"who\":\"caocao\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"右\"},{\"who\":\"caocao\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"jianggan\",\"do\":\"跪\",\"to\":\"caocao\"},{\"who\":\"jianggan\",\"do\":\"递\",\"to\":\"caocao\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"接\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"怒\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"二贼竟敢叛我！速斩蔡瑁张允！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},[{\"who\":\"caimao\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"zhangyun\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"right\"}],[{\"who\":\"caimao\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"zhangyun\",\"do\":\"倒地\",\"dir\":\"后\"}],\"pause\":1},{\"who\":\"caocao\",\"do\":\"摇头\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"唔……老夫莫非中了周郎之计？\",\"mood\":\"悲\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"caocao\",\"do\":\"亮相\",\"name\":\"蒋干盗书\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 18456,
+   "usage": {
+    "completion_tokens": 953,
+    "prompt_tokens": 4478,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4478
+    },
+    "total_tokens": 5431
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 128.81593750000002,
+    "warnings": [
+     "换场：周瑜 还在台上，随暗转下场",
+     "换场：蒋干 还在台上，随暗转下场",
+     "第15步「倒地」：周瑜 还没上场，自动补\"上场\"",
+     "第16步「张望」：蒋干 还没上场，自动补\"上场\"",
+     "地上没有\"书信\"，当作早就在 蒋干 面前",
+     "蒋干 手里没有书信，自动先\"捧\"上"
+    ]
+   },
+   "reply": "{\"title\":\"群英会\",\"sub\":\"蒋干盗书\",\"scene\":\"营帐\",\"cast\":{\"zhouyu\":{\"role\":\"武生\",\"name\":\"周瑜\",\"head\":\"武生巾\",\"prop\":\"扇\"},\"jianggan\":{\"role\":\"丑\",\"name\":\"蒋干\",\"head\":\"文生巾\",\"prop\":\"折扇\"},\"caocao\":{\"role\":\"净\",\"name\":\"曹操\",\"face\":{\"skin\":\"#f5f5f0\"},\"beard\":{\"kind\":\"man\",\"color\":\"#2a2a2a\"},\"head\":\"纱帽\"},\"caimao\":{\"role\":\"净\",\"name\":\"蔡瑁\",\"face\":{\"skin\":\"#d4a574\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}},\"zhangyun\":{\"role\":\"净\",\"name\":\"张允\",\"face\":{\"skin\":\"#c8956e\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"赤壁之战前夕，蒋干奉曹操之命过江劝降周瑜。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"zhouyu\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"右\"},{\"who\":\"zhouyu\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"蒋干此来，必为曹操作说客。\",\"mood\":\"平\"},{\"who\":\"zhouyu\",\"do\":\"笑\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"jianggan\",\"do\":\"作揖\",\"to\":\"zhouyu\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"公瑾别来无恙！干特来叙旧。\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"起身\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"子翼辛苦，今夜同榻畅饮！\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"拂袖\",\"turn\":true},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"夜深，周瑜佯装大醉，与蒋干同榻而眠。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"zhouyu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"jianggan\",\"do\":\"张望\"},{\"who\":\"jianggan\",\"do\":\"摸黑\",\"sec\":2},{\"who\":\"jianggan\",\"do\":\"拾\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"哎呀！蔡瑁张允竟暗通东吴！\",\"mood\":\"急\"},{\"who\":\"jianggan\",\"do\":\"收起\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"擦汗\"},{\"who\":\"jianggan\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"蒋干连夜逃回江北，将书信献与曹操。\"},{\"do\":\"灯光\",\"state\":\"亮\"},{\"who\":\"caocao\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"右\"},{\"who\":\"caocao\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"jianggan\",\"do\":\"跪\",\"to\":\"caocao\"},{\"who\":\"jianggan\",\"do\":\"递\",\"to\":\"caocao\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"接\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"怒\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"二贼竟敢叛我！速斩蔡瑁张允！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},[{\"who\":\"caimao\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"right\"},{\"who\":\"zhangyun\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"right\"}],[{\"who\":\"caimao\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"zhangyun\",\"do\":\"倒地\",\"dir\":\"后\"}],{\"do\":\"停\",\"sec\":1},{\"who\":\"caocao\",\"do\":\"摇头\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"唔……老夫莫非中了周郎之计？\",\"mood\":\"悲\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"caocao\",\"do\":\"亮相\",\"name\":\"蒋干盗书\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 21054,
+   "usage": {
+    "completion_tokens": 1014,
+    "prompt_tokens": 5562,
+    "prompt_tokens_details": {
+     "cached_tokens": 4352,
+     "text_tokens": 5562
+    },
+    "total_tokens": 6576
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 141.81396381578952,
+    "warnings": [
+     "地上没有\"书信\"，当作早就在 蒋干 面前",
+     "蒋干 手里没有书信，自动先\"捧\"上"
+    ]
+   },
+   "reply": "{\"title\":\"群英会\",\"sub\":\"蒋干盗书\",\"scene\":\"营帐\",\"cast\":{\"zhouyu\":{\"role\":\"武生\",\"name\":\"周瑜\",\"head\":\"武生巾\",\"prop\":\"扇\"},\"jianggan\":{\"role\":\"丑\",\"name\":\"蒋干\",\"head\":\"文生巾\",\"prop\":\"折扇\"},\"caocao\":{\"role\":\"净\",\"name\":\"曹操\",\"face\":{\"skin\":\"#f5f5f0\"},\"beard\":{\"kind\":\"man\",\"color\":\"#2a2a2a\"},\"head\":\"纱帽\"},\"caimao\":{\"role\":\"净\",\"name\":\"蔡瑁\",\"face\":{\"skin\":\"#d4a574\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}},\"zhangyun\":{\"role\":\"净\",\"name\":\"张允\",\"face\":{\"skin\":\"#c8956e\"},\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"赤壁之战前夕，蒋干奉曹操之命过江劝降周瑜。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"zhouyu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"右\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"蒋干此来，必为曹操作说客。\",\"mood\":\"平\"},{\"who\":\"zhouyu\",\"do\":\"笑\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"jianggan\",\"do\":\"作揖\",\"to\":\"zhouyu\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"公瑾别来无恙！干特来叙旧。\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"说\",\"text\":\"子翼辛苦，今夜同榻畅饮！\",\"mood\":\"喜\"},{\"who\":\"zhouyu\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"zhouyu\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"jianggan\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"夜深，周瑜佯装大醉，与蒋干同榻而眠。\"},{\"do\":\"灯光\",\"state\":\"暗\"},{\"who\":\"zhouyu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"右\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"},{\"who\":\"zhouyu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"jianggan\",\"do\":\"张望\"},{\"who\":\"jianggan\",\"do\":\"摸黑\",\"sec\":2},{\"who\":\"jianggan\",\"do\":\"拾\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"who\":\"jianggan\",\"do\":\"说\",\"text\":\"哎呀！蔡瑁张允竟暗通东吴！\",\"mood\":\"急\"},{\"who\":\"jianggan\",\"do\":\"收起\",\"what\":\"书信\"},{\"who\":\"jianggan\",\"do\":\"擦汗\"},{\"who\":\"jianggan\",\"do\":\"下场\",\"to\":\"left\"},{\"who\":\"zhouyu\",\"do\":\"起身\"},{\"who\":\"zhouyu\",\"do\":\"下场\",\"to\":\"right\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"do\":\"换场\",\"scene\":\"营帐\",\"text\":\"蒋干连夜逃回江北，将书信献与曹操。\"},{\"do\":\"灯光\",\"state\":\"亮\"},{\"who\":\"caocao\",\"do\":\"上场\",\"to\":\"左椅\",\"from\":\"右\"},{\"who\":\"caocao\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"jianggan\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"left\"},{\"who\":\"jianggan\",\"do\":\"跪\",\"to\":\"caocao\"},{\"who\":\"jianggan\",\"do\":\"递\",\"to\":\"caocao\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"接\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"看\",\"what\":\"书信\"},{\"who\":\"caocao\",\"do\":\"怒\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"二贼竟敢叛我！速斩蔡瑁张允！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},[{\"who\":\"caimao\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"right\"},{\"who\":\"zhangyun\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"right\"}],[{\"who\":\"caimao\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"zhangyun\",\"do\":\"倒地\",\"dir\":\"后\"}],{\"do\":\"停\",\"sec\":1},{\"who\":\"caocao\",\"do\":\"摇头\"},{\"who\":\"caocao\",\"do\":\"说\",\"text\":\"唔……老夫莫非中了周郎之计？\",\"mood\":\"悲\"},{\"who\":\"jianggan\",\"do\":\"惊\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":\"caocao\",\"do\":\"亮相\",\"name\":\"蒋干盗书\"}]}"
+  }
+ ],
+ "bestRound": 3,
+ "final": {
+  "ok": true,
+  "dur": 141.81396381578952,
+  "warnings": [
+   "地上没有\"书信\"，当作早就在 蒋干 面前",
+   "蒋干 手里没有书信，自动先\"捧\"上"
+  ]
+ },
+ "pass": true
+}

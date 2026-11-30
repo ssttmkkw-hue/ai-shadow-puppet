@@ -1,0 +1,45 @@
+{
+ "id": "30",
+ "story": {
+  "title": "将相和",
+  "story": "廉颇不服蔺相如位在其上，屡次挑衅；蔺相如处处避让。廉颇得知原委后负荆请罪，二人和好。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 14857,
+   "usage": {
+    "completion_tokens": 594,
+    "prompt_tokens": 3407,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3407
+    },
+    "total_tokens": 4001
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 92.61704090909095,
+    "warnings": [
+     "换场：兵卒 还在台上，随暗转下场"
+    ]
+   },
+   "reply": "{\"title\":\"将相和\",\"sub\":\"负荆请罪\",\"scene\":\"厅堂\",\"cast\":{\"lin\":{\"role\":\"老生\",\"name\":\"蔺相如\",\"head\":\"纱帽\",\"beard\":{\"kind\":\"san\",\"color\":\"#3a3a3a\"},\"robe\":{\"top\":\"#8b0000\",\"bottom\":\"#8b0000\"}},\"lian\":{\"role\":\"净\",\"name\":\"廉颇\",\"head\":\"霸王盔\",\"face\":{\"skin\":\"#9a3324\"},\"beard\":{\"kind\":\"man\",\"color\":\"#e8e2d4\"},\"robe\":{\"top\":\"#4a5a3a\",\"bottom\":\"#4a5a3a\"}},\"longtao\":{\"role\":\"龙套\",\"name\":\"兵卒\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":[\"longtao\"],\"do\":\"站班\"},{\"who\":\"lian\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"lian\",\"do\":\"怒\"},{\"who\":\"lian\",\"do\":\"说\",\"text\":\"蔺相如口舌之徒，竟位居老夫之上！\",\"mood\":\"怒\"},{\"who\":\"lian\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"lian\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"院门\"},{\"who\":\"lin\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"lin\",\"do\":\"望\"},{\"who\":\"lin\",\"do\":\"说\",\"text\":\"廉将军来了，且回避为上。\",\"mood\":\"平\"},{\"who\":\"lin\",\"do\":\"转身\"},{\"who\":\"lin\",\"do\":\"下场\",\"to\":\"右\"},{\"do\":\"旁白\",\"text\":\"蔺相如处处避让，门客不解。相如道：强秦不敢加兵于赵，只因我二人在。\"},{\"do\":\"换场\",\"scene\":\"厅堂\"},{\"who\":\"lin\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"lian\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"lian\",\"do\":\"跪\",\"to\":\"lin\"},{\"who\":\"lian\",\"do\":\"说\",\"text\":\"鄙贱之人，不知将军宽之至此！\",\"mood\":\"悲\"},{\"who\":\"lin\",\"do\":\"惊\"},{\"who\":\"lin\",\"do\":\"扶\",\"to\":\"lian\"},{\"who\":\"lin\",\"do\":\"唱\",\"text\":\"你我同心保社稷，将相和睦赵国兴。\",\"mood\":\"喜\"},{\"who\":\"lian\",\"do\":\"作揖\",\"to\":\"lin\"},{\"who\":\"lin\",\"do\":\"作揖\",\"to\":\"lian\"},[{\"who\":\"lian\",\"do\":\"亮相\",\"name\":\"将相和\"},{\"who\":\"lin\",\"do\":\"亮相\"}],{\"do\":\"锣鼓\",\"kind\":\"收头\"},{\"who\":[\"lian\",\"lin\"],\"do\":\"下场\"}]}"
+  },
+  {
+   "round": 2,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "bestRound": 1,
+ "final": {
+  "ok": true,
+  "dur": 92.61704090909095,
+  "warnings": [
+   "换场：兵卒 还在台上，随暗转下场"
+  ]
+ },
+ "pass": true
+}

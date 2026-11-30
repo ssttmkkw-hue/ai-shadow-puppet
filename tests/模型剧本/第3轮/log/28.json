@@ -1,0 +1,61 @@
+{
+ "id": "28",
+ "story": {
+  "title": "四郎探母",
+  "story": "杨四郎深夜赶回宋营，跪见老母佘太君，母子抱头痛哭，天亮前又不得不回去。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 13940,
+   "usage": {
+    "completion_tokens": 620,
+    "prompt_tokens": 3400,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 3400
+    },
+    "total_tokens": 4020
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "miss": [
+     {
+      "kind": "程式",
+      "name": "上马",
+      "where": "第30步"
+     }
+    ]
+   },
+   "reply": "{\"title\":\"四郎探母\",\"sub\":\"夜别\",\"scene\":\"营帐\",\"cast\":{\"silang\":{\"role\":\"武生\",\"name\":\"杨四郎\",\"prop\":\"马鞭\"},\"taijun\":{\"role\":\"老旦\",\"name\":\"佘太君\",\"head\":\"老旦髻\",\"prop\":\"拐杖\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"silang\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"silang\",\"do\":\"下马\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"星夜赶回宋营，只为见娘亲一面！\",\"mood\":\"急\"},{\"who\":\"silang\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"taijun\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"右\"},{\"who\":\"silang\",\"do\":\"惊\"},{\"who\":\"silang\",\"do\":\"跪\",\"to\":\"taijun\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"不孝儿四郎，叩见母亲！\",\"mood\":\"悲\"},{\"who\":\"taijun\",\"do\":\"惊\"},{\"who\":\"taijun\",\"do\":\"哭\"},{\"who\":\"taijun\",\"do\":\"说\",\"text\":\"我的儿啊……十五年生死两茫茫！\",\"mood\":\"悲\"},{\"who\":\"taijun\",\"do\":\"扶\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"起身\"},{\"who\":\"taijun\",\"do\":\"唱\",\"text\":\"一见娇儿泪满腮，点点珠泪洒下来。\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"千拜万拜难赎罪，只盼来生报春晖。\",\"mood\":\"悲\"},{\"do\":\"旁白\",\"text\":\"忽闻谯楼更鼓响，天色将明。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"silang\",\"do\":\"张望\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"天将破晓，儿须速回辽邦！\",\"mood\":\"急\"},{\"who\":\"taijun\",\"do\":\"怒\"},{\"who\":\"taijun\",\"do\":\"说\",\"text\":\"才得相见，又要分离？\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"跪\",\"to\":\"taijun\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"若不回去，恐累及两家性命！\",\"mood\":\"急\"},{\"who\":\"taijun\",\"do\":\"摇头\"},{\"who\":\"taijun\",\"do\":\"扶\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"起身\"},{\"who\":\"silang\",\"do\":\"作揖\",\"to\":\"taijun\"},{\"who\":\"taijun\",\"do\":\"挥手\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"上马\",\"from\":\"中\"},{\"who\":\"silang\",\"do\":\"骑马\",\"to\":\"左\"},{\"who\":\"taijun\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"taijun\",\"do\":\"哭\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"taijun\",\"do\":\"亮相\",\"name\":\"别子\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 13981,
+   "usage": {
+    "completion_tokens": 607,
+    "prompt_tokens": 4094,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4094
+    },
+    "total_tokens": 4701
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 103.8756764814134,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"四郎探母\",\"sub\":\"夜别\",\"scene\":\"营帐\",\"cast\":{\"silang\":{\"role\":\"武生\",\"name\":\"杨四郎\",\"prop\":\"马鞭\"},\"taijun\":{\"role\":\"老旦\",\"name\":\"佘太君\",\"head\":\"老旦髻\",\"prop\":\"拐杖\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"silang\",\"do\":\"骑马\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"silang\",\"do\":\"下马\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"星夜赶回宋营，只为见娘亲一面！\",\"mood\":\"急\"},{\"who\":\"silang\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"taijun\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"右\"},{\"who\":\"silang\",\"do\":\"惊\"},{\"who\":\"silang\",\"do\":\"跪\",\"to\":\"taijun\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"不孝儿四郎，叩见母亲！\",\"mood\":\"悲\"},{\"who\":\"taijun\",\"do\":\"惊\"},{\"who\":\"taijun\",\"do\":\"哭\"},{\"who\":\"taijun\",\"do\":\"说\",\"text\":\"我的儿啊……十五年生死两茫茫！\",\"mood\":\"悲\"},{\"who\":\"taijun\",\"do\":\"扶\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"起身\"},{\"who\":\"taijun\",\"do\":\"唱\",\"text\":\"一见娇儿泪满腮，点点珠泪洒下来。\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"唱\",\"text\":\"千拜万拜难赎罪，只盼来生报春晖。\",\"mood\":\"悲\"},{\"do\":\"旁白\",\"text\":\"忽闻谯楼更鼓响，天色将明。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"silang\",\"do\":\"张望\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"天将破晓，儿须速回辽邦！\",\"mood\":\"急\"},{\"who\":\"taijun\",\"do\":\"怒\"},{\"who\":\"taijun\",\"do\":\"说\",\"text\":\"才得相见，又要分离？\",\"mood\":\"悲\"},{\"who\":\"silang\",\"do\":\"跪\",\"to\":\"taijun\"},{\"who\":\"silang\",\"do\":\"说\",\"text\":\"若不回去，恐累及两家性命！\",\"mood\":\"急\"},{\"who\":\"taijun\",\"do\":\"摇头\"},{\"who\":\"taijun\",\"do\":\"扶\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"起身\"},{\"who\":\"silang\",\"do\":\"作揖\",\"to\":\"taijun\"},{\"who\":\"taijun\",\"do\":\"挥手\",\"to\":\"silang\"},{\"who\":\"silang\",\"do\":\"骑马\",\"to\":\"左\"},{\"who\":\"taijun\",\"do\":\"望\",\"to\":\"left\"},{\"who\":\"taijun\",\"do\":\"哭\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"taijun\",\"do\":\"亮相\",\"name\":\"别子\"}]}"
+  }
+ ],
+ "bestRound": 2,
+ "final": {
+  "ok": true,
+  "dur": 103.8756764814134,
+  "warnings": []
+ },
+ "pass": true
+}

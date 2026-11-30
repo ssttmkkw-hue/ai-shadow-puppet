@@ -1,0 +1,17 @@
+{
+ "id": "38",
+ "story": {
+  "title": "师徒",
+  "story": "老拳师收了个调皮的小徒弟，教他扎马步，小徒弟偷懒被罚，后来认真练成了一套拳，师父哈哈大笑。",
+  "note": "普通用户写的故事，自由发挥"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}

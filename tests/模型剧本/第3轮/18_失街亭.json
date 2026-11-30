@@ -1,0 +1,243 @@
+{
+ "title": "失街亭",
+ "sub": "挥泪斩谡",
+ "scene": "营帐",
+ "cast": {
+  "kongming": {
+   "role": "老生",
+   "name": "诸葛亮",
+   "head": "八卦巾",
+   "prop": "羽扇",
+   "beard": {
+    "kind": "san",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#e8e0c8",
+    "bottom": "#e8e0c8"
+   }
+  },
+  "masu": {
+   "role": "武生",
+   "name": "马谡",
+   "head": "扎巾",
+   "robe": {
+    "top": "#5a6a7a",
+    "bottom": "#5a6a7a"
+   }
+  },
+  "zhao": {
+   "role": "老生",
+   "name": "赵云",
+   "beard": {
+    "kind": "san",
+    "color": "#e8e2d4"
+   },
+   "robe": {
+    "top": "#f0f0f0",
+    "bottom": "#f0f0f0"
+   }
+  },
+  "wei": {
+   "role": "净",
+   "name": "魏延",
+   "face": {
+    "skin": "#3a3a3a"
+   },
+   "robe": {
+    "top": "#8b0000",
+    "bottom": "#8b0000"
+   }
+  },
+  "longtao": {
+   "role": "龙套",
+   "name": "众将"
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  [
+   {
+    "who": "longtao",
+    "do": "站班"
+   },
+   {
+    "who": "kongming",
+    "do": "上场",
+    "to": "中",
+    "from": "右"
+   }
+  ],
+  {
+   "who": "kongming",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "马谡违令，失了街亭！",
+   "mood": "怒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "masu",
+   "do": "上场",
+   "to": "中",
+   "from": "左"
+  },
+  {
+   "who": "masu",
+   "do": "跪",
+   "to": "kongming"
+  },
+  {
+   "who": "masu",
+   "do": "说",
+   "text": "丞相！末将罪该万死！",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "临行再三嘱咐，你偏不听！",
+   "mood": "怒"
+  },
+  {
+   "who": "kongming",
+   "do": "转身"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "先帝白帝城托孤言犹在耳，",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "道马谡言过其实不可大用。",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "摇头"
+  },
+  {
+   "who": "kongming",
+   "do": "哭"
+  },
+  {
+   "who": "zhao",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "wei",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": [
+    "zhao",
+    "wei"
+   ],
+   "do": "跪",
+   "to": "kongming"
+  },
+  {
+   "who": "zhao",
+   "do": "说",
+   "text": "丞相开恩！幼常乃故人之子！",
+   "mood": "急"
+  },
+  {
+   "who": "wei",
+   "do": "说",
+   "text": "胜败兵家常事，望丞相饶他！",
+   "mood": "急"
+  },
+  {
+   "who": "kongming",
+   "do": "摆手"
+  },
+  {
+   "who": "kongming",
+   "do": "起身"
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "军法如山，岂能因私废公！",
+   "mood": "怒"
+  },
+  {
+   "who": "kongming",
+   "do": "擦汗"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "非是亮无情义心肠太狠，",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "唱",
+   "text": "为三军正法度挥泪斩人！",
+   "mood": "悲"
+  },
+  {
+   "who": "kongming",
+   "do": "指",
+   "to": "masu"
+  },
+  {
+   "who": "kongming",
+   "do": "说",
+   "text": "推出辕门——斩！",
+   "mood": "悲"
+  },
+  {
+   "who": "masu",
+   "do": "说",
+   "text": "谢丞相！",
+   "mood": "悲"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "凄凉"
+  },
+  {
+   "who": "masu",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "kongming",
+   "do": "哭"
+  },
+  {
+   "who": "kongming",
+   "do": "亮相",
+   "name": "挥泪斩马谡"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

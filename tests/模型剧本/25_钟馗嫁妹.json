@@ -1,0 +1,307 @@
+{
+ "title": "钟馗嫁妹",
+ "sub": "鬼王送亲",
+ "scene": "厅堂",
+ "cast": {
+  "zhongkui": {
+   "role": "净",
+   "name": "钟馗",
+   "head": "霸王盔",
+   "prop": "扇",
+   "face": {
+    "skin": "#1a1a1a"
+   },
+   "beard": {
+    "kind": "man",
+    "color": "#111111"
+   },
+   "robe": {
+    "top": "#8b0000",
+    "bottom": "#8b0000"
+   }
+  },
+  "duping": {
+   "role": "生",
+   "name": "杜平",
+   "head": "文生巾",
+   "prop": "折扇",
+   "robe": {
+    "top": "#2e5c8a",
+    "bottom": "#2e5c8a"
+   }
+  },
+  "mei": {
+   "role": "旦",
+   "name": "钟小妹",
+   "head": "发髻",
+   "robe": {
+    "top": "#cc3333",
+    "bottom": "#cc3333"
+   }
+  },
+  "xiaogui1": {
+   "role": "丑",
+   "name": "小鬼甲",
+   "head": "罗帽",
+   "prop": "灯笼",
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  },
+  "xiaogui2": {
+   "role": "丑",
+   "name": "小鬼乙",
+   "head": "罗帽",
+   "prop": "马鞭",
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  },
+  "xiaogui3": {
+   "role": "丑",
+   "name": "小鬼丙",
+   "head": "罗帽",
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "do": "旁白",
+   "text": "钟馗含冤触阶而亡，封为鬼王。感念好友杜平葬骨之恩，特率众鬼送妹出嫁。"
+  },
+  {
+   "do": "灯光",
+   "state": "暗"
+  },
+  [
+   {
+    "who": [
+     "xiaogui1",
+     "xiaogui2",
+     "xiaogui3"
+    ],
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "zhongkui",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   }
+  ],
+  {
+   "do": "灯光",
+   "state": "亮"
+  },
+  [
+   {
+    "who": "xiaogui1",
+    "do": "举",
+    "what": "灯笼"
+   },
+   {
+    "who": "xiaogui2",
+    "do": "笑"
+   },
+   {
+    "who": "xiaogui3",
+    "do": "翻"
+   }
+  ],
+  {
+   "who": "zhongkui",
+   "do": "唱",
+   "text": "生前未报知己恩，死后化作送亲人！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhongkui",
+   "do": "捋髯"
+  },
+  {
+   "who": "zhongkui",
+   "do": "说",
+   "text": "众鬼卒！吹打起来，送小姐过府！",
+   "mood": "喜"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "mei",
+    "do": "上场",
+    "to": "右中",
+    "from": "右"
+   },
+   {
+    "who": "xiaogui1",
+    "do": "走",
+    "to": "左"
+   },
+   {
+    "who": "xiaogui2",
+    "do": "走",
+    "to": "右"
+   }
+  ],
+  {
+   "who": "mei",
+   "do": "害羞"
+  },
+  {
+   "who": "zhongkui",
+   "do": "说",
+   "text": "妹子，杜兄乃当世君子，你且宽心。",
+   "to": "mei",
+   "mood": "平"
+  },
+  {
+   "who": "mei",
+   "do": "点头",
+   "n": 2
+  },
+  {
+   "who": "zhongkui",
+   "do": "挥手",
+   "to": "xiaogui1"
+  },
+  {
+   "do": "换场",
+   "scene": "厅堂",
+   "text": "杜府厅堂"
+  },
+  [
+   {
+    "who": "duping",
+    "do": "上场",
+    "to": "中",
+    "from": "右"
+   },
+   {
+    "who": "zhongkui",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "mei",
+    "do": "上场",
+    "to": "右中",
+    "from": "left"
+   }
+  ],
+  [
+   {
+    "who": "duping",
+    "do": "惊"
+   },
+   {
+    "who": "xiaogui1",
+    "do": "张望"
+   },
+   {
+    "who": "xiaogui2",
+    "do": "笑"
+   }
+  ],
+  {
+   "who": "zhongkui",
+   "do": "说",
+   "text": "杜兄！钟馗虽死，不忘旧谊。",
+   "to": "duping",
+   "mood": "急"
+  },
+  {
+   "who": "zhongkui",
+   "do": "说",
+   "text": "今将舍妹托付于你，万望善待！",
+   "to": "duping",
+   "mood": "悲"
+  },
+  {
+   "who": "duping",
+   "do": "作揖",
+   "to": "zhongkui"
+  },
+  {
+   "who": "duping",
+   "do": "说",
+   "text": "仁兄高义，杜平没齿难忘！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhongkui",
+   "do": "面向",
+   "to": "mei"
+  },
+  {
+   "who": "zhongkui",
+   "do": "说",
+   "text": "妹子，好生侍奉夫君，兄去也！",
+   "to": "mei",
+   "mood": "悲"
+  },
+  {
+   "who": "mei",
+   "do": "哭"
+  },
+  {
+   "who": "duping",
+   "do": "扶",
+   "to": "mei"
+  },
+  [
+   {
+    "who": "zhongkui",
+    "do": "亮相",
+    "name": "鬼王嫁妹"
+   },
+   {
+    "who": "duping",
+    "do": "亮相"
+   },
+   {
+    "who": "mei",
+    "do": "亮相"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  [
+   {
+    "who": "zhongkui",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "xiaogui1",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "xiaogui2",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "xiaogui3",
+    "do": "翻"
+   }
+  ]
+ ]
+}

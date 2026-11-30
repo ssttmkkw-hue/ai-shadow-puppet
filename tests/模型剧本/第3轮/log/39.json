@@ -1,0 +1,17 @@
+{
+ "id": "39",
+ "story": {
+  "title": "卖菜",
+  "story": "集市上，卖菜的老汉和买菜的大婶为一文钱争执，一个路过的书生帮他们算清了账，三人都笑了。",
+  "note": "普通用户写的故事，自由发挥"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}

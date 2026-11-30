@@ -1,0 +1,16 @@
+{
+ "id": "34",
+ "story": {
+  "title": "包公审案",
+  "story": "一个书生被诬告偷了邻居的银子，包公升堂，叫来原告被告和证人，三言两语问出破绽，当堂释放书生。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}

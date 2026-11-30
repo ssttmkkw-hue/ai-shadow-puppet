@@ -1,0 +1,16 @@
+{
+ "id": "32",
+ "story": {
+  "title": "秋江",
+  "story": "尼姑陈妙常追赶赴考的潘必正，到江边求老艄翁撑船，老艄翁故意逗她，最后划船追上去。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "callError": "Error: HTTP 503 {\"err\":\"指定模型调用失败\",\"lastError\":\"qwen3.8-max-0902: 模型 qwen3.8-max-0902 HTTP 403: Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \\\"use free tier only\\\" mode in the management console.\",\"triedModels\":[\"qwen3.8-max-0902\"]}"
+  }
+ ],
+ "final": null,
+ "pass": false
+}
