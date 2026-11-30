@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>景阳冈 · 武松打虎 — 2D 皮影戏</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="frame">
+    <svg id="stage" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="title"><div class="v big">景阳冈</div><div class="v sub">武松打虎</div></div>
+    <div id="move" class="v"></div>
+    <div id="cap"></div>
+    <div id="end"><div class="seal">终</div><div class="t">景阳冈 · 武松打虎</div></div>
+    <div id="start">
+      <div class="k">皮影戏</div>
+      <div class="s">景阳冈 · 武松打虎　约一分钟</div>
+      <button id="btnStart">开 演</button>
+      <div class="s" style="font-size:1.6cqw;opacity:.75">建议开声音（锣鼓为现场合成）　空格＝暂停　拖动进度条可回看</div>
+    </div>
+  </div>
+  <div id="bar">
+    <button id="btnPlay">暂停</button>
+    <button id="btnRe">重演</button>
+    <input id="seek" type="range" min="0" max="1000" value="0">
+    <span class="tm" id="tm">0:00</span>
+    <button id="btnSnd">声音 开</button>
+  </div>
+</div>
+<script src="js/util.js"></script>
+<script src="js/art.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/story.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
