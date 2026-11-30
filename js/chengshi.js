@@ -17,6 +17,8 @@ const BODY = ['lean', 'head', 'thN', 'knN', 'thF', 'knF', 'foot', 'shN', 'elN', 
 
 class Actor {
   constructor(id, spec, i) {
+    let holdItem = null;
+    if (spec.prop && !propOf(spec.prop) && itemOf(spec.prop)) { holdItem = itemOf(spec.prop); spec = { ...spec, prop: null }; }   // 把物件写成了道具：开场就捧在手里
     this.id = id; this.name = spec.name || id;
     this.cfg = roleCfg(spec); this.cfg.seed = i * 1.7;
     this.s = this.cfg.s; this.fem = !!this.cfg.fem; this.role = this.cfg.role; this.seatH = 92;
@@ -24,6 +26,7 @@ class Actor {
     this.rig = new Rig({ ...HU_DEF, ...this.stand, s: this.s, x: MARKS.左外 - 200 });
     this.x = MARKS.左外 - 200; this.face = 1; this.posture = 'off'; this.t = 0;
     this.fl = 0; this.hold = null; this.items = [];
+    if (holdItem) { this.hold = holdItem; this.rig.tracks.it[0].v = this.itemIndex(holdItem); }
   }
   go(t0, t1, p, e) { this.rig.go(t0, t1, p, e); if (p.x != null) this.x = p.x; if (p.face != null) this.face = p.face; if (p.fl != null) this.fl = p.fl; }
   itemIndex(name) { let i = this.items.indexOf(name); if (i < 0) { this.items.push(name); i = this.items.length - 1; } return i + 1; }
@@ -47,6 +50,7 @@ function turnTo(A, t, dir) {
 function dirTo(A, B) { return Math.sign(B.x - A.x) || A.face; }
 function walkTo(A, t, x) {
   const dist = x - A.x; if (Math.abs(dist) < 2) return t;
+  A.near = null;
   if (A.rig.at(t).bh > .5) A.go(t, t + .001, { bh: 0 });   // 从桌后的座位离开
   // 小挪步、或往身后退不远：不转身（否则会先背过身去再转回来）
   if (Math.abs(dist) < 40 || (Math.sign(dist) !== A.face && Math.abs(dist) < 130)) return stepTo(A, t, x);
@@ -92,7 +96,8 @@ function resolvePos(A, to, C) {
   if (to in MARKS) return { x: MARKS[to], floor: 0 };
   if (sc.marks && to in sc.marks) return { x: sc.marks[to].x, floor: sc.marks[to].floor || 0 };
   if (sc.seats && to in sc.seats) return { x: sc.seats[to].x, floor: sc.seats[to].floor || 0 };
-  if (C.actors[to]) return { x: nearX(A, C.actors[to]), floor: C.actors[to].fl };
+  const byName = typeof to === 'string' && (C.actors[to] || Object.values(C.actors).find(x => x.name === to));
+  if (byName) return { x: nearX(A, byName), floor: byName.fl };
   throw new Error(`不认识的位置 "${to}"（可用：${[...Object.keys(MARKS), ...Object.keys(sc.marks || {}), ...Object.keys(sc.seats || {})].join('、')}，或角色id）`);
 }
 const resolveX = (A, to, C) => resolvePos(A, to, C).x;
@@ -112,8 +117,9 @@ function target(C, id, who, allowDir) {
     const k = MARK_ALIAS[id.toLowerCase()] || id, x = k in MARKS ? MARKS[k] : (k === '左' || k === '前' ? -9999 : k === '右' ? 9999 : null);
     if (x != null) return { x: k === '左' ? -9999 : k === '右' ? 9999 : x, fl: who ? who.fl : 0, s: 1, name: k, posture: 'stand', t: 0, dummy: true };
   }
-  const B = C.actors[id]; if (!B) throw new Error(`没有角色 "${id}"`);
-  if (B === who) throw new Error('对象不能是自己');
+  let B = C.actors[id] || Object.values(C.actors).find(x => x.name === id);   // 也认显示名（"跪 秦王"）
+  if (!B) throw new Error(`没有角色 "${id}"`);
+  if (B === who) { const o = nearest(C, who); if (!o) throw new Error('对象不能是自己'); C.warnings.push(`${who.name} 的对象写成了自己，改为最近的 ${o.name}`); B = o; }
   return B;
 }
 const sentences = s => (String(s).match(/[^。！？!?；;]+[。！？!?；;]*/g) || [String(s)]).map(x => x.trim()).filter(Boolean);
@@ -255,6 +261,7 @@ const DO = {
         t = Math.max(t, B.t);
         t = walkTo(A, t, B.x - B.face * gapOf(A, B) * .5); t = turnTo(A, t, dirTo(A, B));
         A.go(t, t + .5, { shN: 58, elN: 46, shF: 40, elF: 60, hN: 0, hF: 0, lean: A.restPose().lean + 10, head: A.restPose().head + 4 });
+        A.near = B;   // 搀扶着：两人贴近是故意的
         return t + 1.2;
       }
       if (B.posture !== 'kneel' && B.posture !== 'down') throw new Error(`${B.name} 没有跪着或倒地，不能扶`);
@@ -387,6 +394,7 @@ function compilePlay(json) {
   // 舞台指令：没有 who 的步骤
   const DIRECT = {
     旁白(a, t) { for (const seg of sentences(a.text || '')) { const d = clamp(.8 + seg.length * .2, 1.8, 7); C.caps.push([t, t + d, seg, null]); t += d + .1; } return t; },
+    停(a, t) { return t + (+a.sec || 1); },
     灯光(a, t) { const lv = /暗|黑|灭/.test(a.state || '') ? .35 : 1; C.stage.go(t, t + .9, { light: lv }); return t + .9; },
     锣鼓(a, t) { return luogu(C, t, a.kind || '急急风'); },
     换场(a, t) {   // 暗转：全黑 → 换布景、台上的人下去 → 亮
@@ -414,7 +422,8 @@ function compilePlay(json) {
       const a = { ...a0 }; if (DO_ALIAS[a.do]) { C.warnings.push(`第${i + 1}步：把"${a.do}"当作"${DO_ALIAS[a.do]}"`); a.do = DO_ALIAS[a.do]; }
       if (Array.isArray(a.who)) {
         const n = a.who.length;
-        a.who.forEach((w, k) => acts.push({ ...a, who: w, delay: (+a.delay || 0) + k * .15, _k: k, _n: n, _group: a.who }));
+        const gk = a.who.slice().sort().join(',');
+        a.who.forEach((w, k) => { if (C.actors[w]) C.actors[w].group = gk; acts.push({ ...a, who: w, delay: (+a.delay || 0) + k * .15, _k: k, _n: n, _group: a.who }); });
       } else acts.push(a);
     }
     steps.push([+T.toFixed(2), acts.map(a => (a.who ? (C.actors[a.who] || {}).name + '·' : '') + a.do).join(' + ')]);
@@ -449,7 +458,7 @@ function compilePlay(json) {
     // 站位检查：台上两人靠得太近会叠在一起（不同高度的不算）
     const on = Object.values(C.actors).filter(a => a.posture !== 'off');
     for (let p = 0; p < on.length; p++) for (let q = p + 1; q < on.length; q++)
-      if (Math.abs(on[p].fl - on[q].fl) < 1 && !(on[p].role === '龙套' && on[q].role === '龙套') && Math.abs(on[p].x - on[q].x) < 95 * (on[p].s + on[q].s) / 2) C.warnings.push(`第${i + 1}步后：${on[p].name} 与 ${on[q].name} 站得太近（${Math.round(Math.abs(on[p].x - on[q].x))}px）`);
+      if (Math.abs(on[p].fl - on[q].fl) < 1 && !(on[p].role === '龙套' && on[q].role === '龙套') && !(on[p].group && on[p].group === on[q].group) && on[p].near !== on[q] && on[q].near !== on[p] && Math.abs(on[p].x - on[q].x) < 95 * (on[p].s + on[q].s) / 2) C.warnings.push(`第${i + 1}步后：${on[p].name} 与 ${on[q].name} 站得太近（${Math.round(Math.abs(on[p].x - on[q].x))}px）`);
     T = end + GAP;
   });
 
@@ -487,7 +496,7 @@ function luogu(C, t, kind) {
 /* 给模型看的"程式清单"（以后接用户输入时直接塞进提示词） */
 function chengshiCatalog() {
   return Object.entries(DO).map(([k, v]) => `${k}(${v.args})：${v.doc}`).concat([
-    '—— 舞台指令（不写 who）——',
+    '—— 舞台指令（不写 who）——', '停(sec)：全场停顿',
     '旁白(text)：无角色的说明字幕',
     '灯光(state)：暗|亮（暗场，比如摸黑的戏）',
     `锣鼓(kind)：${Object.keys(LUOGU).join('|')}（合成近似）`,
@@ -510,10 +519,10 @@ function lintPlay(json) {
     const role = ROLES[spec.role] ? spec.role : ROLE_ALIAS[spec.role];
     if (!role) add('行当', spec.role, id);
     if (spec.head && !HEADWEAR[spec.head] && !HEAD_ALIAS[spec.head]) add('头茬', spec.head, id);
-    if (spec.prop && !propOf(spec.prop)) add('道具', spec.prop, id);
+    if (spec.prop && !propOf(spec.prop) && !itemOf(spec.prop)) add('道具', spec.prop, id);
     if (spec.beard && spec.beard.kind && !BEARD[spec.beard.kind]) add('髯口', spec.beard.kind, id);
   }
-  const ids = new Set(Object.keys(json.cast)), known = new Set(['who', 'do', 'delay']), DIR = ['旁白', '灯光', '锣鼓', '换场'];
+  const ids = new Set([...Object.keys(json.cast), ...Object.values(json.cast).map(c => c.name)]), DIR = ['旁白', '灯光', '锣鼓', '换场', '停'];
   json.script.forEach((step, i) => (Array.isArray(step) ? step : [step]).forEach(a => {
     const where = `第${i + 1}步`, d = DO_ALIAS[a.do] || a.do;
     if (!a.who) { if (!DIR.includes(d)) add('舞台指令', a.do, where); return; }
@@ -521,7 +530,7 @@ function lintPlay(json) {
     const def = DO[d];
     if (!def) { add('程式', a.do, where); return; }
     const args = def.args.replace(/\?/g, '').split(/\s+/).filter(Boolean);
-    for (const k of Object.keys(a)) if (!known.has(k) && !args.includes(k)) add('参数', `${d}.${k}`, where);
+    // 多写的参数不算缺口（编译时会被忽略）
     for (const k of ['to', 'at', 'from']) {
       const v = a[k]; if (v == null || typeof v === 'number') continue;
       if (!(v in MARKS) && !places.has(v) && !ids.has(v) && !(String(v).toLowerCase() in MARK_ALIAS) && !(['左', '右', '前'].includes(v))) add('站位', v, where);

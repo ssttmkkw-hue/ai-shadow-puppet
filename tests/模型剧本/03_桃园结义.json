@@ -1,0 +1,232 @@
+{
+ "title": "桃园结义",
+ "sub": "焚香结拜",
+ "scene": "院门",
+ "cast": {
+  "liubei": {
+   "role": "老生",
+   "name": "刘备",
+   "head": "纶巾",
+   "beard": {
+    "kind": "san",
+    "color": "#3a2a1a"
+   },
+   "robe": {
+    "top": "#5c7a3a",
+    "bottom": "#4a6630"
+   }
+  },
+  "guanyu": {
+   "role": "红生",
+   "name": "关羽",
+   "head": "绿巾",
+   "prop": "青龙偃月刀",
+   "face": {
+    "skin": "#cc3333"
+   },
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#2e6b2e",
+    "bottom": "#2e6b2e"
+   }
+  },
+  "zhangfei": {
+   "role": "净",
+   "name": "张飞",
+   "head": "扎巾",
+   "prop": "鞭",
+   "face": {
+    "skin": "#2a2a2a"
+   },
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "guanyu",
+    "do": "上场",
+    "to": "中",
+    "from": "右"
+   },
+   {
+    "who": "zhangfei",
+    "do": "上场",
+    "to": "右中",
+    "from": "right"
+   }
+  ],
+  {
+   "do": "停",
+   "sec": 1.5
+  },
+  {
+   "do": "旁白",
+   "text": "东汉末年，天下大乱。刘关张三人志同道合，相约桃园结义。"
+  },
+  {
+   "who": "zhangfei",
+   "do": "说",
+   "text": "俺张飞今日得遇二位英雄，三生有幸！",
+   "mood": "喜"
+  },
+  {
+   "who": "guanyu",
+   "do": "捋髯"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "关某愿与二位兄长共图大业。",
+   "mood": "平"
+  },
+  {
+   "who": "liubei",
+   "do": "点头",
+   "n": 3
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "既如此，你我当焚香告天，结为异姓兄弟。",
+   "mood": "喜"
+  },
+  {
+   "who": [
+    "liubei",
+    "guanyu",
+    "zhangfei"
+   ],
+   "do": "跪"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "liubei",
+   "do": "唱",
+   "text": "念刘备、关羽、张飞，虽然异姓，既结为兄弟。",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "唱",
+   "text": "同心协力，救困扶危，上报国家，下安黎庶。",
+   "mood": "平"
+  },
+  {
+   "who": "zhangfei",
+   "do": "唱",
+   "text": "不求同年同月同日生，只愿同年同月同日死！",
+   "mood": "急"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": [
+    "liubei",
+    "guanyu",
+    "zhangfei"
+   ],
+   "do": "起身"
+  },
+  {
+   "who": "liubei",
+   "do": "面向",
+   "to": "guanyu"
+  },
+  {
+   "who": "guanyu",
+   "do": "作揖",
+   "to": "liubei"
+  },
+  {
+   "who": "zhangfei",
+   "do": "作揖",
+   "to": "liubei"
+  },
+  {
+   "who": "zhangfei",
+   "do": "作揖",
+   "to": "guanyu"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "二弟！三弟！",
+   "mood": "喜"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "大哥！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhangfei",
+   "do": "笑"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "亮相"
+   },
+   {
+    "who": "guanyu",
+    "do": "亮相",
+    "delay": 0.2
+   },
+   {
+    "who": "zhangfei",
+    "do": "亮相",
+    "delay": 0.4
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "guanyu",
+    "do": "下场",
+    "to": "左",
+    "delay": 0.8
+   },
+   {
+    "who": "zhangfei",
+    "do": "下场",
+    "to": "左",
+    "delay": 1.6
+   }
+  ]
+ ]
+}

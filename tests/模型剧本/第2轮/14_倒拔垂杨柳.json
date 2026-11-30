@@ -1,0 +1,323 @@
+{
+ "title": "倒拔垂杨柳",
+ "sub": "菜园伏众",
+ "scene": "院门",
+ "cast": {
+  "luzhishen": {
+   "role": "净",
+   "name": "鲁智深",
+   "beard": {
+    "kind": "san",
+    "color": "#2a1a14"
+   },
+   "robe": {
+    "top": "#5a4a3a",
+    "bottom": "#5a4a3a"
+   }
+  },
+  "popi1": {
+   "role": "丑",
+   "name": "泼皮甲",
+   "robe": {
+    "top": "#8b7d6b",
+    "bottom": "#8b7d6b"
+   }
+  },
+  "popi2": {
+   "role": "丑",
+   "name": "泼皮乙",
+   "robe": {
+    "top": "#7a6b5a",
+    "bottom": "#7a6b5a"
+   }
+  },
+  "popi3": {
+   "role": "丑",
+   "name": "泼皮丙",
+   "robe": {
+    "top": "#6b5c4a",
+    "bottom": "#6b5c4a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "do": "旁白",
+   "text": "鲁智深看管大相国寺菜园，众泼皮常来捣乱。"
+  },
+  {
+   "who": "luzhishen",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "popi1",
+   "do": "上场",
+   "to": "左外",
+   "from": "左"
+  },
+  {
+   "who": "popi2",
+   "do": "上场",
+   "to": "左",
+   "from": "左"
+  },
+  {
+   "who": "popi3",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "popi1",
+   "do": "说",
+   "text": "这和尚新来乍到，咱们给他点颜色瞧瞧！",
+   "mood": "喜"
+  },
+  {
+   "who": "luzhishen",
+   "do": "望",
+   "to": "popi1"
+  },
+  {
+   "who": "luzhishen",
+   "do": "怒"
+  },
+  {
+   "who": "luzhishen",
+   "do": "唱",
+   "text": "洒家在此看菜园，尔等泼皮敢翻天！",
+   "mood": "怒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "luzhishen",
+   "do": "走",
+   "to": "popi1"
+  },
+  {
+   "who": "luzhishen",
+   "do": "打",
+   "to": "popi1"
+  },
+  {
+   "who": "popi1",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "luzhishen",
+   "do": "走",
+   "to": "popi2"
+  },
+  {
+   "who": "luzhishen",
+   "do": "打",
+   "to": "popi2"
+  },
+  {
+   "who": "popi2",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "popi3",
+   "do": "惊"
+  },
+  {
+   "who": "popi3",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi1",
+   "do": "起身"
+  },
+  {
+   "who": "popi2",
+   "do": "起身"
+  },
+  {
+   "who": "popi1",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi2",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi1",
+   "do": "说",
+   "text": "师父饶命！我等服了！",
+   "mood": "悲"
+  },
+  {
+   "who": "luzhishen",
+   "do": "笑"
+  },
+  {
+   "who": "luzhishen",
+   "do": "说",
+   "text": "既知洒家厉害，往后休要撒野！",
+   "mood": "平"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "do": "旁白",
+   "text": "忽听树上老鸦聒噪，众泼皮嫌吵。"
+  },
+  {
+   "who": "popi1",
+   "do": "起身"
+  },
+  {
+   "who": "popi2",
+   "do": "起身"
+  },
+  {
+   "who": "popi3",
+   "do": "起身"
+  },
+  {
+   "who": "popi2",
+   "do": "指",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi2",
+   "do": "说",
+   "text": "师父，那树上老鸦叫得人心烦！",
+   "mood": "急"
+  },
+  {
+   "who": "luzhishen",
+   "do": "望"
+  },
+  {
+   "who": "luzhishen",
+   "do": "捋髯"
+  },
+  {
+   "who": "luzhishen",
+   "do": "说",
+   "text": "待洒家将这树连根拔了，看它还叫不叫！",
+   "mood": "喜"
+  },
+  {
+   "who": "luzhishen",
+   "do": "走",
+   "to": "右中"
+  },
+  {
+   "who": "luzhishen",
+   "do": "亮相",
+   "name": "倒拔垂杨柳"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "popi1",
+   "do": "惊"
+  },
+  {
+   "who": "popi2",
+   "do": "惊"
+  },
+  {
+   "who": "popi3",
+   "do": "惊"
+  },
+  {
+   "who": "luzhishen",
+   "do": "唱",
+   "text": "力拔山兮气盖世，垂杨柳下显神威！",
+   "mood": "喜"
+  },
+  {
+   "who": "popi1",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi2",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi3",
+   "do": "跪",
+   "to": "luzhishen"
+  },
+  {
+   "who": "popi1",
+   "do": "说",
+   "text": "师父真乃罗汉降世！",
+   "mood": "喜"
+  },
+  {
+   "who": "luzhishen",
+   "do": "笑"
+  },
+  {
+   "who": "luzhishen",
+   "do": "摆手"
+  },
+  {
+   "who": "luzhishen",
+   "do": "说",
+   "text": "起来起来，随洒家吃酒去！",
+   "mood": "喜"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  {
+   "who": "popi1",
+   "do": "起身"
+  },
+  {
+   "who": "popi2",
+   "do": "起身"
+  },
+  {
+   "who": "popi3",
+   "do": "起身"
+  },
+  {
+   "who": "luzhishen",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "popi1",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "popi2",
+   "do": "下场",
+   "to": "right"
+  },
+  {
+   "who": "popi3",
+   "do": "下场",
+   "to": "右"
+  }
+ ]
+}

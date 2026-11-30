@@ -1,0 +1,238 @@
+{
+ "title": "打渔杀家",
+ "sub": "抗税",
+ "scene": "院门",
+ "cast": {
+  "xiaoen": {
+   "role": "老生",
+   "name": "萧恩",
+   "beard": {
+    "kind": "san",
+    "color": "#e8e2d4"
+   },
+   "prop": "拐杖"
+  },
+  "guiying": {
+   "role": "花旦",
+   "name": "桂英"
+  },
+  "jiaoshi": {
+   "role": "文丑",
+   "name": "教师爷",
+   "fem": 1
+  },
+  "longtao": {
+   "role": "龙套",
+   "name": "丁府家丁"
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "xiaoen",
+    "do": "上场",
+    "to": "右椅",
+    "from": "右"
+   },
+   {
+    "who": "guiying",
+    "do": "上场",
+    "to": "左中",
+    "from": "右"
+   }
+  ],
+  [
+   {
+    "who": "xiaoen",
+    "do": "坐",
+    "at": "右椅"
+   },
+   {
+    "who": "guiying",
+    "do": "说",
+    "text": "爹爹，今日风浪大，鱼篓空空。",
+    "mood": "悲"
+   }
+  ],
+  {
+   "who": "xiaoen",
+   "do": "摇头"
+  },
+  {
+   "who": "xiaoen",
+   "do": "说",
+   "text": "唉！丁员外逼税甚紧，如何是好？",
+   "mood": "悲"
+  },
+  [
+   {
+    "who": "jiaoshi",
+    "do": "上场",
+    "to": "门口",
+    "from": "左"
+   },
+   {
+    "who": "longtao",
+    "do": "站班"
+   }
+  ],
+  {
+   "who": "jiaoshi",
+   "do": "开门"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "走",
+   "to": "中"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "说",
+   "text": "萧恩！丁员外的渔税银子呢？",
+   "mood": "怒"
+  },
+  [
+   {
+    "who": "xiaoen",
+    "do": "起身"
+   },
+   {
+    "who": "guiying",
+    "do": "后退"
+   }
+  ],
+  {
+   "who": "xiaoen",
+   "do": "作揖",
+   "to": "jiaoshi"
+  },
+  {
+   "who": "xiaoen",
+   "do": "说",
+   "text": "教师爷，连日无鱼，求宽限几日。",
+   "mood": "急"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "jiaoshi",
+   "do": "转身"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "说",
+   "text": "少废话！今日不交银子，拆你的船！",
+   "mood": "怒"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "指",
+   "to": "xiaoen"
+  },
+  {
+   "who": "xiaoen",
+   "do": "怒"
+  },
+  {
+   "who": "xiaoen",
+   "do": "唱",
+   "text": "欺人太甚怒火燃，拼将老命护家园！",
+   "mood": "怒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "打",
+   "to": "xiaoen"
+  },
+  {
+   "who": "xiaoen",
+   "do": "对打",
+   "to": "jiaoshi",
+   "n": 3
+  },
+  {
+   "who": "jiaoshi",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": [
+    "longtao"
+   ],
+   "do": "惊"
+  },
+  {
+   "who": "xiaoen",
+   "do": "指",
+   "to": "jiaoshi"
+  },
+  {
+   "who": "xiaoen",
+   "do": "说",
+   "text": "滚回去告诉丁贼，休来欺压良善！",
+   "mood": "怒"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "起身"
+  },
+  {
+   "who": "jiaoshi",
+   "do": "擦汗"
+  },
+  {
+   "who": [
+    "jiaoshi",
+    "longtao"
+   ],
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "guiying",
+   "do": "走",
+   "to": "xiaoen"
+  },
+  {
+   "who": "guiying",
+   "do": "说",
+   "text": "爹爹好武艺！只是得罪了丁家……",
+   "mood": "急"
+  },
+  {
+   "who": "xiaoen",
+   "do": "捋髯"
+  },
+  {
+   "who": "xiaoen",
+   "do": "说",
+   "text": "怕他何来！大不了远走他乡。"
+  },
+  [
+   {
+    "who": "xiaoen",
+    "do": "亮相",
+    "name": "打渔杀家"
+   },
+   {
+    "who": "guiying",
+    "do": "亮相"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

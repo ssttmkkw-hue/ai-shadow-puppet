@@ -46,7 +46,7 @@ Object.assign(DO, {
     run(A, t, a) {
       const rp = A.restPose(), d = (+a.n || 80) * A.s;
       A.go(t, t + .3, { lean: rp.lean - 8, head: rp.head - 6 });
-      t = stepTo(A, t, A.x - A.face * d);
+      t = Math.max(stepTo(A, t, A.x - A.face * d), t + .3);   // 退到台边退不动时 stepTo 立即返回，不能让 rest 早于上一段
       return A.rest(t);
     } },
   擦汗: { need: 'on', args: '', doc: '以袖拭汗（后怕、侥幸）',
@@ -318,10 +318,11 @@ Object.assign(DO, {
     run(A, t) { A.go(t, t + .4, { it: 0 }, 'hold'); A.hold = null; return A.rest(t + .1, .5); } },
 
   /* ---------- 群体 ---------- */
-  站班: { need: 'off', args: '', doc: '龙套分两边上场站班（who 写一组人）',
+  站班: { need: null, args: '', doc: '龙套分两边上场站班（who 写一组人）',
     run(A, t, a, C) {
       const k = a._k || 0, n = a._n || 1, left = k < Math.ceil(n / 2), j = left ? k : k - Math.ceil(n / 2);
       const x = left ? 140 + j * 100 : 1140 - j * 100;
+      if (A.posture !== 'off') { t = walkTo(A, t, x); return turnTo(A, t, left ? 1 : -1); }   // 已在台上：走到班位
       t = DO.上场.run(A, t, { to: x, from: left ? '左' : '右' }, C);
       return turnTo(A, t, left ? 1 : -1);
     } },

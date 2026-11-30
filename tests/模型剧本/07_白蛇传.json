@@ -1,19 +1,19 @@
 {
  "title": "白蛇传",
- "sub": "断桥相会",
+ "sub": "断桥重逢",
  "scene": "院门",
  "cast": {
-  "bsz": {
-   "role": "青衣",
+  "baisu": {
+   "role": "旦",
    "name": "白素贞",
    "head": "发髻",
    "robe": {
-    "top": "#ffffff",
-    "bottom": "#ffffff"
+    "top": "#f0f0f0",
+    "bottom": "#f0f0f0"
    }
   },
-  "xq": {
-   "role": "花旦",
+  "xiaoqing": {
+   "role": "武旦",
    "name": "小青",
    "head": "发髻",
    "prop": "剑",
@@ -22,20 +22,21 @@
     "bottom": "#2e8b57"
    }
   },
-  "xx": {
-   "role": "小生",
+  "xuxian": {
+   "role": "生",
    "name": "许仙",
    "head": "文生巾",
+   "prop": "折扇",
    "robe": {
-    "top": "#4682b4",
-    "bottom": "#4682b4"
+    "top": "#d2b48c",
+    "bottom": "#d2b48c"
    }
   }
  },
  "script": [
   {
    "do": "旁白",
-   "text": "水漫金山，白素贞败退，与小青逃至西湖断桥。"
+   "text": "水漫金山败阵，白素贞与小青逃至断桥。"
   },
   {
    "do": "锣鼓",
@@ -43,216 +44,185 @@
   },
   [
    {
-    "who": "bsz",
+    "who": "baisu",
     "do": "上场",
     "to": "左中",
     "from": "左"
    },
    {
-    "who": "xq",
+    "who": "xiaoqing",
     "do": "上场",
     "to": "右中",
-    "from": "左"
+    "from": "右"
    }
   ],
   {
-   "who": "bsz",
+   "who": "baisu",
+   "do": "停",
+   "sec": 1
+  },
+  {
+   "who": "baisu",
+   "do": "哭"
+  },
+  {
+   "who": "baisu",
    "do": "唱",
-   "text": "金山战败心力尽，腹中娇儿痛难忍。",
+   "text": "水漫金山力已尽，断桥残雪冷透心。",
    "mood": "悲"
   },
   {
-   "who": "xq",
+   "who": "xiaoqing",
    "do": "怒"
   },
   {
-   "who": "xq",
+   "who": "xiaoqing",
    "do": "说",
-   "text": "姐姐！那许仙负心薄幸，害我姐妹至此！",
+   "text": "姐姐！许仙那负心汉害得你好苦！",
    "mood": "怒"
   },
   {
-   "who": "bsz",
-   "do": "摇头"
+   "who": "xiaoqing",
+   "do": "望",
+   "to": "左"
   },
   {
-   "who": "bsz",
+   "who": "xiaoqing",
    "do": "说",
-   "text": "青妹休怪，他乃凡胎肉眼，受法海蛊惑。",
-   "mood": "悲"
+   "text": "他若敢来，我定一剑斩了他！",
+   "mood": "怒"
   },
   {
    "do": "锣鼓",
    "kind": "急急风"
   },
   {
-   "who": "xx",
+   "who": "xuxian",
    "do": "上场",
-   "to": "右",
-   "from": "右"
+   "to": "左外",
+   "from": "左"
   },
   {
-   "who": "xx",
+   "who": "xuxian",
+   "do": "擦汗"
+  },
+  {
+   "who": "xuxian",
    "do": "说",
-   "text": "娘子！娘子在哪里？",
+   "text": "娘子！娘子！小生来迟了！",
    "mood": "急"
   },
   {
-   "who": "xq",
-   "do": "望",
-   "to": "xx"
-  },
-  {
-   "who": "xq",
-   "do": "怒"
-  },
-  {
-   "who": "xq",
-   "do": "指",
-   "to": "xx"
-  },
-  {
-   "who": "xq",
-   "do": "说",
-   "text": "负心贼！今日定要取你狗命！",
-   "mood": "怒"
-  },
-  {
-   "who": "xq",
-   "do": "走",
-   "to": "xx"
-  },
-  {
-   "who": "bsz",
-   "do": "惊"
-  },
-  {
-   "who": "bsz",
-   "do": "走",
-   "to": "xq"
-  },
-  {
-   "who": "bsz",
-   "do": "摆手",
-   "to": "xq"
-  },
-  {
-   "who": "bsz",
-   "do": "说",
-   "text": "青妹住手！且听我一言！",
-   "mood": "急"
-  },
-  {
-   "who": "xq",
-   "do": "停",
-   "sec": 1
-  },
-  {
-   "who": "xx",
-   "do": "跪",
-   "to": "bsz"
-  },
-  {
-   "who": "xx",
-   "do": "哭"
-  },
-  {
-   "who": "xx",
-   "do": "说",
-   "text": "娘子恕罪！是许仙一时糊涂！",
-   "mood": "悲"
-  },
-  {
-   "who": "bsz",
-   "do": "唱",
-   "text": "想当初游湖借伞结良缘，",
-   "mood": "悲"
-  },
-  {
-   "who": "bsz",
-   "do": "唱",
-   "text": "为救你盗仙草历尽艰险。",
-   "mood": "悲"
-  },
-  {
-   "who": "bsz",
-   "do": "唱",
-   "text": "纵然是异类也知恩义重，",
-   "mood": "悲"
-  },
-  {
-   "who": "bsz",
-   "do": "唱",
-   "text": "官人哪，你怎忍负我一片心田！",
-   "mood": "悲"
-  },
-  {
-   "who": "xx",
-   "do": "说",
-   "text": "娘子深情，许仙万死难报！",
-   "mood": "悲"
-  },
-  {
-   "who": "xq",
-   "do": "拂袖",
-   "turn": true
-  },
-  {
-   "who": "xq",
-   "do": "说",
-   "text": "哼！男人嘴脸，信不得！",
-   "mood": "怒"
-  },
-  {
-   "who": "bsz",
-   "do": "扶",
-   "to": "xx"
-  },
-  {
-   "who": "bsz",
-   "do": "面向",
-   "to": "xq"
-  },
-  {
-   "who": "bsz",
-   "do": "说",
-   "text": "青妹，念在夫妻一场，饶了他吧。",
-   "mood": "悲"
-  },
-  {
-   "who": "xq",
+   "who": "xiaoqing",
    "do": "转身"
   },
   {
-   "who": "xq",
+   "who": "xiaoqing",
+   "do": "指",
+   "to": "xuxian"
+  },
+  {
+   "who": "xiaoqing",
+   "do": "说",
+   "text": "负心贼子！看剑！",
+   "mood": "怒"
+  },
+  {
+   "who": "xiaoqing",
+   "do": "打",
+   "to": "xuxian"
+  },
+  {
+   "who": "xuxian",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "baisu",
+   "do": "惊"
+  },
+  {
+   "who": "baisu",
+   "do": "说",
+   "text": "青儿住手！且听他一言！",
+   "mood": "急"
+  },
+  {
+   "who": "xiaoqing",
+   "do": "走",
+   "to": "右"
+  },
+  {
+   "who": "xiaoqing",
+   "do": "收势"
+  },
+  {
+   "who": "xuxian",
+   "do": "起身"
+  },
+  {
+   "who": "xuxian",
+   "do": "跪",
+   "to": "baisu"
+  },
+  {
+   "who": "xuxian",
+   "do": "说",
+   "text": "娘子恕罪！是我听信法海谗言！",
+   "mood": "悲"
+  },
+  {
+   "who": "xuxian",
+   "do": "说",
+   "text": "千错万错，都是为夫的错！",
+   "mood": "悲"
+  },
+  {
+   "who": "baisu",
+   "do": "唱",
+   "text": "纵有千年道行深，难断人间夫妻恩。",
+   "mood": "悲"
+  },
+  {
+   "who": "baisu",
+   "do": "唱",
+   "text": "你虽负我我念你，怎忍一剑斩郎君？",
+   "mood": "悲"
+  },
+  {
+   "who": "xuxian",
+   "do": "哭"
+  },
+  {
+   "who": "xiaoqing",
+   "do": "摇头"
+  },
+  {
+   "who": "xiaoqing",
    "do": "收起",
    "what": "剑"
   },
   {
-   "who": "xq",
+   "who": "xiaoqing",
    "do": "说",
-   "text": "罢罢罢！看在姐姐面上，暂留你性命！",
+   "text": "罢了罢了！便宜你这呆子！",
    "mood": "平"
   },
   {
-   "who": "xx",
-   "do": "作揖",
-   "to": "xq"
+   "who": "baisu",
+   "do": "扶",
+   "to": "xuxian"
   },
   {
-   "who": "xx",
+   "who": "xuxian",
+   "do": "作揖",
+   "to": "baisu"
+  },
+  {
+   "who": "xuxian",
    "do": "说",
-   "text": "多谢青姐开恩！",
+   "text": "多谢娘子宽宏大量！",
    "mood": "喜"
-  },
-  {
-   "who": "xx",
-   "do": "作揖",
-   "to": "bsz"
-  },
-  {
-   "who": "bsz",
-   "do": "点头"
   },
   {
    "do": "锣鼓",
@@ -260,21 +230,21 @@
   },
   [
    {
-    "who": "bsz",
+    "who": "baisu",
     "do": "亮相"
    },
    {
-    "who": "xx",
+    "who": "xuxian",
     "do": "亮相"
    },
    {
-    "who": "xq",
+    "who": "xiaoqing",
     "do": "亮相"
    }
   ],
   {
    "do": "旁白",
-   "text": "三人冰释前嫌，同返杭州。"
+   "text": "三人冰释前嫌，相携而去。"
   },
   {
    "do": "锣鼓",
@@ -282,19 +252,19 @@
   },
   [
    {
-    "who": "bsz",
+    "who": "baisu",
     "do": "下场",
-    "to": "左"
+    "to": "右"
    },
    {
-    "who": "xx",
+    "who": "xuxian",
     "do": "下场",
-    "to": "左"
+    "to": "右"
    },
    {
-    "who": "xq",
+    "who": "xiaoqing",
     "do": "下场",
-    "to": "左"
+    "to": "右"
    }
   ]
  ]

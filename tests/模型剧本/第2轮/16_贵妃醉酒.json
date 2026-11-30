@@ -1,0 +1,175 @@
+{
+ "title": "贵妃醉酒",
+ "sub": "百花亭",
+ "scene": "厅堂",
+ "cast": {
+  "guifei": {
+   "role": "旦",
+   "name": "杨贵妃",
+   "head": "发髻",
+   "robe": {
+    "top": "#c2185b",
+    "bottom": "#f8bbd0"
+   }
+  },
+  "gongnv": {
+   "role": "花旦",
+   "name": "宫女",
+   "robe": {
+    "top": "#4db6ac",
+    "bottom": "#80cbc4"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "do": "旁白",
+   "text": "大唐天宝年间，贵妃约驾百花亭赏花饮酒。"
+  },
+  {
+   "who": "guifei",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "gongnv",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "guifei",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "guifei",
+   "do": "望"
+  },
+  {
+   "who": "guifei",
+   "do": "说",
+   "text": "万岁爷怎的还不来？",
+   "mood": "急"
+  },
+  {
+   "who": "gongnv",
+   "do": "张望"
+  },
+  {
+   "who": "gongnv",
+   "do": "说",
+   "text": "启禀娘娘，万岁爷往西宫去了。",
+   "mood": "平"
+  },
+  {
+   "who": "guifei",
+   "do": "惊"
+  },
+  {
+   "who": "guifei",
+   "do": "怒"
+  },
+  {
+   "who": "guifei",
+   "do": "唱",
+   "text": "恼恨万岁太无情，撇下奴家独守空亭！",
+   "mood": "悲"
+  },
+  {
+   "who": "guifei",
+   "do": "捧",
+   "what": "酒杯"
+  },
+  {
+   "who": "guifei",
+   "do": "说",
+   "text": "取酒来！待我独自痛饮。",
+   "mood": "怒"
+  },
+  {
+   "who": "gongnv",
+   "do": "走",
+   "to": "guifei"
+  },
+  {
+   "who": "gongnv",
+   "do": "递",
+   "to": "guifei",
+   "what": "酒杯"
+  },
+  {
+   "who": "gongnv",
+   "do": "走",
+   "to": "右中"
+  },
+  {
+   "who": "guifei",
+   "do": "停",
+   "sec": 1.5
+  },
+  {
+   "who": "guifei",
+   "do": "哭"
+  },
+  {
+   "who": "guifei",
+   "do": "唱",
+   "text": "人生在世如春梦，且自开怀饮几盅。",
+   "mood": "悲"
+  },
+  {
+   "who": "guifei",
+   "do": "摇头"
+  },
+  {
+   "who": "guifei",
+   "do": "擦汗"
+  },
+  {
+   "who": "guifei",
+   "do": "起身"
+  },
+  {
+   "who": "guifei",
+   "do": "后退"
+  },
+  {
+   "who": "gongnv",
+   "do": "走",
+   "to": "guifei"
+  },
+  {
+   "who": "gongnv",
+   "do": "扶",
+   "to": "guifei"
+  },
+  {
+   "who": "guifei",
+   "do": "说",
+   "text": "回宫……回宫去吧。",
+   "mood": "悲"
+  },
+  [
+   {
+    "who": "guifei",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "gongnv",
+    "do": "下场",
+    "to": "右"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

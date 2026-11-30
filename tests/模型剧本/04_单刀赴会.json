@@ -1,16 +1,19 @@
 {
  "title": "单刀赴会",
- "sub": "荆州",
+ "sub": "关云长",
  "scene": "营帐",
  "cast": {
   "guanyu": {
    "role": "红生",
    "name": "关羽",
-   "head": "绿巾",
+   "head": "夫子盔",
    "prop": "青龙偃月刀",
    "beard": {
-    "kind": "san",
+    "kind": "man",
     "color": "#1a1a1a"
+   },
+   "face": {
+    "skin": "#cc3333"
    },
    "robe": {
     "top": "#2e7d32",
@@ -20,10 +23,10 @@
   "lusu": {
    "role": "老生",
    "name": "鲁肃",
-   "head": "文生巾",
+   "head": "纶巾",
    "beard": {
     "kind": "san",
-    "color": "#3e2c1a"
+    "color": "#1a1a1a"
    },
    "robe": {
     "top": "#5c4033",
@@ -34,6 +37,10 @@
    "role": "净",
    "name": "周仓",
    "prop": "大刀",
+   "face": {
+    "skin": "#222222"
+   },
+   "beard": null,
    "robe": {
     "top": "#1a1a1a",
     "bottom": "#1a1a1a"
@@ -41,40 +48,57 @@
   },
   "bing1": {
    "role": "兵",
-   "name": "伏兵甲"
+   "name": "刀斧手甲",
+   "robe": {
+    "top": "#4a4a4a",
+    "bottom": "#4a4a4a"
+   }
   },
   "bing2": {
    "role": "兵",
-   "name": "伏兵乙"
+   "name": "刀斧手乙",
+   "robe": {
+    "top": "#4a4a4a",
+    "bottom": "#4a4a4a"
+   }
   }
  },
  "script": [
   {
    "do": "锣鼓",
-   "kind": "长锤"
+   "kind": "急急风"
   },
-  {
-   "do": "旁白",
-   "text": "东吴鲁肃设宴，暗藏刀斧手，欲逼关羽归还荆州。"
-  },
-  {
-   "who": [
-    "bing1",
-    "bing2"
-   ],
-   "do": "站班"
-  },
+  [
+   {
+    "who": "lusu",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   },
+   {
+    "who": [
+     "bing1",
+     "bing2"
+    ],
+    "do": "站班"
+   }
+  ],
   {
    "who": "lusu",
-   "do": "上场",
-   "to": "右中",
-   "from": "右"
+   "do": "说",
+   "text": "今日设宴，暗藏刀斧手。",
+   "mood": "急"
   },
   {
    "who": "lusu",
    "do": "说",
-   "text": "今日设下鸿门宴，看那关云长如何脱身！",
-   "mood": "急"
+   "text": "定要逼那关羽归还荆州！",
+   "mood": "怒"
+  },
+  {
+   "who": "lusu",
+   "do": "坐",
+   "at": "左椅"
   },
   {
    "do": "锣鼓",
@@ -83,18 +107,23 @@
   {
    "who": "guanyu",
    "do": "上场",
-   "to": "左中",
-   "from": "左"
+   "to": "右中",
+   "from": "右"
   },
   {
    "who": "zhoucang",
    "do": "上场",
-   "to": "左外",
-   "from": "左"
+   "to": "右外",
+   "from": "右"
+  },
+  {
+   "who": "guanyu",
+   "do": "亮相",
+   "name": "单刀赴会"
   },
   {
    "who": "lusu",
-   "do": "惊"
+   "do": "起身"
   },
   {
    "who": "lusu",
@@ -104,8 +133,7 @@
   {
    "who": "lusu",
    "do": "说",
-   "text": "君侯驾到，有失远迎。请坐！",
-   "mood": "平"
+   "text": "君侯驾到，有失远迎！"
   },
   {
    "who": "guanyu",
@@ -114,23 +142,18 @@
   {
    "who": "guanyu",
    "do": "说",
-   "text": "子敬相邀，关某岂有不来之理？",
-   "mood": "喜"
+   "text": "子敬相邀，关某岂能不来？",
+   "mood": "平"
   },
   {
    "who": "guanyu",
-   "do": "坐",
-   "at": "左椅"
-  },
-  {
-   "who": "lusu",
    "do": "坐",
    "at": "右椅"
   },
   {
    "who": "lusu",
    "do": "说",
-   "text": "荆州久借不还，还望君侯早日交割。",
+   "text": "荆州久借不还，恐失信于天下。",
    "mood": "急"
   },
   {
@@ -140,20 +163,17 @@
   {
    "who": "guanyu",
    "do": "唱",
-   "text": "大汉疆土岂容他人置喙！",
+   "text": "大汉疆土岂容尔等讨要！",
    "mood": "怒"
   },
   {
-   "who": "zhoucang",
-   "do": "怒"
+   "who": "lusu",
+   "do": "惊"
   },
   {
-   "who": [
-    "bing1",
-    "bing2"
-   ],
-   "do": "后退",
-   "n": 2
+   "who": "lusu",
+   "do": "挥手",
+   "to": "bing1"
   },
   {
    "who": "guanyu",
@@ -162,7 +182,7 @@
   {
    "who": "guanyu",
    "do": "走",
-   "to": "lusu"
+   "to": "中"
   },
   {
    "who": "guanyu",
@@ -172,97 +192,121 @@
   {
    "who": "guanyu",
    "do": "说",
-   "text": "子敬，随我到江边一叙！",
-   "mood": "平"
+   "text": "休要啰嗦！随我到江边一叙！",
+   "mood": "怒"
   },
   {
    "who": "lusu",
-   "do": "摇头"
-  },
-  {
-   "who": [
-    "bing1",
-    "bing2"
-   ],
-   "do": "下场",
-   "to": "左"
+   "do": "摇头",
+   "n": 3
   },
   {
    "who": "guanyu",
-   "do": "下场",
+   "do": "走",
+   "to": "左中"
+  },
+  {
+   "who": "lusu",
+   "do": "走",
    "to": "左"
   },
   {
    "who": "zhoucang",
-   "do": "下场",
-   "to": "左"
+   "do": "走",
+   "to": "右中"
   },
   {
-   "who": "lusu",
-   "do": "下场",
-   "to": "右"
+   "do": "停",
+   "sec": 1
   },
+  [
+   {
+    "who": "guanyu",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "lusu",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "zhoucang",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": [
+     "bing1",
+     "bing2"
+    ],
+    "do": "下场",
+    "to": "右"
+   }
+  ],
   {
    "do": "换场",
    "scene": "院门",
-   "text": "关羽挟鲁肃至江边。"
+   "text": "江岸渡口"
   },
   {
    "who": "guanyu",
    "do": "上场",
-   "to": "中",
+   "to": "门口",
    "from": "左"
   },
   {
-   "who": "lusu",
+   "who": "zhoucang",
    "do": "上场",
    "to": "右中",
    "from": "左"
   },
   {
-   "who": "zhoucang",
+   "who": "lusu",
    "do": "上场",
-   "to": "右",
-   "from": "左"
+   "to": "左中",
+   "from": "右"
   },
   {
    "who": "guanyu",
-   "do": "挥手",
-   "to": "lusu"
+   "do": "拂袖",
+   "turn": true
   },
   {
    "who": "guanyu",
    "do": "说",
-   "text": "子敬留步，后会有期！",
-   "mood": "喜"
+   "text": "子敬留步，关某去也！"
+  },
+  {
+   "who": "guanyu",
+   "do": "转身"
+  },
+  {
+   "who": "guanyu",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "zhoucang",
+   "do": "下场",
+   "to": "右"
   },
   {
    "who": "lusu",
    "do": "擦汗"
   },
   {
-   "who": "guanyu",
-   "do": "亮相",
-   "name": "单刀赴会"
-  },
-  {
-   "do": "锣鼓",
-   "kind": "收头"
-  },
-  {
-   "who": "guanyu",
-   "do": "下场",
-   "to": "右"
-  },
-  {
-   "who": "zhoucang",
-   "do": "下场",
+   "who": "lusu",
+   "do": "望",
    "to": "右"
   },
   {
    "who": "lusu",
-   "do": "倒地",
-   "dir": "后"
+   "do": "哭"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
   }
  ]
 }

@@ -1,0 +1,288 @@
+{
+ "title": "三打白骨精",
+ "sub": "逐徒",
+ "scene": "院门",
+ "cast": {
+  "wukong": {
+   "role": "武生",
+   "name": "孙悟空",
+   "head": "扎巾",
+   "prop": "马鞭"
+  },
+  "tang": {
+   "role": "老生",
+   "name": "唐僧",
+   "head": "夫子盔"
+  },
+  "baigujing": {
+   "role": "花旦",
+   "name": "村姑"
+  },
+  "laofu": {
+   "role": "老旦",
+   "name": "老妇",
+   "head": "老旦髻",
+   "prop": "拐杖"
+  },
+  "laoweng": {
+   "role": "丑",
+   "name": "老翁",
+   "beard": {
+    "kind": "san",
+    "color": "#e8e2d4"
+   },
+   "prop": "拐杖"
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  [
+   {
+    "who": [
+     "wukong",
+     "tang"
+    ],
+    "do": "上场",
+    "from": "右"
+   }
+  ],
+  {
+   "who": "tang",
+   "do": "说",
+   "text": "悟空，为师腹中饥饿，去化些斋饭来。"
+  },
+  {
+   "who": "wukong",
+   "do": "点头"
+  },
+  {
+   "who": "wukong",
+   "do": "下场",
+   "to": "左"
+  },
+  [
+   {
+    "do": "旁白",
+    "text": "白骨精化作村姑，手提斋饭前来哄骗。"
+   },
+   {
+    "who": "baigujing",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "baigujing",
+   "do": "说",
+   "text": "长老请用斋饭。",
+   "mood": "喜"
+  },
+  {
+   "who": "tang",
+   "do": "作揖",
+   "to": "baigujing"
+  },
+  [
+   {
+    "do": "锣鼓",
+    "kind": "四击头"
+   },
+   {
+    "who": "wukong",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "wukong",
+   "do": "指",
+   "to": "baigujing"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "妖怪！吃俺老孙一棒！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "baigujing"
+  },
+  {
+   "who": "baigujing",
+   "do": "倒地",
+   "dir": "后"
+  },
+  [
+   {
+    "who": "baigujing",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "laofu",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "laofu",
+   "do": "哭"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "又是那妖精变化！看打！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "laofu"
+  },
+  {
+   "who": "laofu",
+   "do": "倒地",
+   "dir": "后"
+  },
+  [
+   {
+    "who": "laofu",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "laoweng",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "laoweng",
+   "do": "说",
+   "text": "还我妻女命来！",
+   "mood": "悲"
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "laoweng"
+  },
+  {
+   "who": "laoweng",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "laoweng",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "tang",
+   "do": "怒"
+  },
+  {
+   "who": "tang",
+   "do": "说",
+   "text": "你这泼猴！连伤三条人命！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "跪",
+   "to": "tang"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "师父！她们皆是白骨精所变！",
+   "mood": "急"
+  },
+  {
+   "who": "tang",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "tang",
+   "do": "说",
+   "text": "你屡教不改，为师念动紧箍咒！"
+  },
+  [
+   {
+    "who": "tang",
+    "do": "唱",
+    "text": "唵嘛呢叭咪吽——",
+    "mood": "怒"
+   },
+   {
+    "who": "wukong",
+    "do": "倒地",
+    "dir": "前"
+   }
+  ],
+  {
+   "who": "wukong",
+   "do": "起身"
+  },
+  {
+   "who": "tang",
+   "do": "摆手",
+   "to": "wukong"
+  },
+  {
+   "who": "tang",
+   "do": "说",
+   "text": "你回花果山去吧，莫再认我为师！",
+   "mood": "悲"
+  },
+  {
+   "who": "wukong",
+   "do": "哭"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "师父保重！弟子去也！",
+   "mood": "悲"
+  },
+  {
+   "who": "wukong",
+   "do": "作揖",
+   "to": "tang"
+  },
+  [
+   {
+    "who": "wukong",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "do": "锣鼓",
+    "kind": "凄凉"
+   }
+  ],
+  {
+   "who": "tang",
+   "do": "摇头"
+  },
+  {
+   "who": "tang",
+   "do": "亮相",
+   "name": "逐徒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}
