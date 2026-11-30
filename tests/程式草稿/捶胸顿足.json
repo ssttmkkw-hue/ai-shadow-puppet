@@ -1,0 +1,92 @@
+{
+ "name": "捶胸顿足",
+ "doc": "悲愤交加时以拳捶胸、跺脚痛哭的程式动作",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": 60,
+    "elN": 140,
+    "hN": 2,
+    "lean": -5,
+    "head": -10
+   },
+   "ease": "out",
+   "cue": "drum"
+  },
+  {
+   "d": 0.25,
+   "pose": {
+    "shN": 130,
+    "elN": 70,
+    "lean": 18,
+    "head": 15
+   },
+   "ease": "in",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.2,
+   "pose": {
+    "shN": 85,
+    "elN": 150,
+    "lean": 25,
+    "head": 20,
+    "thN": 50,
+    "knN": 90,
+    "dip": 35
+   },
+   "ease": "snap",
+   "cue": "thud",
+   "dx": 8
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 20,
+    "head": 15,
+    "shake": 0.8
+   },
+   "ease": "io",
+   "cue": "gong"
+  },
+  {
+   "d": 0.35,
+   "pose": {
+    "shN": 125,
+    "elN": 75,
+    "lean": 12,
+    "head": 5,
+    "shake": 0.3
+   },
+   "ease": "out",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.2,
+   "pose": {
+    "shN": 85,
+    "elN": 150,
+    "lean": 22,
+    "head": 18,
+    "thN": 45,
+    "knN": 85,
+    "dip": 30
+   },
+   "ease": "snap",
+   "cue": "thud",
+   "dx": 6
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 15,
+    "head": 20,
+    "shake": 0.6
+   },
+   "ease": "io",
+   "cue": "gong"
+  }
+ ]
+}

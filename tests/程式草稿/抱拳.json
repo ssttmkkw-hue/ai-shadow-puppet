@@ -1,0 +1,53 @@
+{
+ "name": "抱拳",
+ "doc": "武生抱拳施礼，一手握拳一手覆掌推出",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 50,
+    "elN": 120,
+    "hN": 0,
+    "shF": 45,
+    "elF": 130,
+    "hF": 2,
+    "lean": 3
+   },
+   "ease": "out"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": 70,
+    "elN": 95,
+    "shF": 68,
+    "elF": 100,
+    "lean": 8,
+    "head": 5
+   },
+   "ease": "io",
+   "cue": "clap"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "lean": 10,
+    "head": 8
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 20,
+    "elN": 40,
+    "shF": 15,
+    "elF": 35,
+    "lean": 2,
+    "head": 0
+   },
+   "ease": "in"
+  }
+ ]
+}

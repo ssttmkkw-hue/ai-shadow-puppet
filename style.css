@@ -114,3 +114,4 @@ body.noui #frame{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;box-
 .citywall{fill:#8a8478;fill-opacity:.9;stroke:#2a2420;stroke-width:1.6}
 .path{fill:#c9a77a;fill-opacity:.95}
 .tree2{fill:#4f8f6a;fill-opacity:.45;stroke:#2a5a3e;stroke-width:1.2;stroke-opacity:.5}
+#plays select{font:inherit;font-size:1.8cqw;color:#f3cf86;background:#2a1208;border:1px solid #a7703a;border-radius:.4cqw;padding:.2cqw .8cqw}

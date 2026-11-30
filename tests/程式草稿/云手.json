@@ -1,0 +1,98 @@
+{
+ "name": "云手",
+ "doc": "双手在胸前交替划圆，戏曲基础身段程式",
+ "need": "on",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 35,
+    "elN": 85,
+    "shF": 15,
+    "elF": 65,
+    "lean": 3,
+    "head": -3
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 5,
+    "elN": 45,
+    "shF": 55,
+    "elF": 95,
+    "lean": -2,
+    "head": 2,
+    "slN": 25,
+    "slF": -15
+   },
+   "ease": "io",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 55,
+    "elN": 95,
+    "shF": 5,
+    "elF": 45,
+    "lean": 4,
+    "head": -2,
+    "slN": -20,
+    "slF": 30
+   },
+   "ease": "io",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 10,
+    "elN": 50,
+    "shF": 50,
+    "elF": 90,
+    "lean": -1,
+    "head": 3,
+    "slN": 15,
+    "slF": -10
+   },
+   "ease": "io",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 50,
+    "elN": 90,
+    "shF": 10,
+    "elF": 50,
+    "lean": 5,
+    "head": -4,
+    "hN": 1,
+    "hF": 1,
+    "slN": -25,
+    "slF": 20
+   },
+   "ease": "out",
+   "cue": "clap"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "shN": 75,
+    "elN": 105,
+    "shF": 25,
+    "elF": 55,
+    "lean": 8,
+    "head": -8,
+    "slN": 0,
+    "slF": 0
+   },
+   "ease": "in",
+   "dx": 15,
+   "cue": "gong"
+  }
+ ]
+}

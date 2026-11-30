@@ -1,0 +1,86 @@
+{
+ "id": "02",
+ "story": {
+  "title": "三顾茅庐",
+  "story": "刘备带关羽、张飞第三次去隆中请诸葛亮，诸葛亮正在午睡，刘备在门外恭敬等候，张飞不耐烦要放火，被关羽拦住。诸葛亮醒来，与刘备畅谈天下，答应出山。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 22405,
+   "usage": {
+    "completion_tokens": 1016,
+    "prompt_tokens": 3090,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3090
+    },
+    "total_tokens": 4106
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected ',' or ']' after array element in JSON at position 2295 (line 1 column 2296)"
+   },
+   "reply": "{\"title\":\"三顾茅庐\",\"sub\":\"隆中对策\",\"scene\":\"院门\",\"cast\":{\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"head\":\"纶巾\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"prop\":\"扇\"},\"guanyu\":{\"role\":\"武生\",\"name\":\"关羽\",\"head\":\"扎巾\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#2e5c3a\",\"bottom\":\"#2e5c3a\"}},\"zhangfei\":{\"role\":\"净\",\"name\":\"张飞\",\"beard\":{\"kind\":\"san\",\"color\":\"#111111\"},\"prop\":\"鞭\",\"robe\":{\"top\":\"#1a1a1a\",\"bottom\":\"#1a1a1a\"}},\"kongming\":{\"role\":\"生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"robe\":{\"top\":\"#d6c8a0\",\"bottom\":\"#d6c8a0\"}},\"shutong\":{\"role\":\"童子\",\"name\":\"书童\",\"head\":\"童子髻\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":[\"liubei\",\"guanyu\",\"zhangfei\"],\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"do\":\"旁白\",\"text\":\"刘备三顾茅庐，携关、张再赴隆中。\"}],{\"who\":\"liubei\",\"do\":\"走\",\"to\":\"门口\"},{\"who\":\"shutong\",\"do\":\"开门\"},{\"who\":\"shutong\",\"do\":\"说\",\"text\":\"先生正在草堂午睡，客官稍候。\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"点头\",\"n\":2},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"不妨，我在此恭候便是。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"关门\"},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"who\":\"zhangfei\",\"do\":\"怒\"},{\"who\":\"zhangfei\",\"do\":\"说\",\"text\":\"这村夫好大架子！待我放把火，看他醒不醒！\",\"mood\":\"怒\"},{\"who\":\"guanyu\",\"do\":\"摆手\",\"to\":\"zhangfei\"},{\"who\":\"guanyu\",\"do\":\"说\",\"text\":\"三弟休得鲁莽！大哥求贤若渴，不可造次。\",\"mood\":\"急\"},{\"who\":\"zhangfei\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"诸葛亮悠然转醒\"},[{\"who\":\"kongming\",\"do\":\"上场\",\"to\":\"右椅\",\"from\":\"右\"},{\"who\":\"shutong\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"left\"}],{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"大梦谁先觉？平生我自知。\",\"mood\":\"平\"},{\"who\":\"kongming\",\"do\":\"捋髯\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"有客来访？快请入内。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"刘备入堂拜见\"},[{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"kongming\",\"do\":\"坐\",\"at\":\"右椅\"}],{\"who\":\"liubei\",\"do\":\"跪\",\"to\":\"kongming\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"汉室末胄刘备，久慕先生大名，特来求教！\",\"mood\":\"悲\"},{\"who\":\"kongming\",\"do\":\"起身\"},{\"who\":\"kongming\",\"do\":\"扶\",\"to\":\"liubei\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"亮乃南阳野人，将军何故屈驾至此？\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"如今天下大乱，备欲伸大义于天下，望先生教我！\",\"mood\":\"急\"},{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"三分天下计已定，愿随明主出山林。\",\"mood\":\"喜\"},{\"who\":\"liubei\",\"do\":\"作揖\",\"to\":\"kongming\"},{\"who\":\"kongming\",\"do\":\"作揖\",\"to\":\"liubei\"},[{\"who\":\"liubei\",\"do\":\"亮相\",\"name\":\"三顾茅庐\"},{\"who\":\"kongming\",\"do\":\"亮相\",\"delay\":0.3}],\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"liubei\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"kongming\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  },
+  {
+   "round": 2,
+   "ms": 19804,
+   "usage": {
+    "completion_tokens": 1015,
+    "prompt_tokens": 4163,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 4163
+    },
+    "total_tokens": 5178
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected ',' or ']' after array element in JSON at position 2291 (line 1 column 2292)"
+   },
+   "reply": "{\"title\":\"三顾茅庐\",\"sub\":\"隆中对策\",\"scene\":\"院门\",\"cast\":{\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"head\":\"纶巾\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"prop\":\"扇\"},\"guanyu\":{\"role\":\"武生\",\"name\":\"关羽\",\"head\":\"扎巾\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#2e5c3a\",\"bottom\":\"#2e5c3a\"}},\"zhangfei\":{\"role\":\"净\",\"name\":\"张飞\",\"beard\":{\"kind\":\"san\",\"color\":\"#111111\"},\"prop\":\"鞭\",\"robe\":{\"top\":\"#1a1a1a\",\"bottom\":\"#1a1a1a\"}},\"kongming\":{\"role\":\"生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"robe\":{\"top\":\"#d6c8a0\",\"bottom\":\"#d6c8a0\"}},\"shutong\":{\"role\":\"童子\",\"name\":\"书童\",\"head\":\"童子髻\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":[\"liubei\",\"guanyu\",\"zhangfei\"],\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"do\":\"旁白\",\"text\":\"刘备三顾茅庐，携关张再赴隆中。\"}],{\"who\":\"liubei\",\"do\":\"走\",\"to\":\"门口\"},{\"who\":\"shutong\",\"do\":\"开门\"},{\"who\":\"shutong\",\"do\":\"说\",\"text\":\"先生正在草堂午睡，客官稍候。\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"点头\",\"n\":2},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"不妨，我在此恭候便是。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"关门\"},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"who\":\"zhangfei\",\"do\":\"怒\"},{\"who\":\"zhangfei\",\"do\":\"说\",\"text\":\"这村夫好大架子！待我放把火，看他醒不醒！\",\"mood\":\"怒\"},{\"who\":\"guanyu\",\"do\":\"摆手\",\"to\":\"zhangfei\"},{\"who\":\"guanyu\",\"do\":\"说\",\"text\":\"三弟休得鲁莽！大哥求贤若渴，不可造次。\",\"mood\":\"急\"},{\"who\":\"zhangfei\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"诸葛亮悠然转醒\"},[{\"who\":\"kongming\",\"do\":\"上场\",\"to\":\"右椅\",\"from\":\"右\"},{\"who\":\"shutong\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"左\"}],{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"大梦谁先觉？平生我自知。\",\"mood\":\"平\"},{\"who\":\"kongming\",\"do\":\"捋髯\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"有客来访？快请入内。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"刘备入堂拜见\"},[{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"kongming\",\"do\":\"坐\",\"at\":\"右椅\"}],{\"who\":\"liubei\",\"do\":\"跪\",\"to\":\"kongming\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"汉室末胄刘备，久慕先生大名，特来求教！\",\"mood\":\"悲\"},{\"who\":\"kongming\",\"do\":\"起身\"},{\"who\":\"kongming\",\"do\":\"扶\",\"to\":\"liubei\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"亮乃南阳野人，将军何故屈驾至此？\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"如今天下大乱，备欲伸大义于天下，望先生教我！\",\"mood\":\"急\"},{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"三分天下计已定，愿随明主出山林。\",\"mood\":\"喜\"},{\"who\":\"liubei\",\"do\":\"作揖\",\"to\":\"kongming\"},{\"who\":\"kongming\",\"do\":\"作揖\",\"to\":\"liubei\"},[{\"who\":\"liubei\",\"do\":\"亮相\",\"name\":\"三顾茅庐\"},{\"who\":\"kongming\",\"do\":\"亮相\",\"delay\":0.3}],\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"liubei\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"kongming\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  },
+  {
+   "round": 3,
+   "ms": 20374,
+   "usage": {
+    "completion_tokens": 1009,
+    "prompt_tokens": 5235,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "text_tokens": 5235
+    },
+    "total_tokens": 6244
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected ',' or ']' after array element in JSON at position 2293 (line 1 column 2294)"
+   },
+   "reply": "{\"title\":\"三顾茅庐\",\"sub\":\"隆中对策\",\"scene\":\"院门\",\"cast\":{\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"head\":\"纶巾\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"prop\":\"扇\"},\"guanyu\":{\"role\":\"武生\",\"name\":\"关羽\",\"head\":\"扎巾\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#2e5c3a\",\"bottom\":\"#2e5c3a\"}},\"zhangfei\":{\"role\":\"净\",\"name\":\"张飞\",\"beard\":{\"kind\":\"san\",\"color\":\"#111111\"},\"prop\":\"鞭\",\"robe\":{\"top\":\"#1a1a1a\",\"bottom\":\"#1a1a1a\"}},\"kongming\":{\"role\":\"生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"robe\":{\"top\":\"#d6c8a0\",\"bottom\":\"#d6c8a0\"}},\"shutong\":{\"role\":\"童子\",\"name\":\"书童\",\"head\":\"童子髻\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":[\"liubei\",\"guanyu\",\"zhangfei\"],\"do\":\"上场\",\"to\":\"左中\",\"from\":\"left\"},{\"do\":\"旁白\",\"text\":\"刘备三顾茅庐，携关张再赴隆中。\"}],{\"who\":\"liubei\",\"do\":\"走\",\"to\":\"门口\"},{\"who\":\"shutong\",\"do\":\"开门\"},{\"who\":\"shutong\",\"do\":\"说\",\"text\":\"先生正在草堂午睡，客官稍候。\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"点头\",\"n\":2},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"不妨，我在此恭候便是。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"关门\"},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"who\":\"zhangfei\",\"do\":\"怒\"},{\"who\":\"zhangfei\",\"do\":\"说\",\"text\":\"这村夫好大架子！待我放把火看他醒不醒！\",\"mood\":\"怒\"},{\"who\":\"guanyu\",\"do\":\"摆手\",\"to\":\"zhangfei\"},{\"who\":\"guanyu\",\"do\":\"说\",\"text\":\"三弟休得鲁莽！大哥求贤若渴不可造次。\",\"mood\":\"急\"},{\"who\":\"zhangfei\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"诸葛亮悠然转醒\"},[{\"who\":\"kongming\",\"do\":\"上场\",\"to\":\"右椅\",\"from\":\"右\"},{\"who\":\"shutong\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"left\"}],{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"大梦谁先觉？平生我自知。\",\"mood\":\"平\"},{\"who\":\"kongming\",\"do\":\"捋髯\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"有客来访？快请入内。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"刘备入堂拜见\"},[{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"left\"},{\"who\":\"kongming\",\"do\":\"坐\",\"at\":\"右椅\"}],{\"who\":\"liubei\",\"do\":\"跪\",\"to\":\"kongming\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"汉室末胄刘备，久慕先生大名特来求教！\",\"mood\":\"悲\"},{\"who\":\"kongming\",\"do\":\"起身\"},{\"who\":\"kongming\",\"do\":\"扶\",\"to\":\"liubei\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"亮乃南阳野人，将军何故屈驾至此？\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"如今天下大乱，备欲伸大义望先生教我！\",\"mood\":\"急\"},{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"三分天下计已定，愿随明主出山林。\",\"mood\":\"喜\"},{\"who\":\"liubei\",\"do\":\"作揖\",\"to\":\"kongming\"},{\"who\":\"kongming\",\"do\":\"作揖\",\"to\":\"liubei\"},[{\"who\":\"liubei\",\"do\":\"亮相\",\"name\":\"三顾茅庐\"},{\"who\":\"kongming\",\"do\":\"亮相\",\"delay\":0.3}],\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"liubei\",\"do\":\"下场\",\"to\":\"left\"},{\"who\":\"kongming\",\"do\":\"下场\",\"to\":\"right\"}]]}"
+  },
+  {
+   "round": 4,
+   "ms": 18657,
+   "usage": {
+    "completion_tokens": 1008,
+    "prompt_tokens": 6301,
+    "prompt_tokens_details": {
+     "cached_tokens": 5120,
+     "text_tokens": 6301
+    },
+    "total_tokens": 7309
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected ',' or ']' after array element in JSON at position 693 (line 1 column 694)"
+   },
+   "reply": "{\"title\":\"三顾茅庐\",\"sub\":\"隆中对策\",\"scene\":\"院门\",\"cast\":{\"liubei\":{\"role\":\"老生\",\"name\":\"刘备\",\"head\":\"纶巾\",\"beard\":{\"kind\":\"san\",\"color\":\"#2a2a2a\"},\"prop\":\"扇\"},\"guanyu\":{\"role\":\"武生\",\"name\":\"关羽\",\"head\":\"扎巾\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"prop\":\"刀\",\"robe\":{\"top\":\"#2e5c3a\",\"bottom\":\"#2e5c3a\"}},\"zhangfei\":{\"role\":\"净\",\"name\":\"张飞\",\"beard\":{\"kind\":\"san\",\"color\":\"#111111\"},\"prop\":\"鞭\",\"robe\":{\"top\":\"#1a1a1a\",\"bottom\":\"#1a1a1a\"}},\"kongming\":{\"role\":\"生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"robe\":{\"top\":\"#d6c8a0\",\"bottom\":\"#d6c8a0\"}},\"shutong\":{\"role\":\"童子\",\"name\":\"书童\",\"head\":\"童子髻\"}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":[\"liubei\",\"guanyu\",\"zhangfei\"],\"do\":\"上场\",\"to\":\"左中\",\"from\":\"left\"}],\"do\":\"旁白\",\"text\":\"刘备三顾茅庐，携关张再赴隆中。\"},{\"who\":\"liubei\",\"do\":\"走\",\"to\":\"门口\"},{\"who\":\"shutong\",\"do\":\"开门\"},{\"who\":\"shutong\",\"do\":\"说\",\"text\":\"先生正在草堂午睡，客官稍候。\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"点头\",\"n\":2},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"不妨，我在此恭候便是。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"关门\"},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"who\":\"zhangfei\",\"do\":\"怒\"},{\"who\":\"zhangfei\",\"do\":\"说\",\"text\":\"这村夫好大架子！待我放把火看他醒不醒！\",\"mood\":\"怒\"},{\"who\":\"guanyu\",\"do\":\"摆手\",\"to\":\"zhangfei\"},{\"who\":\"guanyu\",\"do\":\"说\",\"text\":\"三弟休得鲁莽！大哥求贤若渴不可造次。\",\"mood\":\"急\"},{\"who\":\"zhangfei\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"liubei\",\"do\":\"停\",\"sec\":2},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"诸葛亮悠然转醒\"},[{\"who\":\"kongming\",\"do\":\"上场\",\"to\":\"右椅\",\"from\":\"right\"},{\"who\":\"shutong\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"left\"}],{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"大梦谁先觉？平生我自知。\",\"mood\":\"平\"},{\"who\":\"kongming\",\"do\":\"捋髯\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"有客来访？快请入内。\",\"mood\":\"平\"},{\"who\":\"shutong\",\"do\":\"下场\",\"to\":\"left\"},{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"刘备入堂拜见\"},[{\"who\":\"liubei\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"left\"},{\"who\":\"kongming\",\"do\":\"坐\",\"at\":\"右椅\"}],{\"who\":\"liubei\",\"do\":\"跪\",\"to\":\"kongming\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"汉室末胄刘备，久慕先生大名特来求教！\",\"mood\":\"悲\"},{\"who\":\"kongming\",\"do\":\"起身\"},{\"who\":\"kongming\",\"do\":\"扶\",\"to\":\"liubei\"},{\"who\":\"kongming\",\"do\":\"说\",\"text\":\"亮乃南阳野人，将军何故屈驾至此？\",\"mood\":\"平\"},{\"who\":\"liubei\",\"do\":\"说\",\"text\":\"如今天下大乱，备欲伸大义望先生教我！\",\"mood\":\"急\"},{\"who\":\"kongming\",\"do\":\"唱\",\"text\":\"三分天下计已定，愿随明主出山林。\",\"mood\":\"喜\"},{\"who\":\"liubei\",\"do\":\"作揖\",\"to\":\"kongming\"},{\"who\":\"kongming\",\"do\":\"作揖\",\"to\":\"liubei\"},[{\"who\":\"liubei\",\"do\":\"亮相\",\"name\":\"三顾茅庐\"},{\"who\":\"kongming\",\"do\":\"亮相\",\"delay\":0.3}]},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"liubei\",\"do\":\"下场\",\"to\":\"left\"},{\"who\":\"kongming\",\"do\":\"下场\",\"to\":\"right\"}]]}"
+  }
+ ],
+ "final": {
+  "parseError": "Expected ',' or ']' after array element in JSON at position 693 (line 1 column 694)"
+ },
+ "pass": false
+}

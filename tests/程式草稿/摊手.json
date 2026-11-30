@@ -1,0 +1,53 @@
+{
+ "name": "摊手",
+ "doc": "双手由内向外翻掌摊开，表示无奈、疑问或展示空无一物",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.35,
+   "pose": {
+    "shN": 40,
+    "elN": 110,
+    "shF": 45,
+    "elF": 105,
+    "lean": 2
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 75,
+    "elN": 35,
+    "shF": 80,
+    "elF": 30,
+    "hN": 0,
+    "hF": 0,
+    "lean": -3,
+    "head": -6
+   },
+   "ease": "out",
+   "cue": "clap"
+  },
+  {
+   "d": 0.9,
+   "pose": {
+    "lean": -3,
+    "head": -6
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 50,
+    "elN": 60,
+    "shF": 55,
+    "elF": 55,
+    "lean": 0,
+    "head": 0
+   },
+   "ease": "io"
+  }
+ ]
+}

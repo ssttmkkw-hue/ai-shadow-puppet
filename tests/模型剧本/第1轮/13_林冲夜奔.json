@@ -1,0 +1,149 @@
+{
+ "title": "林冲夜奔",
+ "sub": "雪夜投梁",
+ "scene": "院门",
+ "cast": {
+  "linchong": {
+   "role": "武生",
+   "name": "林冲",
+   "head": "扎巾",
+   "prop": "剑",
+   "beard": null,
+   "robe": {
+    "top": "#2b3a4a",
+    "bottom": "#2b3a4a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "do": "灯光",
+   "state": "暗"
+  },
+  {
+   "do": "旁白",
+   "text": "八十万禁军教头林冲，遭高俅陷害，风雪夜手刃仇人。"
+  },
+  {
+   "who": "linchong",
+   "do": "上场",
+   "to": "中",
+   "from": "左"
+  },
+  {
+   "who": "linchong",
+   "do": "停",
+   "sec": 1.5
+  },
+  {
+   "who": "linchong",
+   "do": "张望"
+  },
+  {
+   "who": "linchong",
+   "do": "擦汗"
+  },
+  {
+   "who": "linchong",
+   "do": "说",
+   "text": "奸贼已除，大仇得报！",
+   "mood": "怒"
+  },
+  {
+   "who": "linchong",
+   "do": "摇头"
+  },
+  {
+   "who": "linchong",
+   "do": "说",
+   "text": "可怜我林冲，家破人亡，天地难容。",
+   "mood": "悲"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "凄凉"
+  },
+  {
+   "who": "linchong",
+   "do": "唱",
+   "text": "大雪纷飞掩归路，满腔悲愤向谁诉。",
+   "mood": "悲"
+  },
+  {
+   "who": "linchong",
+   "do": "走",
+   "to": "右中"
+  },
+  {
+   "who": "linchong",
+   "do": "唱",
+   "text": "昔日教头今何在？孤身只影踏征途。",
+   "mood": "悲"
+  },
+  {
+   "who": "linchong",
+   "do": "转身"
+  },
+  {
+   "who": "linchong",
+   "do": "望"
+  },
+  {
+   "who": "linchong",
+   "do": "说",
+   "text": "东京汴梁，再无我容身之地了！",
+   "mood": "悲"
+  },
+  {
+   "who": "linchong",
+   "do": "转身"
+  },
+  {
+   "who": "linchong",
+   "do": "望"
+  },
+  {
+   "who": "linchong",
+   "do": "惊"
+  },
+  {
+   "who": "linchong",
+   "do": "说",
+   "text": "那远处山影重重，莫非就是梁山泊？",
+   "mood": "喜"
+  },
+  {
+   "who": "linchong",
+   "do": "点头",
+   "n": 3
+  },
+  {
+   "who": "linchong",
+   "do": "唱",
+   "text": "逼上梁山非我愿，提枪且去聚英豪！",
+   "mood": "急"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "linchong",
+   "do": "亮相",
+   "name": "夜奔梁山"
+  },
+  {
+   "who": "linchong",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "title": "桃园三结义",
+ "sub": "结拜",
+ "scene": "院门",
+ "cast": {
+  "liubei": {
+   "role": "老生",
+   "name": "刘备",
+   "head": "纶巾",
+   "beard": {
+    "kind": "san",
+    "color": "#2a2a2a"
+   },
+   "robe": {
+    "top": "#8b6914",
+    "bottom": "#8b6914"
+   }
+  },
+  "guanyu": {
+   "role": "净",
+   "name": "关羽",
+   "head": "扎巾",
+   "beard": {
+    "kind": "man",
+    "color": "#2a2a2a"
+   },
+   "robe": {
+    "top": "#2e5c3a",
+    "bottom": "#2e5c3a"
+   }
+  },
+  "zhangfei": {
+   "role": "净",
+   "name": "张飞",
+   "head": "扎巾",
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "do": "旁白",
+   "text": "东汉末年，天下大乱。刘备、关羽、张飞三人意气相投，相约于张飞庄后桃园焚香结拜。"
+  },
+  {
+   "do": "换场",
+   "scene": "院门",
+   "text": "桃园之中，桃花盛开，案上香烟袅袅。"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   },
+   {
+    "who": "guanyu",
+    "do": "上场",
+    "to": "右中",
+    "from": "左"
+   },
+   {
+    "who": "zhangfei",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "zhangfei",
+   "do": "说",
+   "text": "俺备下乌牛白马、香烛祭礼，今日便结为兄弟！",
+   "mood": "喜"
+  },
+  {
+   "who": "liubei",
+   "do": "点头"
+  },
+  {
+   "who": "guanyu",
+   "do": "捋髯"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "跪"
+   },
+   {
+    "who": "guanyu",
+    "do": "跪"
+   },
+   {
+    "who": "zhangfei",
+    "do": "跪"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "liubei",
+   "do": "唱",
+   "text": "念刘备、关羽、张飞，虽异姓而结为兄弟。",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "唱",
+   "text": "同心协力，救困扶危，上报国家，下安黎庶。"
+  },
+  {
+   "who": "zhangfei",
+   "do": "唱",
+   "text": "不求同年同月同日生，但求同年同月同日死！",
+   "mood": "急"
+  },
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "皇天后土，实鉴此心！",
+   "mood": "悲"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "起身"
+   },
+   {
+    "who": "guanyu",
+    "do": "起身"
+   },
+   {
+    "who": "zhangfei",
+    "do": "起身"
+   }
+  ],
+  {
+   "who": "liubei",
+   "do": "说",
+   "text": "二弟、三弟，自今日起，祸福与共！",
+   "mood": "喜"
+  },
+  {
+   "who": "guanyu",
+   "do": "作揖",
+   "to": "liubei"
+  },
+  {
+   "who": "zhangfei",
+   "do": "作揖",
+   "to": "liubei"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "大哥！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhangfei",
+   "do": "说",
+   "text": "大哥！二哥！",
+   "mood": "喜"
+  },
+  {
+   "who": "liubei",
+   "do": "笑"
+  },
+  {
+   "who": "guanyu",
+   "do": "笑"
+  },
+  {
+   "who": "zhangfei",
+   "do": "笑"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  [
+   {
+    "who": "liubei",
+    "do": "亮相",
+    "name": "桃园结义"
+   },
+   {
+    "who": "guanyu",
+    "do": "亮相"
+   },
+   {
+    "who": "zhangfei",
+    "do": "亮相"
+   }
+  ],
+  [
+   {
+    "who": "liubei",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "guanyu",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "zhangfei",
+    "do": "下场",
+    "to": "右"
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

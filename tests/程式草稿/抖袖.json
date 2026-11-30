@@ -1,0 +1,63 @@
+{
+ "name": "抖袖",
+ "doc": "单手向下猛然抖开水袖，表现决断或怒意",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.5,
+   "pose": {
+    "shN": 25,
+    "elN": 130,
+    "lean": -4,
+    "head": -5
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.25,
+   "pose": {
+    "shN": 55,
+    "elN": 70,
+    "slN": -60,
+    "lean": 8,
+    "head": 5
+   },
+   "ease": "in",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.35,
+   "pose": {
+    "shN": 15,
+    "elN": 15,
+    "slN": 80,
+    "lean": 14,
+    "head": 10
+   },
+   "ease": "out",
+   "dx": 12,
+   "cue": "thud"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "shake": 0.3,
+    "lean": 10,
+    "head": 6
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "shake": 0,
+    "lean": 5,
+    "head": 2,
+    "shN": 10,
+    "elN": 5,
+    "slN": 0
+   },
+   "ease": "io"
+  }
+ ]
+}

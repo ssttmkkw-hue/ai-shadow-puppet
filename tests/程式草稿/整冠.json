@@ -1,0 +1,70 @@
+{
+ "name": "整冠",
+ "doc": "抬手整理头上盔帽",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 135,
+    "elN": 140,
+    "hN": 0,
+    "lean": 2
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.35,
+   "pose": {
+    "head": -8,
+    "shN": 155,
+    "elN": 150,
+    "lean": 0
+   },
+   "ease": "out",
+   "cue": "clap"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "slN": 15,
+    "shake": 0.15
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "head": 5,
+    "lean": 3,
+    "shN": 148,
+    "elN": 145,
+    "slN": -10,
+    "shake": 0
+   },
+   "ease": "io",
+   "cue": "gong"
+  },
+  {
+   "d": 0.45,
+   "pose": {
+    "shN": 40,
+    "elN": 60,
+    "head": 0,
+    "lean": 5,
+    "slN": 20
+   },
+   "ease": "in"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 0,
+    "elN": 0,
+    "lean": 0,
+    "slN": 0
+   },
+   "ease": "out"
+  }
+ ]
+}

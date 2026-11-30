@@ -84,8 +84,10 @@ function nearest(C, A) {
 }
 function facePartner(A, t, C) { const b = nearest(C, A); return b ? turnTo(A, t, dirTo(A, b)) : t; }
 // 位置 → { x, floor }。floor 是所在高度（台面为 0，城楼上为负）
+const MARK_ALIAS = { left: '左', right: '右', center: '中', centre: '中', middle: '中', 'left-center': '左中', 'right-center': '右中', 台左: '左', 台右: '右', 台中: '中', 中间: '中', 正中: '中', 左边: '左', 右边: '右', 左侧: '左', 右侧: '右', 下场门: '左外', 上场门: '右外' };
 function resolvePos(A, to, C) {
   const sc = C.scene || {};
+  if (typeof to === 'string' && MARK_ALIAS[to.toLowerCase ? to.toLowerCase() : to]) to = MARK_ALIAS[to.toLowerCase()];
   if (typeof to === 'number') return { x: to, floor: A.fl };
   if (to in MARKS) return { x: MARKS[to], floor: 0 };
   if (sc.marks && to in sc.marks) return { x: sc.marks[to].x, floor: sc.marks[to].floor || 0 };
@@ -104,8 +106,12 @@ function freeX(A, x, C, fl = A.fl) {
   }
   return x;
 }
-function target(C, id, who) {
+function target(C, id, who, allowDir) {
   if (!id) return null;
+  if (allowDir && !C.actors[id] && typeof id === 'string') {   // 指向一个方向/站位（"指 左"、"望 右"）：当作一个不动的假人
+    const k = MARK_ALIAS[id.toLowerCase()] || id, x = k in MARKS ? MARKS[k] : (k === '左' || k === '前' ? -9999 : k === '右' ? 9999 : null);
+    if (x != null) return { x: k === '左' ? -9999 : k === '右' ? 9999 : x, fl: who ? who.fl : 0, s: 1, name: k, posture: 'stand', t: 0, dummy: true };
+  }
   const B = C.actors[id]; if (!B) throw new Error(`没有角色 "${id}"`);
   if (B === who) throw new Error('对象不能是自己');
   return B;
@@ -152,7 +158,7 @@ const DO = {
       t = walkTo(A, t, (typeof a.to === 'string' && !C.actors[a.to]) ? freeX(A, pos.x, C) : pos.x); return a.face === false ? t : facePartner(A, t, C);
     } },
   转身: { need: 'stand', args: '', doc: '原地转身', run(A, t) { return turnTo(A, t, -A.face) + .1; } },
-  面向: { need: 'on', args: 'to', doc: '转向某角色', run(A, t, a, C) { return turnTo(A, t, dirTo(A, target(C, a.to, A))); } },
+  面向: { need: 'on', args: 'to', doc: '转向某角色', run(A, t, a, C) { return turnTo(A, t, dirTo(A, target(C, a.to, A, 1))); } },
   停: { need: null, args: 'sec?', doc: '停顿（秒，默认 1）', run(A, t, a) { return t + (+a.sec || 1); } },
 
   说: { need: 'on', args: 'text to? mood?', doc: '念白，出字幕；mood 平|喜|怒|悲|急',
@@ -162,7 +168,7 @@ const DO = {
 
   作揖: { need: 'stand', args: 'to?', doc: '拱手作揖（旦角自动改为"万福"）',
     run(A, t, a, C) {
-      const B = target(C, a.to, A) || nearest(C, A); if (B) { t = keepSpace(A, t, B, 1.55); t = turnTo(A, t, dirTo(A, B)); }
+      const B = target(C, a.to, A, 1) || nearest(C, A); if (B) { t = keepSpace(A, t, B, 1.55); t = turnTo(A, t, dirTo(A, B)); }
       if (A.fem) {       // 万福：双手合于右胯，屈膝低头
         A.go(t, t + .5, { shN: 4, elN: 58, shF: 8, elF: 60, thN: 4, thF: -6, knN: 26, knF: 26, dip: 12, head: 14, lean: 8 });
         C.cue(t + .45, 'clap', .6);
@@ -182,7 +188,7 @@ const DO = {
       A.go(t, t + .3, { head: h }); return t + .3; } },
   指: { need: 'on', args: 'to', doc: '剑指指向某人',
     run(A, t, a, C) {
-      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
       A.go(t, t + .32, { shN: 80, elN: 6, hN: 1, lean: A.stand.lean + 6, head: A.stand.head - 4, slN: -20 }, 'out'); C.cue(t + .3, 'clap', .7);
       return A.rest(t + 1.3);
     } },
@@ -222,7 +228,7 @@ const DO = {
     } },
   跪: { need: 'stand', args: 'to?', doc: '双膝跪下（拱手）',
     run(A, t, a, C) {
-      const B = target(C, a.to, A); if (B) t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B) t = turnTo(A, t, dirTo(A, B));
       A.posture = 'kneel'; A.go(t, t + .6, A.restPose(), 'io'); C.cue(t + .55, 'thud', .7);
       return t + .8;
     } },
@@ -245,6 +251,12 @@ const DO = {
   扶: { need: 'stand', args: 'to', doc: '上前扶起跪着/倒地的人（双人程式）',
     run(A, t, a, C) {
       const B = target(C, a.to, A);
+      if (B.posture === 'stand' || B.posture === 'sit') {   // 扶一个站着的人 = 搀扶（醉了、伤了、老了）：走到身边、手托住他的胳膊
+        t = Math.max(t, B.t);
+        t = walkTo(A, t, B.x - B.face * gapOf(A, B) * .5); t = turnTo(A, t, dirTo(A, B));
+        A.go(t, t + .5, { shN: 58, elN: 46, shF: 40, elF: 60, hN: 0, hF: 0, lean: A.restPose().lean + 10, head: A.restPose().head + 4 });
+        return t + 1.2;
+      }
       if (B.posture !== 'kneel' && B.posture !== 'down') throw new Error(`${B.name} 没有跪着或倒地，不能扶`);
       if (B.dead) {   // 扶一个已经死去的人：跪在旁边抚尸
         t = walkTo(A, t, B.x + (Math.sign(A.x - B.x) || -B.face) * gapOf(A, B) * 1.1);
@@ -272,7 +284,7 @@ const DO = {
     } },
   挥手: { need: 'on', args: 'to?', doc: '举手挥一挥（打招呼、道别）',
     run(A, t, a, C) {
-      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
       A.go(t, t + .35, { shN: 150, elN: 30, hN: 0, head: A.restPose().head - 6 }, 'out');
       for (let i = 0; i < 3; i++) { A.go(t + .35 + i * .36, t + .53 + i * .36, { elN: 62 }); A.go(t + .53 + i * .36, t + .71 + i * .36, { elN: 30 }); }
       return A.rest(t + 1.5, .45);
@@ -312,7 +324,7 @@ const DO = {
 
 /* 念白/唱：按句切字幕，每句配一个手势；mood 改变身段 */
 function speak(A, t, a, C, sing) {
-  const B = target(C, a.to, A);
+  const B = target(C, a.to, A, 1);
   if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
   const rp = A.restPose(), mood = a.mood || '平';
   const M = { 平: {}, 喜: { head: rp.head - 6, lean: rp.lean - 3 }, 怒: { head: rp.head - 6, shake: .25 }, 悲: { head: rp.head + 12, lean: rp.lean + 5 }, 急: { lean: rp.lean + 6 } }[mood] || {};
@@ -415,8 +427,12 @@ function compilePlay(json) {
         try { end = Math.max(end, f(a, T + (+a.delay || 0))); } catch (e) { throw new Error(`${where}：${e.message}`); }
         continue;
       }
-      const A = C.actors[a.who], def = DO[a.do];
+      const A = C.actors[a.who]; let def = DO[a.do];
       if (!A) throw new Error(`${where}：没有角色 "${a.who}"`);
+      if (a.do === '上场' && A.posture !== 'off') {   // 已经在台上又"上场"：当作走过去
+        C.warnings.push(`${where}：${A.name} 已经在台上，"上场"当作"走"`);
+        if (!a.to) continue; a.do = '走'; def = DO.走;
+      }
       if (!def) throw new Error(`${where}：程式库里没有这个动作（可用：${Object.keys(DO).join('、')}；舞台指令：${Object.keys(DIRECT).join('、')}）`);
       try {
         let t = Math.max(T + (+a.delay || 0), A.t);
@@ -508,7 +524,7 @@ function lintPlay(json) {
     for (const k of Object.keys(a)) if (!known.has(k) && !args.includes(k)) add('参数', `${d}.${k}`, where);
     for (const k of ['to', 'at', 'from']) {
       const v = a[k]; if (v == null || typeof v === 'number') continue;
-      if (!(v in MARKS) && !places.has(v) && !ids.has(v)) add('站位', v, where);
+      if (!(v in MARKS) && !places.has(v) && !ids.has(v) && !(String(v).toLowerCase() in MARK_ALIAS) && !(['左', '右', '前'].includes(v))) add('站位', v, where);
     }
     if (a.what && !itemOf(a.what) && !propOf(a.what)) add('物件', a.what, where);
   }));

@@ -1,0 +1,104 @@
+{
+ "id": "15",
+ "story": {
+  "title": "三打白骨精",
+  "story": "白骨精先后变成村姑、老妇、老翁想骗唐僧，都被孙悟空识破打死。唐僧怪悟空滥杀无辜，念紧箍咒，把悟空赶走。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 21090,
+   "usage": {
+    "completion_tokens": 899,
+    "prompt_tokens": 3084,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3084
+    },
+    "total_tokens": 3983
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "error": "第5步「上场」（村姑）：村姑 已经在台上"
+   },
+   "reply": "{\"title\":\"三打白骨精\",\"sub\":\"逐徒\",\"scene\":\"院门\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"剑\"},\"tangseng\":{\"role\":\"老生\",\"name\":\"唐僧\",\"head\":\"发髻\"},\"cungu\":{\"role\":\"花旦\",\"name\":\"村姑\",\"head\":\"发髻\"},\"laofu\":{\"role\":\"彩旦\",\"name\":\"老妇\",\"head\":\"彩旦髻\",\"fem\":1},\"laoweng\":{\"role\":\"丑\",\"name\":\"老翁\",\"head\":\"罗帽\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"白虎岭上，白骨精欲食唐僧肉。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},[{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"cungu\",\"do\":\"偷看\",\"from\":\"右\"}],{\"who\":\"cungu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"cungu\",\"do\":\"说\",\"text\":\"长老，奴家送斋饭来了。\",\"mood\":\"喜\"},{\"who\":\"wukong\",\"do\":\"指\",\"to\":\"cungu\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"妖怪！休要骗我师父！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"cungu\"},{\"who\":\"cungu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"惊\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"悟空！你怎可滥杀无辜！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"摇头\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"少顷，老妇寻来。\"},{\"who\":\"laofu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"laofu\",\"do\":\"哭\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"又是你这妖精！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laofu\"},{\"who\":\"laofu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"孽徒！连伤二命，天理难容！\",\"mood\":\"怒\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"又一时，老翁拄杖而至。\"},{\"who\":\"laoweng\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"三番变化，今日定要除根！\",\"mood\":\"急\"},{\"who\":\"wukong\",\"do\":\"舞剑\",\"sec\":2},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laoweng\"},{\"who\":\"laoweng\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"wukong\",\"do\":\"收势\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你这泼猴！我念紧箍咒！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"跪\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父饶命！那是妖怪啊！\",\"mood\":\"悲\"},{\"who\":\"tangseng\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你走吧！我不认你这徒弟！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"起身\"},{\"who\":\"wukong\",\"do\":\"作揖\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父保重，俺老孙去也！\",\"mood\":\"悲\"},{\"who\":\"wukong\",\"do\":\"转身\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"亮相\",\"name\":\"逐徒\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 36554,
+   "usage": {
+    "completion_tokens": 899,
+    "prompt_tokens": 4025,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 4025
+    },
+    "total_tokens": 4924
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "miss": [
+     {
+      "kind": "站位",
+      "name": "left",
+      "where": "第4步"
+     }
+    ]
+   },
+   "reply": "{\"title\":\"三打白骨精\",\"sub\":\"逐徒\",\"scene\":\"院门\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"剑\"},\"tangseng\":{\"role\":\"老生\",\"name\":\"唐僧\",\"head\":\"发髻\"},\"cungu\":{\"role\":\"花旦\",\"name\":\"村姑\",\"head\":\"发髻\"},\"laofu\":{\"role\":\"彩旦\",\"name\":\"老妇\",\"head\":\"彩旦髻\",\"fem\":1},\"laoweng\":{\"role\":\"丑\",\"name\":\"老翁\",\"head\":\"罗帽\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"白虎岭上，白骨精欲食唐僧肉。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},[{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"left\"},{\"who\":\"cungu\",\"do\":\"偷看\",\"from\":\"右\"}],{\"who\":\"cungu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"cungu\",\"do\":\"说\",\"text\":\"长老，奴家送斋饭来了。\",\"mood\":\"喜\"},{\"who\":\"wukong\",\"do\":\"指\",\"to\":\"cungu\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"妖怪！休要骗我师父！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"cungu\"},{\"who\":\"cungu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"惊\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"悟空！你怎可滥杀无辜！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"摇头\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"少顷，老妇寻来。\"},{\"who\":\"laofu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"laofu\",\"do\":\"哭\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"又是你这妖精！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laofu\"},{\"who\":\"laofu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"孽徒！连伤二命，天理难容！\",\"mood\":\"怒\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"又一时，老翁拄杖而至。\"},{\"who\":\"laoweng\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"三番变化，今日定要除根！\",\"mood\":\"急\"},{\"who\":\"wukong\",\"do\":\"舞剑\",\"sec\":2},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laoweng\"},{\"who\":\"laoweng\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"wukong\",\"do\":\"收势\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你这泼猴！我念紧箍咒！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"跪\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父饶命！那是妖怪啊！\",\"mood\":\"悲\"},{\"who\":\"tangseng\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你走吧！我不认你这徒弟！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"起身\"},{\"who\":\"wukong\",\"do\":\"作揖\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父保重，俺老孙去也！\",\"mood\":\"悲\"},{\"who\":\"wukong\",\"do\":\"转身\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"亮相\",\"name\":\"逐徒\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 28544,
+   "usage": {
+    "completion_tokens": 975,
+    "prompt_tokens": 4997,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4997
+    },
+    "total_tokens": 5972
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "error": "第5步「上场」（村姑）：村姑 已经在台上"
+   },
+   "reply": "{\"title\":\"三打白骨精\",\"sub\":\"逐徒\",\"scene\":\"院门\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"剑\"},\"tangseng\":{\"role\":\"老生\",\"name\":\"唐僧\",\"head\":\"发髻\"},\"cungu\":{\"role\":\"花旦\",\"name\":\"村姑\",\"head\":\"发髻\"},\"laofu\":{\"role\":\"彩旦\",\"name\":\"老妇\",\"head\":\"彩旦髻\",\"fem\":1},\"laoweng\":{\"role\":\"丑\",\"name\":\"老翁\",\"head\":\"罗帽\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"白虎岭上，白骨精欲食唐僧肉。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"}],{\"who\":\"cungu\",\"do\":\"偷看\",\"from\":\"右\"},{\"who\":\"cungu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"cungu\",\"do\":\"说\",\"text\":\"长老，奴家送斋饭来了。\",\"mood\":\"喜\"},{\"who\":\"wukong\",\"do\":\"指\",\"to\":\"cungu\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"妖怪！休要骗我师父！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"cungu\"},{\"who\":\"cungu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"惊\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"悟空！你怎可滥杀无辜！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"摇头\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"少顷，老妇寻来。\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"laofu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"laofu\",\"do\":\"哭\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"又是你这妖精！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laofu\"},{\"who\":\"laofu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"孽徒！连伤二命，天理难容！\",\"mood\":\"怒\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"又一时，老翁拄杖而至。\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"laoweng\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"三番变化，今日定要除根！\",\"mood\":\"急\"},{\"who\":\"wukong\",\"do\":\"舞剑\",\"sec\":2},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laoweng\"},{\"who\":\"laoweng\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"wukong\",\"do\":\"收势\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你这泼猴！我念紧箍咒！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"跪\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父饶命！那是妖怪啊！\",\"mood\":\"悲\"},{\"who\":\"tangseng\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你走吧！我不认你这徒弟！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"起身\"},{\"who\":\"wukong\",\"do\":\"作揖\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父保重，俺老孙去也！\",\"mood\":\"悲\"},{\"who\":\"wukong\",\"do\":\"转身\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"望\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"亮相\",\"name\":\"逐徒\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 4,
+   "ms": 19765,
+   "usage": {
+    "completion_tokens": 960,
+    "prompt_tokens": 6014,
+    "prompt_tokens_details": {
+     "cached_tokens": 4352,
+     "text_tokens": 6014
+    },
+    "total_tokens": 6974
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "miss": [
+     {
+      "kind": "站位",
+      "name": "left",
+      "where": "第45步"
+     }
+    ]
+   },
+   "reply": "{\"title\":\"三打白骨精\",\"sub\":\"逐徒\",\"scene\":\"院门\",\"cast\":{\"wukong\":{\"role\":\"武生\",\"name\":\"孙悟空\",\"head\":\"扎巾\",\"prop\":\"剑\"},\"tangseng\":{\"role\":\"老生\",\"name\":\"唐僧\",\"head\":\"发髻\"},\"cungu\":{\"role\":\"花旦\",\"name\":\"村姑\",\"head\":\"发髻\"},\"laofu\":{\"role\":\"彩旦\",\"name\":\"老妇\",\"head\":\"彩旦髻\",\"fem\":1},\"laoweng\":{\"role\":\"丑\",\"name\":\"老翁\",\"head\":\"罗帽\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"白虎岭上，白骨精欲食唐僧肉。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"}],{\"who\":\"cungu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"cungu\",\"do\":\"说\",\"text\":\"长老，奴家送斋饭来了。\",\"mood\":\"喜\"},{\"who\":\"wukong\",\"do\":\"指\",\"to\":\"cungu\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"妖怪！休要骗我师父！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"cungu\"},{\"who\":\"cungu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"惊\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"悟空！你怎可滥杀无辜！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"摇头\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"少顷，老妇寻来。\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"laofu\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"laofu\",\"do\":\"哭\"},{\"who\":\"wukong\",\"do\":\"怒\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"又是你这妖精！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laofu\"},{\"who\":\"laofu\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"孽徒！连伤二命，天理难容！\",\"mood\":\"怒\"},{\"do\":\"换场\",\"scene\":\"院门\",\"text\":\"又一时，老翁拄杖而至。\"},{\"who\":\"tangseng\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"laoweng\",\"do\":\"上场\",\"to\":\"门口\",\"from\":\"右\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"三番变化，今日定要除根！\",\"mood\":\"急\"},{\"who\":\"wukong\",\"do\":\"舞剑\",\"sec\":2},{\"who\":\"wukong\",\"do\":\"打\",\"to\":\"laoweng\"},{\"who\":\"laoweng\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"wukong\",\"do\":\"收势\"},{\"who\":\"tangseng\",\"do\":\"怒\"},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你这泼猴！我念紧箍咒！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"跪\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父饶命！那是妖怪啊！\",\"mood\":\"悲\"},{\"who\":\"tangseng\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"tangseng\",\"do\":\"说\",\"text\":\"你走吧！我不认你这徒弟！\",\"mood\":\"怒\"},{\"who\":\"wukong\",\"do\":\"起身\"},{\"who\":\"wukong\",\"do\":\"作揖\",\"to\":\"tangseng\"},{\"who\":\"wukong\",\"do\":\"说\",\"text\":\"师父保重，俺老孙去也！\",\"mood\":\"悲\"},{\"who\":\"wukong\",\"do\":\"转身\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},{\"who\":\"wukong\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"tangseng\",\"do\":\"望\",\"to\":\"left\"},{\"who\":\"tangseng\",\"do\":\"亮相\",\"name\":\"逐徒\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "final": {
+  "miss": [
+   {
+    "kind": "站位",
+    "name": "left",
+    "where": "第45步"
+   }
+  ]
+ },
+ "pass": false
+}

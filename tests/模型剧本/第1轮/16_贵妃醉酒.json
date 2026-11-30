@@ -1,0 +1,185 @@
+{
+ "title": "贵妃醉酒",
+ "sub": "百花亭",
+ "scene": "厅堂",
+ "cast": {
+  "guifei": {
+   "role": "花旦",
+   "name": "杨贵妃",
+   "head": "发髻",
+   "prop": "扇子",
+   "robe": {
+    "top": "#c2185b",
+    "bottom": "#f8bbd0"
+   }
+  },
+  "minghuang": {
+   "role": "帝王",
+   "name": "唐明皇",
+   "head": "王帽",
+   "beard": {
+    "kind": "san",
+    "color": "#2a2a2a"
+   },
+   "robe": {
+    "top": "#ffd600",
+    "bottom": "#ffd600"
+   }
+  },
+  "gongnv": {
+   "role": "青衣",
+   "name": "宫女",
+   "head": "发髻",
+   "robe": {
+    "top": "#7cb342",
+    "bottom": "#aed581"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "who": "guifei",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "minghuang",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "guifei",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "minghuang",
+   "do": "坐",
+   "at": "右椅"
+  },
+  {
+   "who": "guifei",
+   "do": "说",
+   "text": "万岁，百花亭中花开正好，请同饮一杯。",
+   "mood": "喜"
+  },
+  {
+   "who": "minghuang",
+   "do": "点头"
+  },
+  {
+   "do": "旁白",
+   "text": "忽有内侍来报，圣驾转往西宫梅妃处。"
+  },
+  {
+   "who": "minghuang",
+   "do": "起身"
+  },
+  {
+   "who": "minghuang",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "guifei",
+   "do": "惊"
+  },
+  {
+   "who": "guifei",
+   "do": "说",
+   "text": "他……竟去了别处？",
+   "mood": "悲"
+  },
+  {
+   "who": "gongnv",
+   "do": "上场",
+   "to": "guifei"
+  },
+  {
+   "who": "gongnv",
+   "do": "捧",
+   "what": "酒杯"
+  },
+  {
+   "who": "gongnv",
+   "do": "递",
+   "to": "guifei"
+  },
+  {
+   "who": "guifei",
+   "do": "唱",
+   "text": "独坐百花亭，自斟自饮解愁肠。",
+   "mood": "悲"
+  },
+  {
+   "who": "guifei",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "guifei",
+   "do": "转身"
+  },
+  {
+   "who": "guifei",
+   "do": "哭"
+  },
+  {
+   "who": "guifei",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "gongnv",
+   "do": "扶",
+   "to": "guifei"
+  },
+  {
+   "who": "guifei",
+   "do": "起身"
+  },
+  {
+   "who": "guifei",
+   "do": "唱",
+   "text": "君王薄幸负妾身，满园春色皆无情！",
+   "mood": "怒"
+  },
+  {
+   "who": "guifei",
+   "do": "亮相",
+   "name": "醉"
+  },
+  {
+   "who": "guifei",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "gongnv",
+   "do": "扶",
+   "to": "guifei"
+  },
+  {
+   "who": "guifei",
+   "do": "起身"
+  },
+  {
+   "who": [
+    "guifei",
+    "gongnv"
+   ],
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

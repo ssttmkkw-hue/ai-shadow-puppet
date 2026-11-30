@@ -1,0 +1,239 @@
+{
+ "title": "华容道",
+ "sub": "义释曹操",
+ "scene": "院门",
+ "cast": {
+  "caocao": {
+   "role": "净",
+   "name": "曹操",
+   "head": "扎巾",
+   "beard": {
+    "kind": "man",
+    "color": "#2a2a2a"
+   },
+   "robe": {
+    "top": "#4a3a2a",
+    "bottom": "#4a3a2a"
+   }
+  },
+  "guanyu": {
+   "role": "武生",
+   "name": "关羽",
+   "head": "武生巾",
+   "prop": "大刀",
+   "beard": {
+    "kind": "san",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#2e7d32",
+    "bottom": "#2e7d32"
+   }
+  },
+  "bing1": {
+   "role": "兵",
+   "name": "曹兵甲",
+   "robe": {
+    "top": "#5a4a3a",
+    "bottom": "#5a4a3a"
+   }
+  },
+  "bing2": {
+   "role": "兵",
+   "name": "曹兵乙",
+   "robe": {
+    "top": "#5a4a3a",
+    "bottom": "#5a4a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "do": "旁白",
+   "text": "赤壁一战，曹操大败，引残兵逃至华容道。"
+  },
+  [
+   {
+    "who": "caocao",
+    "do": "上场",
+    "from": "右",
+    "to": "右中"
+   },
+   {
+    "who": [
+     "bing1",
+     "bing2"
+    ],
+    "do": "上场",
+    "from": "右",
+    "to": "右"
+   }
+  ],
+  {
+   "who": "caocao",
+   "do": "擦汗"
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "赤壁火起，烧得孤好苦也！",
+   "mood": "悲"
+  },
+  {
+   "who": "caocao",
+   "do": "唱",
+   "text": "八十三万付东流，华容道上命难留。",
+   "mood": "悲"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": "guanyu",
+   "do": "上场",
+   "from": "左",
+   "to": "左中"
+  },
+  {
+   "who": "guanyu",
+   "do": "亮相",
+   "name": "关云长"
+  },
+  [
+   {
+    "who": "caocao",
+    "do": "惊"
+   },
+   {
+    "who": [
+     "bing1",
+     "bing2"
+    ],
+    "do": "后退"
+   }
+  ],
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "啊！来者莫非关将军？",
+   "mood": "急"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "正是关某。丞相别来无恙？",
+   "mood": "怒"
+  },
+  {
+   "who": "caocao",
+   "do": "跪",
+   "to": "guanyu"
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "云长！操兵败至此，望将军念旧日之情。",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "昔日过五关斩六将，操皆不追究。",
+   "mood": "悲"
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "将军乃义薄云天之人，岂忍加害？",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "转身"
+  },
+  {
+   "who": "guanyu",
+   "do": "摇头"
+  },
+  {
+   "who": "guanyu",
+   "do": "唱",
+   "text": "军令如山重，故恩似海深。",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "唱",
+   "text": "罢罢罢！放他一条生路去。",
+   "mood": "悲"
+  },
+  {
+   "who": "guanyu",
+   "do": "摆手",
+   "to": "caocao"
+  },
+  {
+   "who": "guanyu",
+   "do": "说",
+   "text": "丞相请便，速速离去！",
+   "mood": "平"
+  },
+  {
+   "who": "caocao",
+   "do": "起身"
+  },
+  {
+   "who": "caocao",
+   "do": "作揖",
+   "to": "guanyu"
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "多谢将军活命之恩！",
+   "mood": "喜"
+  },
+  [
+   {
+    "who": "caocao",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": [
+     "bing1",
+     "bing2"
+    ],
+    "do": "下场",
+    "to": "左"
+   }
+  ],
+  {
+   "who": "guanyu",
+   "do": "望"
+  },
+  {
+   "who": "guanyu",
+   "do": "摇头"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  {
+   "who": "guanyu",
+   "do": "下场",
+   "to": "右"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "title": "铡美案",
+ "sub": "开铡",
+ "scene": "宫殿",
+ "cast": {
+  "bao": {
+   "role": "净",
+   "name": "包拯",
+   "head": "乌纱",
+   "beard": {
+    "kind": "man",
+    "color": "#111111"
+   },
+   "robe": {
+    "top": "#1a1a1a",
+    "bottom": "#1a1a1a"
+   }
+  },
+  "xianglian": {
+   "role": "青衣",
+   "name": "秦香莲",
+   "head": "发髻",
+   "robe": {
+    "top": "#6b7b8d",
+    "bottom": "#4a5568"
+   }
+  },
+  "dongge": {
+   "role": "童子",
+   "name": "冬哥",
+   "head": "童子髻",
+   "robe": {
+    "top": "#7b8d6b",
+    "bottom": "#556b2f"
+   }
+  },
+  "chunmei": {
+   "role": "童子",
+   "name": "春妹",
+   "head": "童子髻",
+   "fem": 1,
+   "robe": {
+    "top": "#8d6b7b",
+    "bottom": "#6b2f55"
+   }
+  },
+  "shimei": {
+   "role": "小生",
+   "name": "陈世美",
+   "head": "纱帽",
+   "robe": {
+    "top": "#c41e3a",
+    "bottom": "#c41e3a"
+   }
+  },
+  "huanggu": {
+   "role": "花旦",
+   "name": "皇姑",
+   "head": "发髻",
+   "robe": {
+    "top": "#daa520",
+    "bottom": "#daa520"
+   }
+  },
+  "guotai": {
+   "role": "彩旦",
+   "name": "国太",
+   "head": "彩旦髻",
+   "robe": {
+    "top": "#8b008b",
+    "bottom": "#8b008b"
+   }
+  },
+  "wangchao": {
+   "role": "武士",
+   "name": "王朝",
+   "prop": "刀",
+   "robe": {
+    "top": "#2f4f4f",
+    "bottom": "#2f4f4f"
+   }
+  },
+  "mahan": {
+   "role": "武士",
+   "name": "马汉",
+   "prop": "刀",
+   "robe": {
+    "top": "#2f4f4f",
+    "bottom": "#2f4f4f"
+   }
+  },
+  "longtao": {
+   "role": "龙套",
+   "name": "衙役",
+   "robe": {
+    "top": "#3a3a3a",
+    "bottom": "#3a3a3a"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": [
+     "wangchao",
+     "mahan"
+    ],
+    "do": "上场",
+    "to": "左外",
+    "from": "左"
+   },
+   {
+    "who": [
+     "longtao"
+    ],
+    "do": "站班"
+   }
+  ],
+  [
+   {
+    "who": "bao",
+    "do": "上场",
+    "to": "正座",
+    "from": "右"
+   },
+   {
+    "do": "旁白",
+    "text": "开封府尹包拯升堂。"
+   }
+  ],
+  {
+   "who": "bao",
+   "do": "坐",
+   "at": "正座"
+  },
+  {
+   "who": "bao",
+   "do": "说",
+   "text": "带秦香莲上堂！",
+   "mood": "平"
+  },
+  [
+   {
+    "who": "xianglian",
+    "do": "上场",
+    "to": "中",
+    "from": "左"
+   },
+   {
+    "who": "dongge",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "chunmei",
+    "do": "上场",
+    "to": "左",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "xianglian",
+   "do": "跪",
+   "to": "bao"
+  },
+  {
+   "who": "xianglian",
+   "do": "唱",
+   "text": "状告驸马陈世美，抛妻弃子丧天良！",
+   "to": "bao",
+   "mood": "悲"
+  },
+  {
+   "who": "xianglian",
+   "do": "说",
+   "text": "他派人追杀我母子三人，求大人做主！",
+   "to": "bao",
+   "mood": "急"
+  },
+  [
+   {
+    "who": "dongge",
+    "do": "哭"
+   },
+   {
+    "who": "chunmei",
+    "do": "哭"
+   }
+  ],
+  {
+   "who": "bao",
+   "do": "怒"
+  },
+  {
+   "who": "bao",
+   "do": "说",
+   "text": "带陈世美！",
+   "mood": "怒"
+  },
+  {
+   "who": "shimei",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "shimei",
+   "do": "说",
+   "text": "本宫乃当朝驸马，谁敢动我？",
+   "mood": "怒"
+  },
+  {
+   "who": "bao",
+   "do": "说",
+   "text": "王子犯法与庶民同罪！",
+   "mood": "怒"
+  },
+  [
+   {
+    "who": "huanggu",
+    "do": "上场",
+    "to": "右",
+    "from": "右"
+   },
+   {
+    "who": "guotai",
+    "do": "上场",
+    "to": "右外",
+    "from": "右"
+   }
+  ],
+  {
+   "who": "huanggu",
+   "do": "说",
+   "text": "包拯！驸马乃皇亲，你敢造次？",
+   "to": "bao",
+   "mood": "怒"
+  },
+  {
+   "who": "guotai",
+   "do": "说",
+   "text": "包黑子，还不快快放人！",
+   "to": "bao",
+   "mood": "怒"
+  },
+  {
+   "who": "bao",
+   "do": "起身"
+  },
+  {
+   "who": "bao",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "bao",
+   "do": "转身"
+  },
+  {
+   "who": "bao",
+   "do": "唱",
+   "text": "哪怕皇姑与国太，今日定要铡恶人！",
+   "mood": "怒"
+  },
+  {
+   "who": "bao",
+   "do": "指",
+   "to": "shimei"
+  },
+  {
+   "who": "bao",
+   "do": "说",
+   "text": "王朝马汉，狗头铡伺候！开铡！",
+   "mood": "怒"
+  },
+  [
+   {
+    "who": "wangchao",
+    "do": "打",
+    "to": "shimei"
+   },
+   {
+    "who": "mahan",
+    "do": "打",
+    "to": "shimei"
+   }
+  ],
+  {
+   "who": "shimei",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "xianglian",
+   "do": "起身"
+  },
+  {
+   "who": "xianglian",
+   "do": "作揖",
+   "to": "bao"
+  },
+  {
+   "who": "bao",
+   "do": "亮相",
+   "name": "铡美案"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  [
+   {
+    "who": "bao",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "xianglian",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "dongge",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "chunmei",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "huanggu",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "guotai",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "wangchao",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "mahan",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "longtao",
+    "do": "下场",
+    "to": "左"
+   }
+  ]
+ ]
+}

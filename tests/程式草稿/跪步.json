@@ -1,0 +1,109 @@
+{
+ "name": "跪步",
+ "doc": "双膝跪地以膝代步急行，表现仓皇逃奔或急切趋前",
+ "need": "on",
+ "steps": [
+  {
+   "d": 0.3,
+   "pose": {
+    "dip": 75,
+    "thN": -40,
+    "knN": 130,
+    "thF": -40,
+    "knF": 130,
+    "lean": 12,
+    "shN": -20,
+    "elN": 30,
+    "shF": -30,
+    "elF": 40,
+    "foot": 60
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "lean": 28,
+    "head": 8,
+    "shN": 50,
+    "elN": 90,
+    "shF": -50,
+    "elF": 20
+   },
+   "ease": "out",
+   "dx": 30,
+   "cue": "clap"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": -40,
+    "elN": 20,
+    "shF": 60,
+    "elF": 80,
+    "lean": 22
+   },
+   "ease": "in",
+   "dx": 30,
+   "cue": "clap"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": 55,
+    "elN": 85,
+    "shF": -45,
+    "elF": 25,
+    "lean": 30,
+    "head": 12,
+    "shake": 0.4
+   },
+   "ease": "out",
+   "dx": 30,
+   "cue": "clap"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": -35,
+    "elN": 30,
+    "shF": 50,
+    "elF": 75,
+    "lean": 25,
+    "shake": 0.3
+   },
+   "ease": "in",
+   "dx": 25,
+   "cue": "drum"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 15,
+    "head": 5,
+    "shN": 10,
+    "elN": 40,
+    "shF": 10,
+    "elF": 40,
+    "shake": 0
+   },
+   "ease": "io",
+   "dx": 10,
+   "cue": "thud"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 5,
+    "head": 0,
+    "shN": 0,
+    "elN": 0,
+    "shF": 0,
+    "elF": 0
+   },
+   "ease": "io",
+   "dx": 0
+  }
+ ]
+}

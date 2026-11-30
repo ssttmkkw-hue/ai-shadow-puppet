@@ -1,0 +1,118 @@
+{
+ "id": "07",
+ "story": {
+  "title": "断桥",
+  "story": "白素贞与小青水漫金山失败后逃到断桥，许仙赶来。小青怒要杀许仙，白素贞拦住，诉说自己的委屈和情意，三人最后和好。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 14789,
+   "usage": {
+    "completion_tokens": 675,
+    "prompt_tokens": 3086,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3086
+    },
+    "total_tokens": 3761
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "miss": [
+     {
+      "kind": "站位",
+      "name": "right",
+      "where": "第26步"
+     }
+    ]
+   },
+   "reply": "{\"title\":\"白蛇传\",\"sub\":\"断桥重逢\",\"scene\":\"院门\",\"cast\":{\"baisu\":{\"role\":\"青衣\",\"name\":\"白素贞\",\"head\":\"发髻\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"xiaoqing\":{\"role\":\"花旦\",\"name\":\"小青\",\"head\":\"发髻\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2e8b57\",\"bottom\":\"#2e8b57\"}},\"xuxian\":{\"role\":\"小生\",\"name\":\"许仙\",\"head\":\"文生巾\",\"robe\":{\"top\":\"#4682b4\",\"bottom\":\"#4682b4\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"水漫金山败阵，白素贞与小青逃至断桥。\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},[{\"who\":\"baisu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"xiaoqing\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"}],{\"who\":\"baisu\",\"do\":\"停\",\"sec\":1.5},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"金山败退心如碎，腹中孩儿唤爹爹。\",\"mood\":\"悲\"},{\"who\":\"xiaoqing\",\"do\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"姐姐！许仙那负心汉害得好苦！\",\"mood\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"望\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"惊\"},{\"who\":\"xiaoqing\",\"do\":\"指\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"他来了！待我杀了这薄情郎！\",\"mood\":\"怒\"},{\"who\":\"xuxian\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"走\",\"to\":\"xuxian\"},{\"who\":\"baisu\",\"do\":\"摆手\",\"to\":\"xiaoqing\"},{\"who\":\"baisu\",\"do\":\"说\",\"text\":\"青儿住手！且听他一言。\",\"mood\":\"急\"},{\"who\":\"xuxian\",\"do\":\"跪\",\"to\":\"baisu\"},{\"who\":\"xuxian\",\"do\":\"哭\"},{\"who\":\"xuxian\",\"do\":\"说\",\"text\":\"娘子恕罪！是许仙糊涂啊！\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"纵有千般委屈事，怎舍夫妻百年情？\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"扶\",\"to\":\"xuxian\"},{\"who\":\"xuxian\",\"do\":\"起身\"},{\"who\":\"xiaoqing\",\"do\":\"摇头\"},{\"who\":\"xiaoqing\",\"do\":\"收起\",\"what\":\"剑\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"baisu\",\"do\":\"亮相\",\"name\":\"断桥和好\"},{\"who\":\"xuxian\",\"do\":\"亮相\"},{\"who\":\"xiaoqing\",\"do\":\"亮相\"}],[{\"who\":\"xuxian\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"baisu\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"下场\",\"to\":\"right\"}]]}"
+  },
+  {
+   "round": 2,
+   "ms": 14911,
+   "usage": {
+    "completion_tokens": 669,
+    "prompt_tokens": 3835,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 3835
+    },
+    "total_tokens": 4504
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "error": "第8步「望」（小青）：没有角色 \"右\""
+   },
+   "reply": "{\"title\":\"白蛇传\",\"sub\":\"断桥重逢\",\"scene\":\"院门\",\"cast\":{\"baisu\":{\"role\":\"青衣\",\"name\":\"白素贞\",\"head\":\"发髻\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"xiaoqing\":{\"role\":\"花旦\",\"name\":\"小青\",\"head\":\"发髻\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2e8b57\",\"bottom\":\"#2e8b57\"}},\"xuxian\":{\"role\":\"小生\",\"name\":\"许仙\",\"head\":\"文生巾\",\"robe\":{\"top\":\"#4682b4\",\"bottom\":\"#4682b4\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"水漫金山败阵，白素贞与小青逃至断桥。\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},[{\"who\":\"baisu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"xiaoqing\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"}],{\"who\":\"baisu\",\"do\":\"停\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"金山败退心如碎，腹中孩儿唤爹爹。\",\"mood\":\"悲\"},{\"who\":\"xiaoqing\",\"do\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"姐姐！许仙那负心汉害得好苦！\",\"mood\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"望\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"惊\"},{\"who\":\"xiaoqing\",\"do\":\"指\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"他来了！待我杀了这薄情郎！\",\"mood\":\"怒\"},{\"who\":\"xuxian\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"走\",\"to\":\"xuxian\"},{\"who\":\"baisu\",\"do\":\"摆手\",\"to\":\"xiaoqing\"},{\"who\":\"baisu\",\"do\":\"说\",\"text\":\"青儿住手！且听他一言。\",\"mood\":\"急\"},{\"who\":\"xuxian\",\"do\":\"跪\",\"to\":\"baisu\"},{\"who\":\"xuxian\",\"do\":\"哭\"},{\"who\":\"xuxian\",\"do\":\"说\",\"text\":\"娘子恕罪！是许仙糊涂啊！\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"纵有千般委屈事，怎舍夫妻百年情？\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"扶\",\"to\":\"xuxian\"},{\"who\":\"xuxian\",\"do\":\"起身\"},{\"who\":\"xiaoqing\",\"do\":\"摇头\"},{\"who\":\"xiaoqing\",\"do\":\"收起\",\"what\":\"剑\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"baisu\",\"do\":\"亮相\",\"name\":\"断桥和好\"},{\"who\":\"xuxian\",\"do\":\"亮相\"},{\"who\":\"xiaoqing\",\"do\":\"亮相\"}],[{\"who\":\"xuxian\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"baisu\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  },
+  {
+   "round": 3,
+   "ms": 12238,
+   "usage": {
+    "completion_tokens": 668,
+    "prompt_tokens": 4545,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 4545
+    },
+    "total_tokens": 5213
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 86.3215090497738,
+    "warnings": [
+     "第20步后：白素贞 与 小青 站得太近（15px）",
+     "第21步后：白素贞 与 小青 站得太近（15px）",
+     "第22步后：白素贞 与 小青 站得太近（15px）",
+     "第23步后：白素贞 与 小青 站得太近（15px）",
+     "第24步后：白素贞 与 小青 站得太近（15px）"
+    ]
+   },
+   "reply": "{\"title\":\"白蛇传\",\"sub\":\"断桥重逢\",\"scene\":\"院门\",\"cast\":{\"baisu\":{\"role\":\"青衣\",\"name\":\"白素贞\",\"head\":\"发髻\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"xiaoqing\":{\"role\":\"花旦\",\"name\":\"小青\",\"head\":\"发髻\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2e8b57\",\"bottom\":\"#2e8b57\"}},\"xuxian\":{\"role\":\"小生\",\"name\":\"许仙\",\"head\":\"文生巾\",\"robe\":{\"top\":\"#4682b4\",\"bottom\":\"#4682b4\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"水漫金山败阵，白素贞与小青逃至断桥。\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},[{\"who\":\"baisu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"xiaoqing\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"}],{\"who\":\"baisu\",\"do\":\"停\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"金山败退心如碎，腹中孩儿唤爹爹。\",\"mood\":\"悲\"},{\"who\":\"xiaoqing\",\"do\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"姐姐！许仙那负心汉害得好苦！\",\"mood\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"张望\"},{\"who\":\"xiaoqing\",\"do\":\"惊\"},{\"who\":\"xiaoqing\",\"do\":\"指\",\"to\":\"xuxian\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"他来了！待我杀了这薄情郎！\",\"mood\":\"怒\"},{\"who\":\"xuxian\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"走\",\"to\":\"xuxian\"},{\"who\":\"baisu\",\"do\":\"摆手\",\"to\":\"xiaoqing\"},{\"who\":\"baisu\",\"do\":\"说\",\"text\":\"青儿住手！且听他一言。\",\"mood\":\"急\"},{\"who\":\"xuxian\",\"do\":\"跪\",\"to\":\"baisu\"},{\"who\":\"xuxian\",\"do\":\"哭\"},{\"who\":\"xuxian\",\"do\":\"说\",\"text\":\"娘子恕罪！是许仙糊涂啊！\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"纵有千般委屈事，怎舍夫妻百年情？\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"扶\",\"to\":\"xuxian\"},{\"who\":\"xuxian\",\"do\":\"起身\"},{\"who\":\"xiaoqing\",\"do\":\"摇头\"},{\"who\":\"xiaoqing\",\"do\":\"收起\",\"what\":\"剑\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"baisu\",\"do\":\"亮相\",\"name\":\"断桥和好\"},{\"who\":\"xuxian\",\"do\":\"亮相\"},{\"who\":\"xiaoqing\",\"do\":\"亮相\"}],[{\"who\":\"xuxian\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"baisu\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  },
+  {
+   "round": 4,
+   "ms": 14580,
+   "usage": {
+    "completion_tokens": 683,
+    "prompt_tokens": 5392,
+    "prompt_tokens_details": {
+     "cached_tokens": 4352,
+     "text_tokens": 5392
+    },
+    "total_tokens": 6075
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 86.87150904977379,
+    "warnings": [
+     "第20步后：白素贞 与 小青 站得太近（15px）",
+     "第21步后：白素贞 与 小青 站得太近（15px）",
+     "第22步后：白素贞 与 小青 站得太近（15px）",
+     "第23步后：白素贞 与 小青 站得太近（15px）",
+     "第24步后：白素贞 与 小青 站得太近（15px）",
+     "第25步后：白素贞 与 小青 站得太近（15px）"
+    ]
+   },
+   "reply": "{\"title\":\"白蛇传\",\"sub\":\"断桥重逢\",\"scene\":\"院门\",\"cast\":{\"baisu\":{\"role\":\"青衣\",\"name\":\"白素贞\",\"head\":\"发髻\",\"robe\":{\"top\":\"#f0f0f0\",\"bottom\":\"#f0f0f0\"}},\"xiaoqing\":{\"role\":\"花旦\",\"name\":\"小青\",\"head\":\"发髻\",\"prop\":\"剑\",\"robe\":{\"top\":\"#2e8b57\",\"bottom\":\"#2e8b57\"}},\"xuxian\":{\"role\":\"小生\",\"name\":\"许仙\",\"head\":\"文生巾\",\"robe\":{\"top\":\"#4682b4\",\"bottom\":\"#4682b4\"}}},\"script\":[{\"do\":\"旁白\",\"text\":\"水漫金山败阵，白素贞与小青逃至断桥。\"},{\"do\":\"锣鼓\",\"kind\":\"凄凉\"},[{\"who\":\"baisu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"xiaoqing\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"左\"}],{\"who\":\"baisu\",\"do\":\"停\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"金山败退心如碎，腹中孩儿唤爹爹。\",\"mood\":\"悲\"},{\"who\":\"xiaoqing\",\"do\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"姐姐！许仙那负心汉害得好苦！\",\"mood\":\"怒\"},{\"who\":\"xiaoqing\",\"do\":\"张望\"},{\"who\":\"xiaoqing\",\"do\":\"惊\"},{\"who\":\"xiaoqing\",\"do\":\"指\",\"to\":\"xuxian\"},{\"who\":\"xiaoqing\",\"do\":\"说\",\"text\":\"他来了！待我杀了这薄情郎！\",\"mood\":\"怒\"},{\"who\":\"xuxian\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"走\",\"to\":\"xuxian\"},{\"who\":\"baisu\",\"do\":\"摆手\",\"to\":\"xiaoqing\"},{\"who\":\"baisu\",\"do\":\"说\",\"text\":\"青儿住手！且听他一言。\",\"mood\":\"急\"},{\"who\":\"xuxian\",\"do\":\"跪\",\"to\":\"baisu\"},{\"who\":\"xuxian\",\"do\":\"哭\"},{\"who\":\"xuxian\",\"do\":\"说\",\"text\":\"娘子恕罪！是许仙糊涂啊！\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"唱\",\"text\":\"纵有千般委屈事，怎舍夫妻百年情？\",\"mood\":\"悲\"},{\"who\":\"baisu\",\"do\":\"扶\",\"to\":\"xuxian\"},{\"who\":\"xuxian\",\"do\":\"起身\"},{\"who\":\"xiaoqing\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"xiaoqing\",\"do\":\"摇头\"},{\"who\":\"xiaoqing\",\"do\":\"收起\",\"what\":\"剑\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"},[{\"who\":\"baisu\",\"do\":\"亮相\",\"name\":\"断桥和好\"},{\"who\":\"xuxian\",\"do\":\"亮相\"},{\"who\":\"xiaoqing\",\"do\":\"亮相\"}],[{\"who\":\"xuxian\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"baisu\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"xiaoqing\",\"do\":\"下场\",\"to\":\"右\"}]]}"
+  }
+ ],
+ "final": {
+  "ok": true,
+  "dur": 86.87150904977379,
+  "warnings": [
+   "第20步后：白素贞 与 小青 站得太近（15px）",
+   "第21步后：白素贞 与 小青 站得太近（15px）",
+   "第22步后：白素贞 与 小青 站得太近（15px）",
+   "第23步后：白素贞 与 小青 站得太近（15px）",
+   "第24步后：白素贞 与 小青 站得太近（15px）",
+   "第25步后：白素贞 与 小青 站得太近（15px）"
+  ]
+ },
+ "pass": true
+}

@@ -1,0 +1,78 @@
+{
+ "name": "背手踱步",
+ "doc": "双手背于身后，老生或净角沉稳踱步巡视",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": -35,
+    "elN": 80,
+    "shF": -40,
+    "elF": 90,
+    "lean": 6
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "thN": 30,
+    "knN": 15,
+    "thF": -12,
+    "foot": 15,
+    "dip": 8
+   },
+   "ease": "out",
+   "dx": 18,
+   "cue": "drum"
+  },
+  {
+   "d": 0.45,
+   "pose": {
+    "thN": 0,
+    "knN": 0,
+    "thF": 0,
+    "foot": 0,
+    "dip": 0
+   },
+   "ease": "in",
+   "dx": 12
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "thN": -12,
+    "thF": 30,
+    "knF": 15,
+    "foot": 15,
+    "dip": 8
+   },
+   "ease": "out",
+   "dx": 18,
+   "cue": "drum"
+  },
+  {
+   "d": 0.45,
+   "pose": {
+    "thN": 0,
+    "knN": 0,
+    "thF": 0,
+    "knF": 0,
+    "foot": 0,
+    "dip": 0
+   },
+   "ease": "in",
+   "dx": 12
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 4,
+    "head": -5
+   },
+   "ease": "io",
+   "cue": "gong"
+  }
+ ]
+}

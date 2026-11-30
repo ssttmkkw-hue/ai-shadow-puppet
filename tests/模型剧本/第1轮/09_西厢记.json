@@ -1,0 +1,240 @@
+{
+ "title": "西厢记",
+ "sub": "拷红",
+ "scene": "厅堂",
+ "cast": {
+  "furen": {
+   "role": "彩旦",
+   "name": "崔夫人",
+   "head": "彩旦髻",
+   "robe": {
+    "top": "#5b2c6f",
+    "bottom": "#4a235a"
+   }
+  },
+  "hongniang": {
+   "role": "花旦",
+   "name": "红娘",
+   "head": "发髻",
+   "robe": {
+    "top": "#e74c3c",
+    "bottom": "#c0392b"
+   }
+  },
+  "zhangsheng": {
+   "role": "小生",
+   "name": "张生",
+   "head": "文生巾",
+   "prop": "扇",
+   "robe": {
+    "top": "#2e86c1",
+    "bottom": "#d4e6f1"
+   }
+  },
+  "yingying": {
+   "role": "闺门旦",
+   "name": "莺莺",
+   "head": "发髻",
+   "robe": {
+    "top": "#f1948a",
+    "bottom": "#fadbd8"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "do": "旁白",
+   "text": "崔夫人察觉女儿莺莺与张生私会，怒唤丫鬟红娘前来拷问。"
+  },
+  {
+   "who": "furen",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "furen",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "furen",
+   "do": "怒"
+  },
+  {
+   "who": "furen",
+   "do": "说",
+   "text": "红娘贱婢！还不快来见我！",
+   "mood": "怒"
+  },
+  {
+   "who": "hongniang",
+   "do": "上场",
+   "to": "右中",
+   "from": "左"
+  },
+  {
+   "who": "hongniang",
+   "do": "跪",
+   "to": "furen"
+  },
+  {
+   "who": "furen",
+   "do": "指",
+   "to": "hongniang"
+  },
+  {
+   "who": "furen",
+   "do": "说",
+   "text": "你引小姐夜会张生，该当何罪！",
+   "mood": "怒"
+  },
+  {
+   "who": "hongniang",
+   "do": "起身"
+  },
+  {
+   "who": "hongniang",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "hongniang",
+   "do": "转身"
+  },
+  {
+   "who": "hongniang",
+   "do": "说",
+   "text": "夫人息怒，且听红娘一言。",
+   "mood": "平"
+  },
+  {
+   "who": "hongniang",
+   "do": "唱",
+   "text": "当日孙飞虎兵围普救寺，",
+   "mood": "平"
+  },
+  {
+   "who": "hongniang",
+   "do": "唱",
+   "text": "夫人亲口许婚退贼兵。",
+   "mood": "平"
+  },
+  {
+   "who": "hongniang",
+   "do": "唱",
+   "text": "张生修书请来白马将，",
+   "mood": "喜"
+  },
+  {
+   "who": "hongniang",
+   "do": "唱",
+   "text": "事过之后您却赖了婚！",
+   "mood": "怒"
+  },
+  {
+   "who": "furen",
+   "do": "惊"
+  },
+  {
+   "who": "furen",
+   "do": "后退"
+  },
+  {
+   "who": "hongniang",
+   "do": "指",
+   "to": "furen"
+  },
+  {
+   "who": "hongniang",
+   "do": "说",
+   "text": "若非夫人言而无信在先，",
+   "mood": "急"
+  },
+  {
+   "who": "hongniang",
+   "do": "说",
+   "text": "怎有小姐张生私会在后？",
+   "mood": "急"
+  },
+  {
+   "who": "furen",
+   "do": "摇头"
+  },
+  {
+   "who": "furen",
+   "do": "擦汗"
+  },
+  {
+   "who": "furen",
+   "do": "说",
+   "text": "这……这便如何是好？",
+   "mood": "悲"
+  },
+  {
+   "who": "hongniang",
+   "do": "作揖",
+   "to": "furen"
+  },
+  {
+   "who": "hongniang",
+   "do": "说",
+   "text": "不如成全好事，两全其美。",
+   "mood": "喜"
+  },
+  {
+   "who": "furen",
+   "do": "点头"
+  },
+  {
+   "who": "furen",
+   "do": "说",
+   "text": "罢了罢了，依你便是。",
+   "mood": "平"
+  },
+  {
+   "who": [
+    "zhangsheng",
+    "yingying"
+   ],
+   "do": "上场",
+   "from": "左"
+  },
+  {
+   "who": [
+    "zhangsheng",
+    "yingying"
+   ],
+   "do": "跪",
+   "to": "furen"
+  },
+  {
+   "who": "furen",
+   "do": "扶",
+   "to": "zhangsheng"
+  },
+  {
+   "who": "furen",
+   "do": "挥手",
+   "to": "yingying"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  {
+   "who": [
+    "zhangsheng",
+    "yingying",
+    "hongniang",
+    "furen"
+   ],
+   "do": "亮相",
+   "name": "拷红"
+  }
+ ]
+}

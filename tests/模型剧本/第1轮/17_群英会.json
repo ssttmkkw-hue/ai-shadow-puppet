@@ -1,0 +1,256 @@
+{
+ "title": "群英会",
+ "sub": "蒋干盗书",
+ "scene": "营帐",
+ "cast": {
+  "zhouyu": {
+   "role": "武生",
+   "name": "周瑜",
+   "head": "武生巾",
+   "prop": "剑"
+  },
+  "jianggan": {
+   "role": "丑",
+   "name": "蒋干",
+   "head": "文生巾",
+   "prop": "扇"
+  },
+  "caocao": {
+   "role": "净",
+   "name": "曹操",
+   "head": "纱帽",
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   }
+  },
+  "caimao": {
+   "role": "龙套",
+   "name": "蔡瑁"
+  },
+  "zhangyun": {
+   "role": "龙套",
+   "name": "张允"
+  }
+ },
+ "script": [
+  {
+   "do": "旁白",
+   "text": "赤壁战前，蒋干奉曹操之命过江劝降周瑜。"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "zhouyu",
+    "do": "上场",
+    "to": "右中",
+    "from": "右"
+   },
+   {
+    "who": "jianggan",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   }
+  ],
+  [
+   {
+    "who": "zhouyu",
+    "do": "作揖",
+    "to": "jianggan"
+   },
+   {
+    "who": "jianggan",
+    "do": "作揖",
+    "to": "zhouyu"
+   }
+  ],
+  {
+   "who": "zhouyu",
+   "do": "说",
+   "text": "子翼兄远来辛苦，今日只叙旧情！",
+   "mood": "喜"
+  },
+  {
+   "who": "jianggan",
+   "do": "笑"
+  },
+  [
+   {
+    "who": "zhouyu",
+    "do": "坐",
+    "at": "右椅"
+   },
+   {
+    "who": "jianggan",
+    "do": "坐",
+    "at": "左椅"
+   }
+  ],
+  {
+   "who": "zhouyu",
+   "do": "捧",
+   "what": "酒杯"
+  },
+  {
+   "who": "zhouyu",
+   "do": "递",
+   "to": "jianggan"
+  },
+  {
+   "who": "zhouyu",
+   "do": "唱",
+   "text": "丈夫处世兮立功名，举觞痛饮兮慰平生！",
+   "mood": "喜"
+  },
+  {
+   "who": "zhouyu",
+   "do": "丢",
+   "what": "书信"
+  },
+  {
+   "who": "zhouyu",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "jianggan",
+   "do": "惊"
+  },
+  {
+   "who": "jianggan",
+   "do": "张望"
+  },
+  {
+   "who": "jianggan",
+   "do": "走",
+   "to": "zhouyu"
+  },
+  {
+   "who": "jianggan",
+   "do": "拾",
+   "what": "书信"
+  },
+  {
+   "who": "jianggan",
+   "do": "看",
+   "what": "书信"
+  },
+  {
+   "who": "jianggan",
+   "do": "擦汗"
+  },
+  {
+   "who": "jianggan",
+   "do": "收起",
+   "what": "书信"
+  },
+  {
+   "who": "jianggan",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "do": "换场",
+   "scene": "营帐",
+   "text": "曹军大营"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "caocao",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "caocao",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "jianggan",
+   "do": "上场",
+   "to": "caocao",
+   "from": "左"
+  },
+  {
+   "who": "jianggan",
+   "do": "跪",
+   "to": "caocao"
+  },
+  {
+   "who": "jianggan",
+   "do": "递",
+   "to": "caocao"
+  },
+  {
+   "who": "caocao",
+   "do": "看",
+   "what": "书信"
+  },
+  {
+   "who": "caocao",
+   "do": "怒"
+  },
+  {
+   "who": "caocao",
+   "do": "说",
+   "text": "二贼竟敢暗通东吴！速斩蔡瑁张允！",
+   "mood": "怒"
+  },
+  [
+   {
+    "who": "caimao",
+    "do": "上场",
+    "to": "中",
+    "from": "右"
+   },
+   {
+    "who": "zhangyun",
+    "do": "上场",
+    "to": "中",
+    "from": "右"
+   }
+  ],
+  {
+   "who": "caocao",
+   "do": "摆手",
+   "to": "caimao"
+  },
+  [
+   {
+    "who": "caimao",
+    "do": "倒地",
+    "dir": "后"
+   },
+   {
+    "who": "zhangyun",
+    "do": "倒地",
+    "dir": "后"
+   }
+  ],
+  {
+   "who": "jianggan",
+   "do": "擦汗"
+  },
+  {
+   "who": "caocao",
+   "do": "摇头"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  {
+   "who": "caocao",
+   "do": "亮相",
+   "name": "误中反间"
+  }
+ ]
+}

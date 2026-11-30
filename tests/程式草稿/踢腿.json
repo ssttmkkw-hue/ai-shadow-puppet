@@ -1,0 +1,68 @@
+{
+ "name": "踢腿",
+ "doc": "正踢腿，近侧腿向前高踢至额前并亮住",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.3,
+   "pose": {
+    "lean": -5,
+    "thN": -15,
+    "knN": 20
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 8,
+    "thN": 95,
+    "knN": 5,
+    "foot": 40,
+    "shN": -20,
+    "shF": 20
+   },
+   "ease": "out",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "lean": 10,
+    "thN": 100,
+    "knN": 0,
+    "foot": 55,
+    "head": -10,
+    "shN": -30,
+    "shF": 25
+   },
+   "ease": "snap",
+   "cue": "clap"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 5,
+    "thN": 40,
+    "knN": 60,
+    "foot": 10,
+    "head": 0,
+    "shN": -10,
+    "shF": 10
+   },
+   "ease": "in"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 0,
+    "thN": 0,
+    "knN": 0,
+    "foot": 0,
+    "shN": 0,
+    "shF": 0
+   },
+   "ease": "io"
+  }
+ ]
+}

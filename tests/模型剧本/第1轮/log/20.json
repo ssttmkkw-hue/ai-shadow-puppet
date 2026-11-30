@@ -1,0 +1,114 @@
+{
+ "id": "20",
+ "story": {
+  "title": "书生遇女侠",
+  "story": "一个书生进京赶考，走到山路上被两个强盗拦住要钱，一位路过的女侠出手把强盗打跑，书生向她道谢，两人各自上路。",
+  "note": "这是普通用户写的故事，自由发挥"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 22611,
+   "usage": {
+    "completion_tokens": 934,
+    "prompt_tokens": 3094,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3094
+    },
+    "total_tokens": 4028
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "parseError": "Expected property name or '}' in JSON at position 637 (line 1 column 638)"
+   },
+   "reply": "{\"title\":\"侠女救书生\",\"sub\":\"义释\",\"scene\":\"厅堂\",\"cast\":{\"shusheng\":{\"role\":\"小生\",\"name\":\"柳梦梅\",\"head\":\"文生巾\",\"prop\":\"折扇\",\"beard\":null,\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#4a6fa5\"}},\"nvxia\":{\"role\":\"武生\",\"name\":\"红娘子\",\"head\":\"扎巾\",\"prop\":\"剑\",\"fem\":1,\"beard\":null,\"robe\":{\"top\":\"#8b2500\",\"bottom\":\"#8b2500\"}},\"qiangdao1\":{\"role\":\"丑\",\"name\":\"山大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#3a3a2a\",\"bottom\":\"#3a3a2a\"}},\"qiangdao2\":{\"role\":\"丑\",\"name\":\"二大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#4a4a3a\",\"bottom\":\"#4a4a3a\"}}},\"script\":[{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"荒山野路，秋风萧瑟。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"shusheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{who:\"shusheng\",\"do\":\"走\",\"to\":\"右中\"},{who:\"shusheng\",\"do\":\"擦汗\"},{who:\"shusheng\",\"do\":\"说\",\"text\":\"进京赶考路途遥，翻山越岭好心焦。\",\"mood\":\"平\"},[{\"who\":\"qiangdao1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"right\"}],{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{who:\"qiangdao1\",\"do\":\"指\",\"to\":\"shusheng\"},{who:\"qiangdao1\",\"do\":\"说\",\"text\":\"呔！留下买路钱来！\",\"mood\":\"怒\"},{who:\"qiangdao2\",\"do\":\"说\",\"text\":\"不然爷爷的刀可不认人！\",\"mood\":\"怒\"},{who:\"shusheng\",\"do\":\"惊\"},{who:\"shusheng\",\"do\":\"后退\"},{who:\"shusheng\",\"do\":\"说\",\"text\":\"二位好汉饶命，小生盘缠微薄……\",\"mood\":\"悲\"},{who:\"qiangdao1\",\"do\":\"打\",\"to\":\"shusheng\"},{who:\"shusheng\",\"do\":\"倒地\",\"dir\":\"后\"},[{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"nvxia\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"left\"}],{who:\"nvxia\",\"do\":\"说\",\"text\":\"光天化日，竟敢拦路行凶！\",\"mood\":\"怒\"},{who:\"qiangdao2\",\"do\":\"转身\"},{who:\"qiangdao2\",\"do\":\"说\",\"text\":\"哪来的丫头，少管闲事！\",\"mood\":\"怒\"},{who:\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao1\",\"n\":3},{who:\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao2\",\"n\":2},{who:\"qiangdao1\",\"do\":\"倒地\",\"dir\":\"后\"},{who:\"qiangdao2\",\"do\":\"惊\"},[{who:\"qiangdao1\",\"do\":\"下场\",\"to\":\"右\"},{who:\"qiangdao2\",\"do\":\"下场\",\"to\":\"right\"}],{who:\"nvxia\",\"do\":\"收势\"},{who:\"nvxia\",\"do\":\"扶\",\"to\":\"shusheng\"},{who:\"shusheng\",\"do\":\"起身\"},{who:\"shusheng\",\"do\":\"作揖\",\"to\":\"nvxia\"},{who:\"shusheng\",\"do\":\"说\",\"text\":\"多谢女侠救命之恩！\",\"mood\":\"喜\"},{who:\"nvxia\",\"do\":\"摆手\",\"to\":\"shusheng\"},{who:\"nvxia\",\"do\":\"唱\",\"text\":\"路见不平拔剑助，何须言谢误前程。\",\"mood\":\"平\"},{who:\"nvxia\",\"do\":\"挥手\",\"to\":\"shusheng\"},[{who:\"shusheng\",\"do\":\"下场\",\"to\":\"right\"},{who:\"nvxia\",\"do\":\"下场\",\"to\":\"left\"}],{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 19441,
+   "usage": {
+    "completion_tokens": 912,
+    "prompt_tokens": 4081,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 4081
+    },
+    "total_tokens": 4993
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 103.61478591628968,
+    "warnings": [
+     "第21步后：柳梦梅 与 红娘子 站得太近（27px）"
+    ]
+   },
+   "reply": "{\"title\":\"侠女救书生\",\"sub\":\"义释\",\"scene\":\"厅堂\",\"cast\":{\"shusheng\":{\"role\":\"小生\",\"name\":\"柳梦梅\",\"head\":\"文生巾\",\"prop\":\"折扇\",\"beard\":null,\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#4a6fa5\"}},\"nvxia\":{\"role\":\"武生\",\"name\":\"红娘子\",\"head\":\"扎巾\",\"prop\":\"剑\",\"fem\":1,\"beard\":null,\"robe\":{\"top\":\"#8b2500\",\"bottom\":\"#8b2500\"}},\"qiangdao1\":{\"role\":\"丑\",\"name\":\"山大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#3a3a2a\",\"bottom\":\"#3a3a2a\"}},\"qiangdao2\":{\"role\":\"丑\",\"name\":\"二大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#4a4a3a\",\"bottom\":\"#4a4a3a\"}}},\"script\":[{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"荒山野路，秋风萧瑟。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"shusheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"shusheng\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"shusheng\",\"do\":\"擦汗\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"进京赶考路途遥，翻山越岭好心焦。\",\"mood\":\"平\"},[{\"who\":\"qiangdao1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"}],{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"qiangdao1\",\"do\":\"指\",\"to\":\"shusheng\"},{\"who\":\"qiangdao1\",\"do\":\"说\",\"text\":\"呔！留下买路钱来！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"不然爷爷的刀可不认人！\",\"mood\":\"怒\"},{\"who\":\"shusheng\",\"do\":\"惊\"},{\"who\":\"shusheng\",\"do\":\"后退\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"二位好汉饶命，小生盘缠微薄……\",\"mood\":\"悲\"},{\"who\":\"qiangdao1\",\"do\":\"打\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"倒地\",\"dir\":\"后\"},[{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"nvxia\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"}],{\"who\":\"nvxia\",\"do\":\"说\",\"text\":\"光天化日，竟敢拦路行凶！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"转身\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"哪来的丫头，少管闲事！\",\"mood\":\"怒\"},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao1\",\"n\":3},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao2\",\"n\":2},{\"who\":\"qiangdao1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"qiangdao2\",\"do\":\"惊\"},[{\"who\":\"qiangdao1\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"下场\",\"to\":\"右\"}],{\"who\":\"nvxia\",\"do\":\"收势\"},{\"who\":\"nvxia\",\"do\":\"扶\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"起身\"},{\"who\":\"shusheng\",\"do\":\"作揖\",\"to\":\"nvxia\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"多谢女侠救命之恩！\",\"mood\":\"喜\"},{\"who\":\"nvxia\",\"do\":\"摆手\",\"to\":\"shusheng\"},{\"who\":\"nvxia\",\"do\":\"唱\",\"text\":\"路见不平拔剑助，何须言谢误前程。\",\"mood\":\"平\"},{\"who\":\"nvxia\",\"do\":\"挥手\",\"to\":\"shusheng\"},[{\"who\":\"shusheng\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nvxia\",\"do\":\"下场\",\"to\":\"左\"}],{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 20609,
+   "usage": {
+    "completion_tokens": 919,
+    "prompt_tokens": 5081,
+    "prompt_tokens_details": {
+     "cached_tokens": 3200,
+     "text_tokens": 5081
+    },
+    "total_tokens": 6000
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 106.16374834782098,
+    "warnings": [
+     "第22步后：柳梦梅 与 红娘子 站得太近（27px）",
+     "第23步后：红娘子 与 山大王 站得太近（11px）",
+     "第24步后：红娘子 与 山大王 站得太近（11px）",
+     "第25步后：红娘子 与 山大王 站得太近（11px）"
+    ]
+   },
+   "reply": "{\"title\":\"侠女救书生\",\"sub\":\"义释\",\"scene\":\"厅堂\",\"cast\":{\"shusheng\":{\"role\":\"小生\",\"name\":\"柳梦梅\",\"head\":\"文生巾\",\"prop\":\"折扇\",\"beard\":null,\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#4a6fa5\"}},\"nvxia\":{\"role\":\"武生\",\"name\":\"红娘子\",\"head\":\"扎巾\",\"prop\":\"剑\",\"fem\":1,\"beard\":null,\"robe\":{\"top\":\"#8b2500\",\"bottom\":\"#8b2500\"}},\"qiangdao1\":{\"role\":\"丑\",\"name\":\"山大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#3a3a2a\",\"bottom\":\"#3a3a2a\"}},\"qiangdao2\":{\"role\":\"丑\",\"name\":\"二大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#4a4a3a\",\"bottom\":\"#4a4a3a\"}}},\"script\":[{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"荒山野路，秋风萧瑟。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"shusheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"shusheng\",\"do\":\"走\",\"to\":\"中\"},{\"who\":\"shusheng\",\"do\":\"擦汗\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"进京赶考路途遥，翻山越岭好心焦。\",\"mood\":\"平\"},[{\"who\":\"qiangdao1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"}],{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"qiangdao1\",\"do\":\"指\",\"to\":\"shusheng\"},{\"who\":\"qiangdao1\",\"do\":\"说\",\"text\":\"呔！留下买路钱来！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"不然爷爷的刀可不认人！\",\"mood\":\"怒\"},{\"who\":\"shusheng\",\"do\":\"惊\"},{\"who\":\"shusheng\",\"do\":\"后退\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"二位好汉饶命，小生盘缠微薄……\",\"mood\":\"悲\"},{\"who\":\"qiangdao1\",\"do\":\"打\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"倒地\",\"dir\":\"后\"},[{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"nvxia\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"左\"}],{\"who\":\"nvxia\",\"do\":\"说\",\"text\":\"光天化日，竟敢拦路行凶！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"转身\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"哪来的丫头，少管闲事！\",\"mood\":\"怒\"},{\"who\":\"nvxia\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao1\",\"n\":3},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao2\",\"n\":2},{\"who\":\"qiangdao1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"qiangdao2\",\"do\":\"惊\"},[{\"who\":\"qiangdao1\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"下场\",\"to\":\"右\"}],{\"who\":\"nvxia\",\"do\":\"收势\"},{\"who\":\"nvxia\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":\"shusheng\",\"do\":\"起身\"},{\"who\":\"shusheng\",\"do\":\"作揖\",\"to\":\"nvxia\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"多谢女侠救命之恩！\",\"mood\":\"喜\"},{\"who\":\"nvxia\",\"do\":\"摆手\",\"to\":\"shusheng\"},{\"who\":\"nvxia\",\"do\":\"唱\",\"text\":\"路见不平拔剑助，何须言谢误前程。\",\"mood\":\"平\"},{\"who\":\"nvxia\",\"do\":\"挥手\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nvxia\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 4,
+   "ms": 39660,
+   "usage": {
+    "completion_tokens": 918,
+    "prompt_tokens": 6157,
+    "prompt_tokens_details": {
+     "cached_tokens": 4352,
+     "text_tokens": 6157
+    },
+    "total_tokens": 7075
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 108.2677969308169,
+    "warnings": [
+     "第21步后：柳梦梅 与 红娘子 站得太近（27px）",
+     "第22步后：柳梦梅 与 红娘子 站得太近（35px）",
+     "第23步后：红娘子 与 山大王 站得太近（11px）",
+     "第24步后：红娘子 与 山大王 站得太近（11px）",
+     "第25步后：红娘子 与 山大王 站得太近（11px）"
+    ]
+   },
+   "reply": "{\"title\":\"侠女救书生\",\"sub\":\"义释\",\"scene\":\"厅堂\",\"cast\":{\"shusheng\":{\"role\":\"小生\",\"name\":\"柳梦梅\",\"head\":\"文生巾\",\"prop\":\"折扇\",\"beard\":null,\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#4a6fa5\"}},\"nvxia\":{\"role\":\"武生\",\"name\":\"红娘子\",\"head\":\"扎巾\",\"prop\":\"剑\",\"fem\":1,\"beard\":null,\"robe\":{\"top\":\"#8b2500\",\"bottom\":\"#8b2500\"}},\"qiangdao1\":{\"role\":\"丑\",\"name\":\"山大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#3a3a2a\",\"bottom\":\"#3a3a2a\"}},\"qiangdao2\":{\"role\":\"丑\",\"name\":\"二大王\",\"prop\":\"单刀\",\"beard\":null,\"robe\":{\"top\":\"#4a4a3a\",\"bottom\":\"#4a4a3a\"}}},\"script\":[{\"do\":\"换场\",\"scene\":\"厅堂\",\"text\":\"荒山野路，秋风萧瑟。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"shusheng\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"shusheng\",\"do\":\"走\",\"to\":\"中\"},{\"who\":\"shusheng\",\"do\":\"擦汗\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"进京赶考路途遥，翻山越岭好心焦。\",\"mood\":\"平\"},[{\"who\":\"qiangdao1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"}],{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"qiangdao1\",\"do\":\"指\",\"to\":\"shusheng\"},{\"who\":\"qiangdao1\",\"do\":\"说\",\"text\":\"呔！留下买路钱来！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"不然爷爷的刀可不认人！\",\"mood\":\"怒\"},{\"who\":\"shusheng\",\"do\":\"惊\"},{\"who\":\"shusheng\",\"do\":\"后退\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"二位好汉饶命，小生盘缠微薄……\",\"mood\":\"悲\"},{\"who\":\"qiangdao1\",\"do\":\"打\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"倒地\",\"dir\":\"后\"},[{\"do\":\"锣鼓\",\"kind\":\"四击头\"},{\"who\":\"nvxia\",\"do\":\"上场\",\"to\":\"左\",\"from\":\"左\"}],{\"who\":\"nvxia\",\"do\":\"说\",\"text\":\"光天化日，竟敢拦路行凶！\",\"mood\":\"怒\"},{\"who\":\"qiangdao2\",\"do\":\"转身\"},{\"who\":\"qiangdao2\",\"do\":\"说\",\"text\":\"哪来的丫头，少管闲事！\",\"mood\":\"怒\"},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao1\",\"n\":3},{\"who\":\"nvxia\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":\"nvxia\",\"do\":\"对打\",\"to\":\"qiangdao2\",\"n\":2},{\"who\":\"qiangdao1\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":\"qiangdao2\",\"do\":\"惊\"},[{\"who\":\"qiangdao1\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"qiangdao2\",\"do\":\"下场\",\"to\":\"右\"}],{\"who\":\"nvxia\",\"do\":\"收势\"},{\"who\":\"nvxia\",\"do\":\"走\",\"to\":\"左\"},{\"who\":\"shusheng\",\"do\":\"起身\"},{\"who\":\"shusheng\",\"do\":\"作揖\",\"to\":\"nvxia\"},{\"who\":\"shusheng\",\"do\":\"说\",\"text\":\"多谢女侠救命之恩！\",\"mood\":\"喜\"},{\"who\":\"nvxia\",\"do\":\"摆手\",\"to\":\"shusheng\"},{\"who\":\"nvxia\",\"do\":\"唱\",\"text\":\"路见不平拔剑助，何须言谢误前程。\",\"mood\":\"平\"},{\"who\":\"nvxia\",\"do\":\"挥手\",\"to\":\"shusheng\"},{\"who\":\"shusheng\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"nvxia\",\"do\":\"下场\",\"to\":\"左\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "final": {
+  "ok": true,
+  "dur": 108.2677969308169,
+  "warnings": [
+   "第21步后：柳梦梅 与 红娘子 站得太近（27px）",
+   "第22步后：柳梦梅 与 红娘子 站得太近（35px）",
+   "第23步后：红娘子 与 山大王 站得太近（11px）",
+   "第24步后：红娘子 与 山大王 站得太近（11px）",
+   "第25步后：红娘子 与 山大王 站得太近（11px）"
+  ]
+ },
+ "pass": true
+}

@@ -1,0 +1,57 @@
+{
+ "name": "叉腰",
+ "doc": "双手叉腰亮相，常用于武旦或花脸起霸前的威仪姿态",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": 25,
+    "elN": 60,
+    "shF": 20,
+    "elF": 55
+   },
+   "ease": "out"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 55,
+    "elN": 135,
+    "hN": 0,
+    "shF": 50,
+    "elF": 130,
+    "hF": 0
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.35,
+   "pose": {
+    "lean": 8,
+    "head": -5,
+    "foot": 10
+   },
+   "ease": "out",
+   "cue": "gong"
+  },
+  {
+   "d": 0.7,
+   "pose": {
+    "shake": 0.15
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 0,
+    "head": 0,
+    "shake": 0,
+    "foot": 0
+   },
+   "ease": "in"
+  }
+ ]
+}

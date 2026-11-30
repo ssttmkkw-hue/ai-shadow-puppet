@@ -1,0 +1,110 @@
+{
+ "name": "醉步",
+ "doc": "醉酒后踉跄前行的步法，东倒西歪、欲跌还起",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 12,
+    "head": 8,
+    "shN": -20,
+    "elN": 40,
+    "shF": 30,
+    "elF": 60,
+    "dip": 15,
+    "thN": 15
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": -15,
+    "head": -10,
+    "thN": 45,
+    "knN": 35,
+    "thF": -15,
+    "dip": 30,
+    "shN": 25,
+    "shF": -30,
+    "foot": 20
+   },
+   "ease": "out",
+   "dx": 30,
+   "cue": "gong"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "lean": 25,
+    "head": 15,
+    "thN": -10,
+    "knN": 10,
+    "thF": 50,
+    "knF": 40,
+    "dip": 45,
+    "shN": -40,
+    "elN": 70,
+    "shF": 50,
+    "elF": 90
+   },
+   "ease": "in",
+   "dx": 20,
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "lean": -8,
+    "head": -5,
+    "thN": 20,
+    "knN": 15,
+    "thF": 10,
+    "knF": 10,
+    "dip": 20,
+    "shN": 10,
+    "elN": 30,
+    "shF": 15,
+    "elF": 35,
+    "shake": 0.6
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 35,
+    "head": 20,
+    "thN": 55,
+    "knN": 50,
+    "thF": -20,
+    "dip": 60,
+    "shN": -50,
+    "elN": 100,
+    "shF": 60,
+    "elF": 110,
+    "hN": 0,
+    "hF": 0,
+    "foot": 35,
+    "shake": 0.3
+   },
+   "ease": "out",
+   "dx": 40,
+   "cue": "gong"
+  },
+  {
+   "d": 0.7,
+   "pose": {
+    "lean": 30,
+    "head": 18,
+    "dip": 55,
+    "shake": 0.1
+   },
+   "ease": "snap",
+   "cue": "clap"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "name": "甩发",
+ "doc": "角色悲愤或惊恐时猛甩长发绕圈后定住亮相",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.3,
+   "pose": {
+    "lean": -8,
+    "head": -15,
+    "shN": -30,
+    "elN": 40,
+    "shF": -25,
+    "elF": 35,
+    "dip": 12
+   },
+   "ease": "in",
+   "cue": "drum"
+  },
+  {
+   "d": 0.35,
+   "pose": {
+    "lean": 25,
+    "head": 30,
+    "shN": 60,
+    "elN": 20,
+    "shF": 50,
+    "elF": 15,
+    "dip": 5
+   },
+   "ease": "out",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": -20,
+    "head": -25,
+    "shN": -50,
+    "elN": 60,
+    "shF": -45,
+    "elF": 55,
+    "dip": 18
+   },
+   "ease": "io",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 30,
+    "head": 25,
+    "shN": 70,
+    "elN": 10,
+    "shF": 60,
+    "elF": 10,
+    "dip": 2,
+    "shake": 0.6
+   },
+   "ease": "out",
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.45,
+   "pose": {
+    "lean": -15,
+    "head": -20,
+    "shN": -40,
+    "elN": 50,
+    "shF": -35,
+    "elF": 45,
+    "dip": 15,
+    "shake": 0.3
+   },
+   "ease": "io",
+   "cue": "gong"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "lean": 12,
+    "head": 8,
+    "shN": 140,
+    "elN": 15,
+    "hN": 1,
+    "shF": 130,
+    "elF": 20,
+    "hF": 1,
+    "dip": 0,
+    "shake": 0,
+    "thN": 15,
+    "knN": 10
+   },
+   "ease": "snap",
+   "dx": 15,
+   "cue": "gong"
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "lean": 14,
+    "head": 6,
+    "shN": 145,
+    "elN": 12,
+    "shF": 135,
+    "elF": 18,
+    "dip": 0,
+    "shake": 0.15
+   },
+   "ease": "lin"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).filter(s => !/audio|main|理想剧本|ideal/.test(s));
+const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).filter(s => !/audio|main|理想剧本|ideal|模型剧本|genplays|程式草稿|caogao/.test(s));
 const ctx = vm.createContext({ console });
 for (const s of srcs) vm.runInContext(fs.readFileSync(path.join(ROOT, s), 'utf8'), ctx, { filename: s });
 const idealDir = path.join(ROOT, 'tests', '理想剧本');

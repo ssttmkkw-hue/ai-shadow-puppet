@@ -1,0 +1,284 @@
+{
+ "title": "三打白骨精",
+ "sub": "逐徒",
+ "scene": "院门",
+ "cast": {
+  "wukong": {
+   "role": "武生",
+   "name": "孙悟空",
+   "head": "扎巾",
+   "prop": "剑"
+  },
+  "tangseng": {
+   "role": "老生",
+   "name": "唐僧",
+   "head": "发髻"
+  },
+  "cungu": {
+   "role": "花旦",
+   "name": "村姑",
+   "head": "发髻"
+  },
+  "laofu": {
+   "role": "彩旦",
+   "name": "老妇",
+   "head": "彩旦髻",
+   "fem": 1
+  },
+  "laoweng": {
+   "role": "丑",
+   "name": "老翁",
+   "head": "罗帽"
+  }
+ },
+ "script": [
+  {
+   "do": "旁白",
+   "text": "白虎岭上，白骨精欲食唐僧肉。"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  [
+   {
+    "who": "tangseng",
+    "do": "上场",
+    "to": "右中",
+    "from": "右"
+   },
+   {
+    "who": "wukong",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   }
+  ],
+  {
+   "who": "cungu",
+   "do": "上场",
+   "to": "门口",
+   "from": "右"
+  },
+  {
+   "who": "cungu",
+   "do": "说",
+   "text": "长老，奴家送斋饭来了。",
+   "mood": "喜"
+  },
+  {
+   "who": "wukong",
+   "do": "指",
+   "to": "cungu"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "妖怪！休要骗我师父！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "cungu"
+  },
+  {
+   "who": "cungu",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "tangseng",
+   "do": "惊"
+  },
+  {
+   "who": "tangseng",
+   "do": "说",
+   "text": "悟空！你怎可滥杀无辜！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "摇头"
+  },
+  {
+   "do": "换场",
+   "scene": "院门",
+   "text": "少顷，老妇寻来。"
+  },
+  {
+   "who": "tangseng",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "wukong",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "laofu",
+   "do": "上场",
+   "to": "门口",
+   "from": "右"
+  },
+  {
+   "who": "laofu",
+   "do": "哭"
+  },
+  {
+   "who": "wukong",
+   "do": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "又是你这妖精！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "laofu"
+  },
+  {
+   "who": "laofu",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "tangseng",
+   "do": "怒"
+  },
+  {
+   "who": "tangseng",
+   "do": "说",
+   "text": "孽徒！连伤二命，天理难容！",
+   "mood": "怒"
+  },
+  {
+   "do": "换场",
+   "scene": "院门",
+   "text": "又一时，老翁拄杖而至。"
+  },
+  {
+   "who": "tangseng",
+   "do": "上场",
+   "to": "右中",
+   "from": "右"
+  },
+  {
+   "who": "wukong",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "laoweng",
+   "do": "上场",
+   "to": "门口",
+   "from": "右"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "三番变化，今日定要除根！",
+   "mood": "急"
+  },
+  {
+   "who": "wukong",
+   "do": "舞剑",
+   "sec": 2
+  },
+  {
+   "who": "wukong",
+   "do": "打",
+   "to": "laoweng"
+  },
+  {
+   "who": "laoweng",
+   "do": "倒地",
+   "dir": "后"
+  },
+  {
+   "who": "wukong",
+   "do": "收势"
+  },
+  {
+   "who": "tangseng",
+   "do": "怒"
+  },
+  {
+   "who": "tangseng",
+   "do": "说",
+   "text": "你这泼猴！我念紧箍咒！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "跪",
+   "to": "tangseng"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "师父饶命！那是妖怪啊！",
+   "mood": "悲"
+  },
+  {
+   "who": "tangseng",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "tangseng",
+   "do": "说",
+   "text": "你走吧！我不认你这徒弟！",
+   "mood": "怒"
+  },
+  {
+   "who": "wukong",
+   "do": "起身"
+  },
+  {
+   "who": "wukong",
+   "do": "作揖",
+   "to": "tangseng"
+  },
+  {
+   "who": "wukong",
+   "do": "说",
+   "text": "师父保重，俺老孙去也！",
+   "mood": "悲"
+  },
+  {
+   "who": "wukong",
+   "do": "转身"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "凄凉"
+  },
+  {
+   "who": "wukong",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "tangseng",
+   "do": "望",
+   "to": "left"
+  },
+  {
+   "who": "tangseng",
+   "do": "亮相",
+   "name": "逐徒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

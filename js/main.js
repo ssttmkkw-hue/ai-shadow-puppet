@@ -61,10 +61,18 @@ function vtext(e, s) { e.replaceChildren(...[...s].map(c => { const sp = documen
 vtext($('#title .big'), ST.title); vtext($('#title .sub'), ST.sub);
 $('#end .t').textContent = `${ST.title} · ${ST.sub}`;
 $('#start .s').textContent = `${ST.title} · ${ST.sub}　约 ${Math.round(ST.dur)} 秒`;
+const groups = {};
 for (const id in PLAYS) {
+  if (PLAYS[id].group) { (groups[PLAYS[id].group] = groups[PLAYS[id].group] || []).push(id); continue; }
   const a = document.createElement('a'); a.href = '?play=' + id; a.textContent = PLAYS[id].title + (PLAYS[id].sub ? '·' + PLAYS[id].sub : '');
   if (id === PLAY_ID) a.className = 'on';
   $('#plays').appendChild(a);
+}
+for (const g in groups) {   // 分组的剧目（比如模型写的戏）放进下拉框，免得菜单太长
+  const sel = document.createElement('select'), o0 = document.createElement('option'); o0.textContent = `${g}（${groups[g].length}）`; o0.value = ''; sel.appendChild(o0);
+  for (const id of groups[g]) { const o = document.createElement('option'); o.value = id; o.textContent = PLAYS[id].title + (PLAYS[id].sub ? '·' + PLAYS[id].sub : ''); if (id === PLAY_ID) o.selected = true; sel.appendChild(o); }
+  sel.onchange = () => { if (sel.value) location.search = '?play=' + sel.value; };
+  $('#plays').appendChild(sel);
 }
 
 let T = 0, playing = false, lastT = 0;

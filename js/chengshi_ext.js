@@ -4,14 +4,20 @@
    同一参数的关键帧时间不能倒退。
 ==================================================================== */
 const wave = (A, t, n, dt, p0, p1) => { for (let i = 0; i < n; i++) { A.go(t + i * dt * 2, t + i * dt * 2 + dt, p1); A.go(t + i * dt * 2 + dt, t + i * dt * 2 + dt * 2, p0); } return t + n * dt * 2; };
-const needHold = (A, what) => { const n = itemOf(what) || A.hold; if (!A.hold || (what && itemOf(what) !== A.hold)) throw new Error(`${A.name} 手里没有${what || '东西'}（先"捧"或"拾"）`); return n; };
+// 要求手里拿着东西；没拿但说清了是什么物件 → 自动先捧上（记警告），比报错更能"接住"模型写的剧本
+function needHold(A, what, C, t) {
+  const want = itemOf(what);
+  if (A.hold && (!what || want === A.hold)) return A.hold;
+  if (want && C) { C.warnings.push(`${A.name} 手里没有${what}，自动先"捧"上`); A.hold = want; A.go(t, t + .001, { it: A.itemIndex(want) }); return want; }
+  throw new Error(`${A.name} 手里没有${what || '东西'}（先"捧"或"拾"；或者写 what 说明是什么物件）`);
+}
 const weapon = A => !!A.cfg.prop && ['sword', 'dao'].includes(A.cfg.prop);
 
 Object.assign(DO, {
   /* ---------- 看 ---------- */
   望: { need: 'on', args: 'to?', doc: '手搭凉棚向远处（或某人）望',
     run(A, t, a, C) {
-      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
       const rp = A.restPose();
       A.go(t, t + .4, { shN: 58, elN: 138, hN: 0, head: rp.head - 10, lean: rp.lean + 5 });
       A.go(t + .8, t + 1.3, { head: rp.head - 4 }); A.go(t + 1.3, t + 1.7, { head: rp.head - 10 });
@@ -28,12 +34,12 @@ Object.assign(DO, {
     run(A, t, a, C) {
       const rp = A.restPose();
       if (a.what || (A.hold && !a.to)) {
-        needHold(A, a.what);
+        needHold(A, a.what, C, t);
         A.go(t, t + .5, { shN: 46, elN: 124, shF: 40, elF: 118, head: rp.head + 8, lean: rp.lean + 3 });
         A.go(t + 1.0, t + 1.4, { head: rp.head + 2 }); A.go(t + 1.4, t + 1.8, { head: rp.head + 8 });
         return A.rest(t + 2.0);
       }
-      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
       A.go(t, t + .4, { head: rp.head + 4, lean: rp.lean + 8 }); return A.rest(t + 1.4);
     } },
   后退: { need: 'stand', args: 'n?', doc: '面朝前方往后退几步（默认 80px）',
@@ -61,7 +67,7 @@ Object.assign(DO, {
     } },
   摆手: { need: 'on', args: 'to?', doc: '摆手示意"不要/住手"',
     run(A, t, a, C) {
-      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
       A.go(t, t + .3, { shN: 74, elN: 64, hN: 0 }, 'out');
       t = wave(A, t + .3, 3, .14, { elN: 64, head: A.restPose().head }, { elN: 30, head: A.restPose().head + 3 });
       return A.rest(t + .2, .45);
@@ -72,7 +78,7 @@ Object.assign(DO, {
         const from = a.from || '左', x0 = from === '左' ? MARKS.左外 : MARKS.右外;
         A.go(t, t + .001, { x: x0, face: from === '左' ? 1 : -1, fl: 0 }); A.posture = 'stand';
         t = walkTo(A, t + .05, from === '左' ? 120 : 1160);
-      } else { const B = target(C, a.to, A); if (B) t = turnTo(A, t, dirTo(A, B)); }
+      } else { const B = target(C, a.to, A, 1); if (B) t = turnTo(A, t, dirTo(A, B)); }
       const rp = A.restPose();
       A.go(t, t + .5, { lean: rp.lean + 24, head: rp.head + 4, dip: 14, knN: 30, knF: 30, shN: 40, elN: 120, shF: 20, elF: 60 });
       A.go(t + 1.0, t + 1.5, { lean: rp.lean + 30 }); A.go(t + 1.5, t + 2.0, { lean: rp.lean + 22 });
@@ -257,9 +263,9 @@ Object.assign(DO, {
       A.hold = n; A.go(t, t + .001, { it: A.itemIndex(n) });
       return A.rest(t, .5);
     } },
-  递: { need: 'stand', args: 'to', doc: '把手里的物件递给某人（双人程式）',
+  递: { need: 'stand', args: 'to what?', doc: '把手里的物件递给某人（双人程式）',
     run(A, t, a, C) {
-      const n = needHold(A), B = target(C, a.to, A);
+      const n = needHold(A, a.what, C, t), B = target(C, a.to, A);
       t = walkTo(A, t, B.x + (Math.sign(A.x - B.x) || -B.face) * gapOf(A, B) * .85); t = turnTo(A, t, dirTo(A, B));
       const tb = Math.max(t, B.t);
       A.go(t, t + .5, { shN: 64, elN: 30, shF: 66, elF: 28, lean: A.restPose().lean + 8 });
@@ -282,8 +288,13 @@ Object.assign(DO, {
     } },
   拾: { need: 'stand', args: 'what', doc: '弯腰把地上的物件拾起来',
     run(A, t, a, C) {
-      const n = itemOf(a.what), g = n && C.ground[n];
-      if (!g || !g.on) throw new Error(`地上没有"${a.what}"（要先有人"丢"）`);
+      const n = itemOf(a.what); let g = n && C.ground[n];
+      if (!n) throw new Error(`没有物件 "${a.what}"（可用：${Object.keys(ITEMS).join('、')}）`);
+      if (!g || !g.on) {   // 地上本来没有：当作早就掉在那儿了，放在面前不远处（记警告）
+        C.warnings.push(`地上没有"${a.what}"，当作早就在 ${A.name} 面前`);
+        g = C.groundItem(n); const x = clamp(A.x + A.face * 90 * A.s, STAGE_X[0], STAGE_X[1]);
+        g.rig.go(t, t + .001, { x, y: A.fl - 6, show: 1, rot: 70 }); g.on = true; g.x = x;
+      }
       const side = Math.sign(A.x - g.x) || -A.face;
       t = walkTo(A, t, g.x + side * 40 * A.s); t = turnTo(A, t, -side);
       A.go(t, t + .5, { lean: 42, head: 12, dip: 26, knN: 50, knF: 50, thN: 20, shN: 40, elN: 8, hN: 0 });
@@ -293,9 +304,15 @@ Object.assign(DO, {
     } },
   举: { need: 'stand', args: 'what?', doc: '把手里的物件高高举起',
     run(A, t, a, C) {
-      needHold(A, a.what); const rp = A.restPose();
+      needHold(A, a.what, C, t); const rp = A.restPose();
       A.go(t, t + .45, { shN: 166, elN: 20, shF: 160, elF: 24, head: rp.head - 14, lean: rp.lean - 6 }, 'out'); C.cue(t + .4, 'gong', .8); C.shake(t + .45, 2);
       return A.rest(t + 1.6, .5);
+    } },
+  接: { need: 'on', args: 'what? to?', doc: '伸手去接（别人"递"过来时会自动接住，这里只做接的身段）',
+    run(A, t, a, C) {
+      const B = target(C, a.to, A, 1); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      A.go(t, t + .4, { shN: 62, elN: 32, shF: 64, elF: 30, hN: 0, hF: 0, lean: A.restPose().lean + 6 });
+      return A.rest(t + .8, .4);
     } },
   收起: { need: 'on', args: 'what?', doc: '把手里的物件收起来',
     run(A, t) { A.go(t, t + .4, { it: 0 }, 'hold'); A.hold = null; return A.rest(t + .1, .5); } },

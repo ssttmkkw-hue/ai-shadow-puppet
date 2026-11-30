@@ -1,0 +1,279 @@
+{
+ "title": "兄弟释嫌",
+ "sub": "一信风波",
+ "scene": "厅堂",
+ "cast": {
+  "zhang": {
+   "role": "武生",
+   "name": "张义",
+   "prop": "剑",
+   "robe": {
+    "top": "#1a3c6e",
+    "bottom": "#1a3c6e"
+   }
+  },
+  "li": {
+   "role": "净",
+   "name": "李忠",
+   "beard": {
+    "kind": "san",
+    "color": "#2a2a2a"
+   },
+   "prop": "刀",
+   "robe": {
+    "top": "#6e1a1a",
+    "bottom": "#6e1a1a"
+   }
+  },
+  "xiaoer": {
+   "role": "丑",
+   "name": "王小二",
+   "head": "罗帽",
+   "robe": {
+    "top": "#8b7d3c",
+    "bottom": "#5c5430"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "四击头"
+  },
+  [
+   {
+    "who": "zhang",
+    "do": "上场",
+    "to": "左中",
+    "from": "左"
+   },
+   {
+    "who": "li",
+    "do": "上场",
+    "to": "右中",
+    "from": "右"
+   }
+  ],
+  [
+   {
+    "who": "zhang",
+    "do": "作揖",
+    "to": "li"
+   },
+   {
+    "who": "li",
+    "do": "作揖",
+    "to": "zhang"
+   }
+  ],
+  {
+   "who": "zhang",
+   "do": "说",
+   "text": "贤弟，你我结义三载，情同骨肉。",
+   "mood": "喜"
+  },
+  {
+   "who": "li",
+   "do": "说",
+   "text": "大哥待我恩重如山！",
+   "mood": "喜"
+  },
+  {
+   "who": "xiaoer",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "xiaoer",
+   "do": "捧",
+   "what": "书信"
+  },
+  {
+   "who": "xiaoer",
+   "do": "说",
+   "text": "张爷，有您一封急信！",
+   "mood": "急"
+  },
+  {
+   "who": "xiaoer",
+   "do": "递",
+   "to": "zhang"
+  },
+  {
+   "who": "zhang",
+   "do": "看",
+   "what": "书信"
+  },
+  {
+   "who": "li",
+   "do": "走",
+   "to": "zhang"
+  },
+  {
+   "who": "li",
+   "do": "说",
+   "text": "大哥，信中写的什么？给小弟一看。",
+   "mood": "平"
+  },
+  {
+   "who": "zhang",
+   "do": "递",
+   "to": "li"
+  },
+  {
+   "who": "li",
+   "do": "看",
+   "what": "书信"
+  },
+  {
+   "who": "li",
+   "do": "惊"
+  },
+  {
+   "who": "li",
+   "do": "怒"
+  },
+  {
+   "who": "li",
+   "do": "说",
+   "text": "好你个张义！信中约人害我性命！",
+   "mood": "怒"
+  },
+  {
+   "who": "zhang",
+   "do": "说",
+   "text": "贤弟休要听信谗言！",
+   "mood": "急"
+  },
+  {
+   "who": "li",
+   "do": "说",
+   "text": "铁证在此，还敢狡辩！看刀！",
+   "mood": "怒"
+  },
+  {
+   "who": "li",
+   "do": "打",
+   "to": "zhang"
+  },
+  {
+   "who": "zhang",
+   "do": "后退"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "li",
+   "do": "对打",
+   "to": "zhang",
+   "n": 3
+  },
+  {
+   "who": "xiaoer",
+   "do": "上场",
+   "to": "中",
+   "from": "左"
+  },
+  {
+   "who": "xiaoer",
+   "do": "摆手",
+   "to": "li"
+  },
+  {
+   "who": "xiaoer",
+   "do": "说",
+   "text": "二位爷住手！那信是反间计啊！",
+   "mood": "急"
+  },
+  {
+   "who": "zhang",
+   "do": "收势"
+  },
+  {
+   "who": "li",
+   "do": "收势"
+  },
+  {
+   "who": "xiaoer",
+   "do": "说",
+   "text": "仇家伪造书信，要你们自相残杀！",
+   "mood": "平"
+  },
+  {
+   "who": "li",
+   "do": "丢",
+   "what": "书信"
+  },
+  {
+   "who": "li",
+   "do": "跪",
+   "to": "zhang"
+  },
+  {
+   "who": "li",
+   "do": "说",
+   "text": "小弟鲁莽，险些中了奸计！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhang",
+   "do": "扶",
+   "to": "li"
+  },
+  {
+   "who": "zhang",
+   "do": "唱",
+   "text": "兄弟同心金不换，莫叫小人离间咱！",
+   "mood": "喜"
+  },
+  {
+   "who": "li",
+   "do": "笑"
+  },
+  {
+   "who": "xiaoer",
+   "do": "擦汗"
+  },
+  [
+   {
+    "who": "zhang",
+    "do": "亮相"
+   },
+   {
+    "who": "li",
+    "do": "亮相",
+    "delay": 0.2
+   },
+   {
+    "who": "xiaoer",
+    "do": "亮相",
+    "delay": 0.4
+   }
+  ],
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  },
+  [
+   {
+    "who": "zhang",
+    "do": "下场",
+    "to": "左"
+   },
+   {
+    "who": "li",
+    "do": "下场",
+    "to": "右"
+   },
+   {
+    "who": "xiaoer",
+    "do": "下场",
+    "to": "右",
+    "delay": 0.5
+   }
+  ]
+ ]
+}

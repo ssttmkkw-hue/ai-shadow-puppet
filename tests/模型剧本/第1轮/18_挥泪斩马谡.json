@@ -1,0 +1,257 @@
+{
+ "title": "挥泪斩马谡",
+ "sub": "失街亭",
+ "scene": "营帐",
+ "cast": {
+  "zhugeliang": {
+   "role": "老生",
+   "name": "诸葛亮",
+   "head": "八卦巾",
+   "prop": "羽扇",
+   "beard": {
+    "kind": "san",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#f5f0e1",
+    "bottom": "#f5f0e1"
+   }
+  },
+  "masu": {
+   "role": "武生",
+   "name": "马谡",
+   "head": "扎巾",
+   "robe": {
+    "top": "#4a6fa5",
+    "bottom": "#3b5998"
+   }
+  },
+  "jiang1": {
+   "role": "净",
+   "name": "王平",
+   "beard": {
+    "kind": "man",
+    "color": "#1a1a1a"
+   },
+   "robe": {
+    "top": "#8b4513",
+    "bottom": "#6b3410"
+   }
+  },
+  "bing1": {
+   "role": "龙套",
+   "name": "刀斧手甲",
+   "robe": {
+    "top": "#2f2f2f",
+    "bottom": "#2f2f2f"
+   }
+  },
+  "bing2": {
+   "role": "龙套",
+   "name": "刀斧手乙",
+   "robe": {
+    "top": "#2f2f2f",
+    "bottom": "#2f2f2f"
+   }
+  }
+ },
+ "script": [
+  {
+   "do": "锣鼓",
+   "kind": "长锤"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "上场",
+   "to": "中",
+   "from": "右"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "坐",
+   "at": "左椅"
+  },
+  {
+   "who": "bing1",
+   "do": "上场",
+   "to": "左外",
+   "from": "左"
+  },
+  {
+   "who": "bing2",
+   "do": "上场",
+   "to": "右外",
+   "from": "右"
+  },
+  {
+   "who": "jiang1",
+   "do": "上场",
+   "to": "右",
+   "from": "右"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "说",
+   "text": "马谡违令，失了街亭！",
+   "mood": "怒"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "急急风"
+  },
+  {
+   "who": "masu",
+   "do": "上场",
+   "to": "左中",
+   "from": "左"
+  },
+  {
+   "who": "masu",
+   "do": "跪",
+   "to": "zhugeliang"
+  },
+  {
+   "who": "masu",
+   "do": "哭"
+  },
+  {
+   "who": "masu",
+   "do": "说",
+   "text": "丞相！末将不听良言，罪该万死！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "拂袖",
+   "turn": true
+  },
+  {
+   "who": "zhugeliang",
+   "do": "唱",
+   "text": "先帝白帝城托孤曾叮咛，",
+   "mood": "悲"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "唱",
+   "text": "道马谡言过其实不可用。",
+   "mood": "悲"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "转身"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "说",
+   "text": "我悔不听先帝之言！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "摇头"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "指",
+   "to": "masu"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "说",
+   "text": "军法如山，推出斩了！",
+   "mood": "怒"
+  },
+  {
+   "who": "jiang1",
+   "do": "走",
+   "to": "右中"
+  },
+  {
+   "who": "jiang1",
+   "do": "跪",
+   "to": "zhugeliang"
+  },
+  {
+   "who": "jiang1",
+   "do": "说",
+   "text": "丞相！马谡随军多年，求开恩！",
+   "mood": "急"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "摆手",
+   "to": "jiang1"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "哭"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "唱",
+   "text": "非是亮无情，军法不容情！",
+   "mood": "悲"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "擦汗"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "挥手",
+   "to": "bing1"
+  },
+  {
+   "who": "bing1",
+   "do": "走",
+   "to": "masu"
+  },
+  {
+   "who": "bing2",
+   "do": "走",
+   "to": "左中"
+  },
+  {
+   "who": "masu",
+   "do": "起身"
+  },
+  {
+   "who": "masu",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "bing1",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "bing2",
+   "do": "下场",
+   "to": "左"
+  },
+  {
+   "who": "jiang1",
+   "do": "起身"
+  },
+  {
+   "who": "jiang1",
+   "do": "下场",
+   "to": "右"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "起身"
+  },
+  {
+   "who": "zhugeliang",
+   "do": "亮相",
+   "name": "挥泪斩马谡"
+  },
+  {
+   "do": "锣鼓",
+   "kind": "收头"
+  }
+ ]
+}

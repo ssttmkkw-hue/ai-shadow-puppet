@@ -1,0 +1,36 @@
+{
+ "id": "19",
+ "story": {
+  "title": "打渔杀家",
+  "story": "老渔翁萧恩和女儿桂英打鱼为生，恶霸丁员外派教师爷来强收渔税，萧恩忍无可忍，把教师爷痛打一顿，赶了出去。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 19007,
+   "usage": {
+    "completion_tokens": 819,
+    "prompt_tokens": 3089,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3089
+    },
+    "total_tokens": 3908
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 115.02309731934737,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"打渔杀家\",\"sub\":\"怒打恶奴\",\"scene\":\"厅堂\",\"cast\":{\"xiaoen\":{\"role\":\"老生\",\"name\":\"萧恩\",\"beard\":{\"kind\":\"san\",\"color\":\"#e8e2d4\"},\"prop\":\"鞭\"},\"guiying\":{\"role\":\"花旦\",\"name\":\"桂英\",\"head\":\"发髻\"},\"jiaoshi\":{\"role\":\"文丑\",\"name\":\"教师爷\",\"head\":\"罗帽\",\"robe\":{\"top\":\"#5c1a1a\",\"bottom\":\"#3a3a3a\"}},\"ding\":{\"role\":\"龙套\",\"name\":\"丁府家丁\"},\"ding2\":{\"role\":\"龙套\",\"name\":\"丁府家丁\"}},\"script\":[{\"do\":\"旁白\",\"text\":\"汉阳江上，老渔翁萧恩与女儿桂英打鱼为生。\"},{\"do\":\"锣鼓\",\"kind\":\"长锤\"},[{\"who\":\"xiaoen\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"guiying\",\"do\":\"上场\",\"to\":\"右中\",\"from\":\"右\"}],{\"who\":\"xiaoen\",\"do\":\"唱\",\"text\":\"清早起来把网撒，父女打鱼度生涯。\",\"mood\":\"平\"},{\"who\":\"guiying\",\"do\":\"说\",\"text\":\"爹爹，今日风浪甚大，早些歇息吧。\",\"mood\":\"平\"},{\"who\":\"xiaoen\",\"do\":\"点头\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},[{\"who\":[\"ding\",\"ding2\"],\"do\":\"站班\"},{\"who\":\"jiaoshi\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"}],{\"who\":\"jiaoshi\",\"do\":\"说\",\"text\":\"呔！萧恩！丁员外有令，速交渔税银两！\",\"mood\":\"怒\"},{\"who\":\"xiaoen\",\"do\":\"惊\"},{\"who\":\"xiaoen\",\"do\":\"说\",\"text\":\"连日风浪，颗粒无收，哪有银两？\",\"mood\":\"急\"},{\"who\":\"jiaoshi\",\"do\":\"笑\"},{\"who\":\"jiaoshi\",\"do\":\"说\",\"text\":\"没有银子？那就拿你女儿抵债！\",\"mood\":\"怒\"},{\"who\":\"jiaoshi\",\"do\":\"指\",\"to\":\"guiying\"},{\"who\":\"guiying\",\"do\":\"害羞\"},{\"who\":\"xiaoen\",\"do\":\"怒\"},{\"who\":\"xiaoen\",\"do\":\"说\",\"text\":\"欺人太甚！老夫与你拼了！\",\"mood\":\"怒\"},{\"who\":\"jiaoshi\",\"do\":\"打\",\"to\":\"xiaoen\"},{\"who\":\"xiaoen\",\"do\":\"对打\",\"to\":\"jiaoshi\",\"n\":3},{\"who\":\"jiaoshi\",\"do\":\"倒地\",\"dir\":\"后\"},{\"who\":[\"ding\",\"ding2\"],\"do\":\"后退\"},{\"who\":\"jiaoshi\",\"do\":\"哭\"},{\"who\":\"xiaoen\",\"do\":\"指\",\"to\":\"jiaoshi\"},{\"who\":\"xiaoen\",\"do\":\"说\",\"text\":\"滚回去告诉丁贼，再来定不轻饶！\",\"mood\":\"怒\"},{\"who\":\"jiaoshi\",\"do\":\"起身\"},{\"who\":\"jiaoshi\",\"do\":\"擦汗\"},[{\"who\":\"jiaoshi\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":[\"ding\",\"ding2\"],\"do\":\"下场\",\"to\":\"右\"}],{\"who\":\"guiying\",\"do\":\"说\",\"text\":\"爹爹好武艺！\",\"mood\":\"喜\"},{\"who\":\"xiaoen\",\"do\":\"捋髯\"},{\"who\":\"xiaoen\",\"do\":\"唱\",\"text\":\"恶霸横行天理丧，拼将老命斗豪强！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"四击头\"},[{\"who\":\"xiaoen\",\"do\":\"亮相\",\"name\":\"打渔杀家\"},{\"who\":\"guiying\",\"do\":\"亮相\"}],[{\"who\":\"xiaoen\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"guiying\",\"do\":\"下场\",\"to\":\"左\"}],{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "final": {
+  "ok": true,
+  "dur": 115.02309731934737,
+  "warnings": []
+ },
+ "pass": true
+}

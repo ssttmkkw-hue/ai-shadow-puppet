@@ -1,0 +1,70 @@
+{
+ "name": "拔剑",
+ "doc": "左手按鞘右手拔剑出鞘亮相",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shF": 50,
+    "elF": 120,
+    "hF": 2,
+    "shN": -15,
+    "elN": 30,
+    "lean": 5
+   },
+   "ease": "io",
+   "cue": "drum"
+  },
+  {
+   "d": 0.3,
+   "pose": {
+    "shN": 80,
+    "elN": 140,
+    "hN": 2,
+    "lean": 8,
+    "head": 5,
+    "prg": 1,
+    "pr": 0
+   },
+   "ease": "in",
+   "dx": 5
+  },
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 160,
+    "elN": 20,
+    "lean": -5,
+    "head": -10,
+    "prg": 0,
+    "pr": 10
+   },
+   "ease": "out",
+   "cue": "whoosh",
+   "dx": -10
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "shN": 130,
+    "elN": 10,
+    "lean": 12,
+    "head": 5,
+    "shF": 10,
+    "elF": 20,
+    "hF": 0,
+    "dip": 10
+   },
+   "ease": "io",
+   "cue": "gong"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shake": 0.15
+   },
+   "ease": "lin"
+  }
+ ]
+}

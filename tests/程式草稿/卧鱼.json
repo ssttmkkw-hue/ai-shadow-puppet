@@ -1,0 +1,97 @@
+{
+ "name": "卧鱼",
+ "doc": "旦角经典身段，旋身下蹲坐地如鱼卧波，常用于醉态或闻花",
+ "need": "stand",
+ "steps": [
+  {
+   "d": 0.4,
+   "pose": {
+    "shN": 75,
+    "elN": 120,
+    "shF": 65,
+    "elF": 110,
+    "lean": 8,
+    "head": -5
+   },
+   "ease": "io"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "dip": 35,
+    "thN": 25,
+    "knN": 45,
+    "thF": 15,
+    "knF": 55,
+    "lean": 15,
+    "shN": 95,
+    "elN": 140,
+    "shF": 85,
+    "elF": 130
+   },
+   "ease": "in",
+   "cue": "drum"
+  },
+  {
+   "d": 0.6,
+   "pose": {
+    "dip": 75,
+    "thN": 55,
+    "knN": 110,
+    "thF": 40,
+    "knF": 120,
+    "lean": 30,
+    "head": 15,
+    "shN": 135,
+    "elN": 150,
+    "shF": 125,
+    "elF": 145,
+    "slN": 60,
+    "slF": -50
+   },
+   "ease": "io",
+   "turn": true,
+   "dx": -30,
+   "cue": "whoosh"
+  },
+  {
+   "d": 0.8,
+   "pose": {
+    "dip": 80,
+    "lean": 38,
+    "head": 22,
+    "thN": 75,
+    "knN": 125,
+    "thF": 60,
+    "knF": 130,
+    "shN": 155,
+    "elN": 155,
+    "shF": 145,
+    "elF": 150,
+    "hN": 1,
+    "hF": 0,
+    "slN": 80,
+    "slF": -80,
+    "foot": 30
+   },
+   "ease": "out",
+   "cue": "gong"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shake": 0.15
+   },
+   "ease": "lin"
+  },
+  {
+   "d": 0.5,
+   "pose": {
+    "shake": 0,
+    "head": 18,
+    "lean": 35
+   },
+   "ease": "io"
+  }
+ ]
+}

@@ -173,6 +173,16 @@ Object.assign(HEADWEAR, {
     ],
     tailPivot: [-18, -298], tails: [LN('M -18,-298 L -26,-276', '#d0231a', 2)],
   }),
+  // 老旦：灰白低髻、黑勒子（额带）
+  laodan: c => ({
+    shapes: [
+      F('M 17,-284 C 10,-297 -10,-302 -22,-294 C -31,-286 -31,-268 -23,-251 L -14,-253 C -16,-266 -12,-280 17,-280 Z', '#9a9690'),
+      F(ell(-26, -266, 9, 11), '#8a8680'),
+      F('M 18,-286 C 4,-292 -12,-292 -24,-284 L -24,-278 C -12,-286 4,-286 18,-280 Z', '#1d1512', 'style="stroke-width:1"'),
+      F(circ(12, -284, 2.6), '#2f7d5a', 'style="stroke-width:.8"'),
+    ],
+    tailPivot: [-26, -266], tails: [''],
+  }),
   // 彩旦髻：低髻、大红花
   caidan: c => ({
     shapes: [
@@ -183,7 +193,7 @@ Object.assign(HEADWEAR, {
     tailPivot: [-26, -268], tails: [''],
   }),
 });
-const HEAD_ALIAS = { 文生巾: 'jin', 发髻: 'dan', 纱帽: 'shamao', 乌纱: 'shamao', 扎巾: 'zajin', 八卦巾: 'bagua', 纶巾: 'bagua', 霸王盔: 'bawang', 王帽: 'wangmao', 罗帽: 'luomao', 武生巾: 'wusheng', 童子髻: 'tongzi', 彩旦髻: 'caidan' };
+const HEAD_ALIAS = { 老旦髻: 'laodan', 夫子盔: 'zajin', 绿巾: 'zajin', 文生巾: 'jin', 发髻: 'dan', 纱帽: 'shamao', 乌纱: 'shamao', 扎巾: 'zajin', 八卦巾: 'bagua', 纶巾: 'bagua', 霸王盔: 'bawang', 王帽: 'wangmao', 罗帽: 'luomao', 武生巾: 'wusheng', 童子髻: 'tongzi', 彩旦髻: 'caidan' };
 
 /* ---------- 髯口 ---------- */
 const BEARD = {
@@ -207,6 +217,7 @@ Object.assign(PROPS, {
   yushan: [F('M 2,-112 L 6,-112 L 6,-80 L 2,-80 Z', '#6a3b22'), F('M 4,-80 C -14,-70 -16,-40 -6,-26 C 2,-20 8,-20 14,-26 C 24,-40 22,-70 4,-80 Z', '#f6ecd6', 'style="stroke-width:1.4"'),
     LN('M 4,-78 L -6,-30 M 4,-78 L 4,-24 M 4,-78 L 14,-30', '#8a7a5a', 1)],
   lantern: [LN('M 3,-112 L 3,-40', '#6a3b22', 3)],
+  guaizhang: [LN('M 3,-124 L 3,-8', '#6a3b22', 4), LN('M -6,-124 C -4,-132 8,-132 10,-124', '#6a3b22', 4)],
   yandai: [LN('M 3,-112 L 3,-20', '#3a2a1a', 3.2), F('M -1,-24 L 9,-24 L 9,-14 L -1,-14 Z', '#c0a060'), F('M 0,-116 L 6,-116 L 6,-110 L 0,-110 Z', '#2f7d5a')],
 });
 // 道具上会随重力下垂的部分（灯笼挂在杆头）：{ 挂点, 形状（以挂点为原点，向下） }
@@ -214,7 +225,7 @@ const PROP_HANG = {
   lantern: { pivot: [3, -40], shapes: [LN('M 3,-40 L 3,-30', '#2b150c', 1.2), F('M -8,-30 L 14,-30 C 22,-18 22,4 14,14 L -8,14 C -16,4 -16,-18 -8,-30 Z', '#e0482a', 'style="fill-opacity:.85"'),
     LN('M -12,-14 L 18,-14 M -12,0 L 18,0', '#2b150c', 1, 'style="opacity:.5"'), F(ell(3, -8, 7, 9), '#ffe9a0', 'style="stroke:none;fill-opacity:.7"'), LN('M 3,14 L 3,22', '#c8281f', 2)] },
 };
-const PROP_ALIAS = { 扇: 'fan', 扇子: 'fan', 折扇: 'fan', 剑: 'sword', 宝剑: 'sword', 双剑: 'sword', 马鞭: 'whip', 鞭: 'whip', 刀: 'dao', 单刀: 'dao', 大刀: 'dao', 羽扇: 'yushan', 鹅毛扇: 'yushan', 灯: 'lantern', 灯笼: 'lantern', 烟袋: 'yandai', 烟袋锅: 'yandai' };
+const PROP_ALIAS = { 拐杖: 'guaizhang', 拐棍: 'guaizhang', 龙头拐杖: 'guaizhang', 青龙偃月刀: 'dao', 偃月刀: 'dao', 扇: 'fan', 扇子: 'fan', 折扇: 'fan', 剑: 'sword', 宝剑: 'sword', 双剑: 'sword', 马鞭: 'whip', 鞭: 'whip', 刀: 'dao', 单刀: 'dao', 大刀: 'dao', 羽扇: 'yushan', 鹅毛扇: 'yushan', 灯: 'lantern', 灯笼: 'lantern', 烟袋: 'yandai', 烟袋锅: 'yandai' };
 const propOf = n => n && (PROPS[n] ? n : PROP_ALIAS[n]);
 
 /* ---------- 物件：可以拿在手里、递给别人、丢在地上、捡起来（"道具"是一直拿着的兵器扇子，"物件"会换手） ---------- */
@@ -223,9 +234,10 @@ const ITEMS = {
   玉镯: [F(circ(8, -102, 8) + circ(8, -102, 5.5), '#a8e0c0', 'style="stroke-width:1.2"')],
   书信: [F('M -2,-114 L 14,-114 L 14,-82 L -2,-82 Z', '#f6ecd2', 'style="stroke-width:1.2"'), LN('M 2,-108 L 10,-108 M 2,-102 L 10,-102 M 2,-96 L 8,-96', '#2b150c', 1)],
   酒杯: [F('M 0,-112 L 16,-112 L 13,-100 L 3,-100 Z M 7,-100 L 9,-100 L 9,-94 L 7,-94 Z M 2,-94 L 14,-94 L 14,-91 L 2,-91 Z', '#e1b04a', 'style="stroke-width:1.2"')],
+  婴儿: [F('M -8,-122 C 4,-130 22,-124 24,-108 C 26,-92 16,-80 2,-82 C -10,-84 -14,-100 -8,-122 Z', '#e0c070', 'style="stroke-width:1.4"'), F(circ(16, -112, 6), '#f2d2a0', 'style="stroke-width:1"'), LN('M -4,-110 L 18,-96 M -6,-98 L 14,-86', '#a3231a', 1.4)],
   令箭: [F('M 6,-150 L 10,-150 L 10,-70 L 6,-70 Z', '#e9d9a8'), F('M 4,-150 L 8,-162 L 12,-150 Z', '#c8281f'), F('M 4,-80 L 12,-80 L 12,-66 L 4,-66 Z', '#c8281f')],
 };
-const ITEM_ALIAS = { 和氏璧: '璧', 玉璧: '璧', 镯子: '玉镯', 手镯: '玉镯', 信: '书信', 信件: '书信', 酒: '酒杯', 杯: '酒杯' };
+const ITEM_ALIAS = { 阿斗: '婴儿', adou: '婴儿', adoubao: '婴儿', 孩子: '婴儿', 婴孩: '婴儿', 襁褓: '婴儿', 小儿: '婴儿', 和氏璧: '璧', 玉璧: '璧', 镯子: '玉镯', 手镯: '玉镯', 信: '书信', 信件: '书信', 酒: '酒杯', 杯: '酒杯' };
 const itemOf = n => n && (ITEMS[n] ? n : ITEM_ALIAS[n]);
 
 /* ---------- 行当预设：身段（站姿/手位）、步幅、比例、默认行头 ---------- */
@@ -251,6 +263,16 @@ const ROLES = {
     robe: { top: '#2f7d5a', bottom: '#2f7d5a', trim: '#e9b232', hem: -20, belt: 'yudai', pattern: 'tuan' }, sleeve: null,
     legs: '#1d1512', shoe: 'boot', prop: null,
     rest: { lean: -4, head: -3, shN: 8, elN: 50, shF: 12, elF: 46, thN: 8, knN: 6, thF: -10, knF: 6 } },
+  红生: { s: 1.18, stride: 130, gait: .85, speed: 150,
+    face: { kind: 'solid', skin: '#b8322a', paint: { eye: '#f6ead0', brow: '#1d1512' } }, head: 'zajin', hat: '#2f7d5a', hat2: '#24644a', beard: { kind: 'san', color: '#1d1512' },
+    robe: { top: '#2f7d5a', bottom: '#2f7d5a', trim: '#e9b232', hem: -16, belt: 'yudai', pattern: 'tuan' }, sleeve: '#f6ead0', sleeveLen: 60,
+    legs: '#1d1512', shoe: 'boot', prop: null,
+    rest: { lean: -4, head: -4, shN: 12, elN: 54, shF: 14, elF: 50, thN: 6, thF: -8 } },
+  老旦: { s: 1.02, stride: 70, gait: .6, speed: 110, fem: 1,
+    face: { kind: 'hollow', skin: '#ecc897' }, head: 'laodan',
+    robe: { top: '#6b5a3a', bottom: '#6b5a3a', trim: '#e9d9a8', hem: -8, belt: 'sash', pattern: null }, sleeve: '#f6ead0', sleeveLen: 60,
+    legs: '#3a2a1a', shoe: 'small', prop: null,
+    rest: { lean: 9, head: 6, shN: 14, elN: 60, shF: 16, elF: 58, knN: 8, knF: 8, dip: 4 } },
   丑: { s: 1.0, stride: 84, gait: 1, speed: 160,
     face: { kind: 'hollow', skin: '#f2d2a0', mark: '豆腐块' }, head: 'luomao', hat: '#1d1512',
     robe: { top: '#3a6ea5', bottom: '#3a6ea5', trim: '#f6ead0', hem: -58, belt: 'sash', pattern: null }, sleeve: null, sleeveStyle: 'narrow',
@@ -278,7 +300,7 @@ const ROLES = {
     legs: '#1d1512', shoe: 'boot', prop: null,
     rest: { lean: -1, head: 0, shN: 6, elN: 22, hN: 2, shF: 6, elF: 18, hF: 2, thN: 4, thF: -4 } },
 };
-const ROLE_ALIAS = { 小生: '生', 巾生: '生', 青衣: '旦', 花旦: '旦', 闺门旦: '旦', 须生: '老生', 花脸: '净', 大花脸: '净', 小花脸: '丑', 文丑: '丑', 武丑: '丑', 彩旦: '丑', 皇帝: '帝王', 王: '帝王', 娃娃生: '童子', 书童: '童子', 琴童: '童子', 兵: '龙套', 武士: '龙套', 侍卫: '龙套' };
+const ROLE_ALIAS = { 关公: '红生', 红净: '红生', 老太太: '老旦', 老夫人: '老旦', 小生: '生', 巾生: '生', 青衣: '旦', 花旦: '旦', 闺门旦: '旦', 须生: '老生', 花脸: '净', 大花脸: '净', 小花脸: '丑', 文丑: '丑', 武丑: '丑', 彩旦: '丑', 皇帝: '帝王', 王: '帝王', 娃娃生: '童子', 书童: '童子', 琴童: '童子', 兵: '龙套', 武士: '龙套', 侍卫: '龙套' };
 
 // 合并：行当预设 ← 角色覆盖（robe 等对象做一层浅合并）
 function roleCfg(spec) {

@@ -1,0 +1,106 @@
+{
+ "id": "18",
+ "story": {
+  "title": "挥泪斩马谡",
+  "story": "马谡违令失了街亭，回营请罪。诸葛亮念他多年情谊，却不能废了军法，挥泪下令将他斩首，众将求情也没有用。"
+ },
+ "model": "qwen3.8-max-0902",
+ "rounds": [
+  {
+   "round": 1,
+   "ms": 18493,
+   "usage": {
+    "completion_tokens": 800,
+    "prompt_tokens": 3086,
+    "prompt_tokens_details": {
+     "cached_tokens": 2176,
+     "text_tokens": 3086
+    },
+    "total_tokens": 3886
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 91.55843700159494,
+    "warnings": [
+     "第3步后：王平 与 刀斧手 站得太近（100px）",
+     "第4步后：王平 与 刀斧手 站得太近（100px）",
+     "第5步后：王平 与 刀斧手 站得太近（100px）",
+     "第6步后：王平 与 刀斧手 站得太近（100px）",
+     "第7步后：王平 与 刀斧手 站得太近（100px）",
+     "第8步后：王平 与 刀斧手 站得太近（100px）",
+     "第9步后：王平 与 刀斧手 站得太近（100px）",
+     "第10步后：王平 与 刀斧手 站得太近（100px）",
+     "第11步后：王平 与 刀斧手 站得太近（100px）",
+     "第12步后：王平 与 刀斧手 站得太近（100px）",
+     "第13步后：王平 与 刀斧手 站得太近（100px）",
+     "第14步后：王平 与 刀斧手 站得太近（100px）",
+     "第15步后：王平 与 刀斧手 站得太近（100px）",
+     "第16步后：王平 与 刀斧手 站得太近（100px）",
+     "第17步后：王平 与 刀斧手 站得太近（100px）",
+     "第18步后：王平 与 刀斧手 站得太近（100px）",
+     "第19步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第20步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第21步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第22步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第23步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第24步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第25步后：诸葛亮 与 刀斧手 站得太近（20px）",
+     "第26步后：诸葛亮 与 刀斧手 站得太近（20px）"
+    ]
+   },
+   "reply": "{\"title\":\"挥泪斩马谡\",\"sub\":\"失街亭\",\"scene\":\"营帐\",\"cast\":{\"zhugeliang\":{\"role\":\"老生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"beard\":{\"kind\":\"san\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#f5f0e1\",\"bottom\":\"#f5f0e1\"}},\"masu\":{\"role\":\"武生\",\"name\":\"马谡\",\"head\":\"扎巾\",\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#3b5998\"}},\"jiang1\":{\"role\":\"净\",\"name\":\"王平\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#8b4513\",\"bottom\":\"#6b3410\"}},\"bing1\":{\"role\":\"龙套\",\"name\":\"刀斧手\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}},\"bing2\":{\"role\":\"龙套\",\"name\":\"刀斧手\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":[\"zhugeliang\"],\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":[\"jiang1\",\"bing1\",\"bing2\"],\"do\":\"站班\"},{\"who\":\"zhugeliang\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"马谡违令，失了街亭！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"masu\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"左\"},{\"who\":\"masu\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"masu\",\"do\":\"哭\"},{\"who\":\"masu\",\"do\":\"说\",\"text\":\"丞相！末将不听良言，罪该万死！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"先帝白帝城托孤曾叮咛，\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"道马谡言过其实不可用。\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"转身\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"我悔不听先帝之言！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"摇头\"},{\"who\":\"zhugeliang\",\"do\":\"指\",\"to\":\"masu\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"军法如山，推出斩了！\",\"mood\":\"怒\"},{\"who\":[\"bing1\",\"bing2\"],\"do\":\"走\",\"to\":\"masu\"},{\"who\":\"jiang1\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"jiang1\",\"do\":\"说\",\"text\":\"丞相！马谡随军多年，求开恩！\",\"mood\":\"急\"},{\"who\":\"zhugeliang\",\"do\":\"摆手\",\"to\":\"jiang1\"},{\"who\":\"zhugeliang\",\"do\":\"哭\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"非是亮无情，军法不容情！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"擦汗\"},{\"who\":\"zhugeliang\",\"do\":\"挥手\",\"to\":\"bing1\"},{\"who\":[\"bing1\",\"bing2\",\"masu\"],\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"zhugeliang\",\"do\":\"起身\"},{\"who\":\"zhugeliang\",\"do\":\"亮相\",\"name\":\"挥泪斩马谡\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 2,
+   "ms": 22737,
+   "usage": {
+    "completion_tokens": 916,
+    "prompt_tokens": 4143,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "text_tokens": 4143
+    },
+    "total_tokens": 5059
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 106.41058014354073,
+    "warnings": [
+     "第30步后：诸葛亮 与 刀斧手乙 站得太近（6px）",
+     "第31步后：诸葛亮 与 刀斧手乙 站得太近（6px）",
+     "第32步后：诸葛亮 与 刀斧手乙 站得太近（6px）",
+     "第33步后：诸葛亮 与 刀斧手乙 站得太近（6px）"
+    ]
+   },
+   "reply": "{\"title\":\"挥泪斩马谡\",\"sub\":\"失街亭\",\"scene\":\"营帐\",\"cast\":{\"zhugeliang\":{\"role\":\"老生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"beard\":{\"kind\":\"san\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#f5f0e1\",\"bottom\":\"#f5f0e1\"}},\"masu\":{\"role\":\"武生\",\"name\":\"马谡\",\"head\":\"扎巾\",\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#3b5998\"}},\"jiang1\":{\"role\":\"净\",\"name\":\"王平\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#8b4513\",\"bottom\":\"#6b3410\"}},\"bing1\":{\"role\":\"龙套\",\"name\":\"刀斧手甲\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}},\"bing2\":{\"role\":\"龙套\",\"name\":\"刀斧手乙\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":[\"zhugeliang\"],\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"bing1\",\"do\":\"上场\",\"to\":\"左外\",\"from\":\"左\"},{\"who\":\"bing2\",\"do\":\"上场\",\"to\":\"右外\",\"from\":\"右\"},{\"who\":\"jiang1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"马谡违令，失了街亭！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"masu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"masu\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"masu\",\"do\":\"哭\"},{\"who\":\"masu\",\"do\":\"说\",\"text\":\"丞相！末将不听良言，罪该万死！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"先帝白帝城托孤曾叮咛，\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"道马谡言过其实不可用。\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"转身\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"我悔不听先帝之言！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"摇头\"},{\"who\":\"zhugeliang\",\"do\":\"指\",\"to\":\"masu\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"军法如山，推出斩了！\",\"mood\":\"怒\"},{\"who\":\"jiang1\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"jiang1\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"jiang1\",\"do\":\"说\",\"text\":\"丞相！马谡随军多年，求开恩！\",\"mood\":\"急\"},{\"who\":\"zhugeliang\",\"do\":\"摆手\",\"to\":\"jiang1\"},{\"who\":\"zhugeliang\",\"do\":\"哭\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"非是亮无情，军法不容情！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"擦汗\"},{\"who\":\"zhugeliang\",\"do\":\"挥手\",\"to\":\"bing1\"},{\"who\":\"bing1\",\"do\":\"走\",\"to\":\"masu\"},{\"who\":\"bing2\",\"do\":\"走\",\"to\":\"masu\"},{\"who\":\"masu\",\"do\":\"起身\"},{\"who\":\"masu\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"bing1\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"bing2\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"jiang1\",\"do\":\"起身\"},{\"who\":\"jiang1\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"起身\"},{\"who\":\"zhugeliang\",\"do\":\"亮相\",\"name\":\"挥泪斩马谡\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  },
+  {
+   "round": 3,
+   "ms": 19833,
+   "usage": {
+    "completion_tokens": 916,
+    "prompt_tokens": 5215,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "text_tokens": 5215
+    },
+    "total_tokens": 6131
+   },
+   "usedModel": "qwen3.8-max-0902",
+   "result": {
+    "ok": true,
+    "dur": 105.71058014354072,
+    "warnings": []
+   },
+   "reply": "{\"title\":\"挥泪斩马谡\",\"sub\":\"失街亭\",\"scene\":\"营帐\",\"cast\":{\"zhugeliang\":{\"role\":\"老生\",\"name\":\"诸葛亮\",\"head\":\"八卦巾\",\"prop\":\"羽扇\",\"beard\":{\"kind\":\"san\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#f5f0e1\",\"bottom\":\"#f5f0e1\"}},\"masu\":{\"role\":\"武生\",\"name\":\"马谡\",\"head\":\"扎巾\",\"robe\":{\"top\":\"#4a6fa5\",\"bottom\":\"#3b5998\"}},\"jiang1\":{\"role\":\"净\",\"name\":\"王平\",\"beard\":{\"kind\":\"man\",\"color\":\"#1a1a1a\"},\"robe\":{\"top\":\"#8b4513\",\"bottom\":\"#6b3410\"}},\"bing1\":{\"role\":\"龙套\",\"name\":\"刀斧手甲\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}},\"bing2\":{\"role\":\"龙套\",\"name\":\"刀斧手乙\",\"robe\":{\"top\":\"#2f2f2f\",\"bottom\":\"#2f2f2f\"}}},\"script\":[{\"do\":\"锣鼓\",\"kind\":\"长锤\"},{\"who\":\"zhugeliang\",\"do\":\"上场\",\"to\":\"中\",\"from\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"坐\",\"at\":\"左椅\"},{\"who\":\"bing1\",\"do\":\"上场\",\"to\":\"左外\",\"from\":\"左\"},{\"who\":\"bing2\",\"do\":\"上场\",\"to\":\"右外\",\"from\":\"右\"},{\"who\":\"jiang1\",\"do\":\"上场\",\"to\":\"右\",\"from\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"马谡违令，失了街亭！\",\"mood\":\"怒\"},{\"do\":\"锣鼓\",\"kind\":\"急急风\"},{\"who\":\"masu\",\"do\":\"上场\",\"to\":\"左中\",\"from\":\"左\"},{\"who\":\"masu\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"masu\",\"do\":\"哭\"},{\"who\":\"masu\",\"do\":\"说\",\"text\":\"丞相！末将不听良言，罪该万死！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"拂袖\",\"turn\":true},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"先帝白帝城托孤曾叮咛，\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"道马谡言过其实不可用。\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"转身\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"我悔不听先帝之言！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"摇头\"},{\"who\":\"zhugeliang\",\"do\":\"指\",\"to\":\"masu\"},{\"who\":\"zhugeliang\",\"do\":\"说\",\"text\":\"军法如山，推出斩了！\",\"mood\":\"怒\"},{\"who\":\"jiang1\",\"do\":\"走\",\"to\":\"右中\"},{\"who\":\"jiang1\",\"do\":\"跪\",\"to\":\"zhugeliang\"},{\"who\":\"jiang1\",\"do\":\"说\",\"text\":\"丞相！马谡随军多年，求开恩！\",\"mood\":\"急\"},{\"who\":\"zhugeliang\",\"do\":\"摆手\",\"to\":\"jiang1\"},{\"who\":\"zhugeliang\",\"do\":\"哭\"},{\"who\":\"zhugeliang\",\"do\":\"唱\",\"text\":\"非是亮无情，军法不容情！\",\"mood\":\"悲\"},{\"who\":\"zhugeliang\",\"do\":\"擦汗\"},{\"who\":\"zhugeliang\",\"do\":\"挥手\",\"to\":\"bing1\"},{\"who\":\"bing1\",\"do\":\"走\",\"to\":\"masu\"},{\"who\":\"bing2\",\"do\":\"走\",\"to\":\"左中\"},{\"who\":\"masu\",\"do\":\"起身\"},{\"who\":\"masu\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"bing1\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"bing2\",\"do\":\"下场\",\"to\":\"左\"},{\"who\":\"jiang1\",\"do\":\"起身\"},{\"who\":\"jiang1\",\"do\":\"下场\",\"to\":\"右\"},{\"who\":\"zhugeliang\",\"do\":\"起身\"},{\"who\":\"zhugeliang\",\"do\":\"亮相\",\"name\":\"挥泪斩马谡\"},{\"do\":\"锣鼓\",\"kind\":\"收头\"}]}"
+  }
+ ],
+ "final": {
+  "ok": true,
+  "dur": 105.71058014354072,
+  "warnings": []
+ },
+ "pass": true
+}
