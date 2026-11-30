@@ -46,7 +46,9 @@ svg#stage{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hit{stroke:#7a1f16;stroke-linecap:round;fill:none}
 
 /* ---- HTML 叠层 ---- */
-.v{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.12em}
+/* 竖排：不用 writing-mode（依赖字体的竖排度量，缺楷体时会叠字），改为一字一块从上往下排 */
+.v{display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.v span{display:block}
 #title{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4cqw;pointer-events:none;opacity:0}
 #title .big{font-size:12cqw;font-weight:700;color:#5a1710;text-shadow:0 0 .6cqw rgba(255,236,190,.8),.2cqw .2cqw 0 rgba(255,236,190,.5)}
 #title .sub{font-size:5cqw;color:#4a1a0e;margin-top:6cqw;text-shadow:0 0 .5cqw rgba(255,236,190,.8)}
@@ -75,3 +77,19 @@ body.noui #app{padding:0;gap:0}
 body.noui #frame{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;box-shadow:none}
 
 #L_actors{filter:drop-shadow(0 0 3px rgba(255,236,176,.7))}
+
+/* 厅堂 */
+.bkdrop{fill:#e8c578;fill-opacity:.35;stroke:#7a4a1c;stroke-width:1.6;stroke-opacity:.6}
+.bkdrop2{fill:#f3dfa6;fill-opacity:.28;stroke:#7a4a1c;stroke-width:1.2;stroke-opacity:.5}
+.drape{fill:#a3231a;fill-opacity:.9;stroke:#3a0c06;stroke-width:1.6}
+.gold{fill:#e1b04a;fill-opacity:.92;stroke:#4a2a0c;stroke-width:1.2}
+.wood2{fill:#6e3418;fill-opacity:.92;stroke:#1f0e07;stroke-width:1.6}
+.carpet{fill:#6d1a12;fill-opacity:.92}
+.tassel{fill:none;stroke:#e1b04a;stroke-width:3;stroke-linecap:round}
+/* 人形演员的行头：颜色由各角色配置直接写在 fill 上 */
+.pc{fill-opacity:.94;stroke:#1f0e07;stroke-width:2.2}
+.pcl{fill-opacity:.9;stroke:#1f0e07;stroke-width:1.4}
+#cap .who{color:#ffd27a;margin-right:.4em}
+#plays{display:flex;gap:1.4cqw;flex-wrap:wrap;justify-content:center}
+#plays a{font-size:1.9cqw;color:#f3cf86;text-decoration:none;border:1px solid #a7703a;border-radius:.4cqw;padding:.3cqw 1.2cqw;letter-spacing:.15em}
+#plays a.on{background:#5a2a14}

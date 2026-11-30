@@ -10,6 +10,7 @@ function S(tag, attrs, parent, html) {
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const lerp = (a, b, t) => a + (b - a) * t;
 const TAU = Math.PI * 2;
+const GROUND = 650;   // 木偶站立的地面线（所有场景共用）
 
 const EASE = {
   lin: t => t,
@@ -60,3 +61,9 @@ class Rig {
 
 /* 伪随机（可复现，让粒子是时间的纯函数） */
 function rnd(seed) { const x = Math.sin(seed * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+
+/* 0→1→0 的平滑包络：a→b 升起，b→c 保持，c→d 落下 */
+const bump = (t, a, b, c, d) => t < a || t > d ? 0 : t < b ? EASE.io((t - a) / (b - a)) : t > c ? 1 - EASE.io((t - c) / (d - c)) : 1;
+
+/* 剧目注册表：js/plays/*.js 往里登记 { title, sub, build() → 剧本对象 } */
+const PLAYS = {};

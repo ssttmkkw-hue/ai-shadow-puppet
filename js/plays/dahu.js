@@ -1,6 +1,6 @@
-/* 剧本：《景阳冈·武松打虎》
+/* 剧本：《景阳冈·武松打虎》（v0，手写关键帧版）
    所有动作都是"时间 → 参数"的关键帧，go(t0, t1, {参数: 值}, 缓动)。 */
-const STORY = (() => {
+PLAYS.dahu = { title: '景阳冈', sub: '武松打虎', build() {
   const wu = new Rig(WU_DEF), tg = new Rig(TG_DEF);
   const W = (a, b, p, e) => wu.go(a, b, p, e), G = (a, b, p, e) => tg.go(a, b, p, e);
   const DUR = 58;
@@ -86,7 +86,6 @@ const STORY = (() => {
   W(46.2, 47.6, { fing: 1, x: 330, thN: 14, knN: 8, thF: -24, knF: 20, dip: 8, lean: -6, head: -10, shN: 20, elN: 120, stf: 100, shF: 168, elF: 14, flush: .55 }, 'io');
 
   /* ===== 风 ===== */
-  const bump = (t, a, b, c, d) => t < a || t > d ? 0 : t < b ? EASE.io((t - a) / (b - a)) : t > c ? 1 - EASE.io((t - c) / (d - c)) : 1;
   const wind = t => Math.max(bump(t, 12.0, 12.9, 14.6, 16), .6 * bump(t, 17.5, 18, 18.5, 19.5), .8 * bump(t, 30.0, 30.2, 30.6, 32.5));
 
   /* ===== 字幕 / 招式名 ===== */
@@ -135,49 +134,9 @@ const STORY = (() => {
   cues.push([39, 'thud']);
   for (let i = 0; i < 28; i++) cues.push([34.4 + i * .25, i % 2 ? 'clap' : 'drumS']);
 
-  /* ===== 画面叠层（标题 / 字幕 / 招式 / 终） ===== */
-  function hud(t, el) {
-    const ti = bump(t, .2, 1.4, 2.4, 3.6);
-    el.title.style.opacity = ti;
-    let c = null; for (const k of caps) if (t >= k[0] && t <= k[1]) c = k;
-    if (c) { el.cap.textContent = c[2]; el.cap.style.opacity = clamp(Math.min((t - c[0]) / .35, (c[1] - t) / .35)); } else el.cap.style.opacity = 0;
-    let m = null; for (const k of moves) if (t >= k[0] && t <= k[1]) m = k;
-    if (m) {
-      if (el.move.textContent !== m[2]) el.move.textContent = m[2];
-      const u = (t - m[0]) / (m[1] - m[0]);
-      el.move.style.opacity = clamp(Math.min(u / .08, (1 - u) / .2));
-      el.move.style.transform = `scale(${(1 + .35 * (1 - EASE.out3(clamp(u / .12)))).toFixed(3)})`;
-    } else el.move.style.opacity = 0;
-    el.end.style.opacity = bump(t, 53.5, 55, 99, 100);
-  }
-
-  /* ===== 特效绘制 ===== */
-  function fxHTML(t) {
+  /* ===== 风痕（其余特效由引擎画） ===== */
+  function windFx(t) {
     let s = '';
-    for (const e of fx) {
-      const d = t - e.t; if (d < 0) continue;
-      if (e.k === 'dust' && d < 1.2) {
-        const u = d / 1.2, sc = e.s || 1;
-        for (let i = 0; i < 8; i++) {
-          const dir = i < 4 ? -1 : 1, a = (i % 4) / 3, dx = dir * (30 + 120 * a) * EASE.out3(u) * sc, r = (12 + 22 * a) * (.6 + u) * sc;
-          s += `<ellipse class="dust" cx="${(e.x + dx).toFixed(1)}" cy="${(e.y - 6 - 22 * u * (1 - a) - 6).toFixed(1)}" rx="${(r * 1.3).toFixed(1)}" ry="${(r * .8).toFixed(1)}" style="fill:#e6c48a;fill-opacity:${(.55 * (1 - u)).toFixed(2)}"/>`;
-        }
-      } else if (e.k === 'hit' && d < .38) {
-        const u = d / .38, r0 = e.r * .25 + e.r * .5 * u, r1 = e.r * (.55 + .9 * u);
-        let p = '';
-        for (let i = 0; i < 11; i++) { const a = i / 11 * TAU + .3; p += `M${(e.x + r0 * Math.cos(a)).toFixed(1)},${(e.y + r0 * Math.sin(a)).toFixed(1)} L${(e.x + r1 * Math.cos(a)).toFixed(1)},${(e.y + r1 * Math.sin(a)).toFixed(1)} `; }
-        s += `<path class="hit" d="${p}" style="stroke-width:${(5 * (1 - u) + 1).toFixed(1)};opacity:${(1 - u * .5).toFixed(2)}"/>`;
-      } else if (e.k === 'leaves' && d < 4.5) {
-        for (let i = 0; i < e.n; i++) {
-          const x0 = e.x - 70 + rnd(i * 3 + 1) * 160, y0 = e.y - 20 + rnd(i * 3 + 2) * 70, ph = rnd(i * 3 + 3) * TAU;
-          const delay = rnd(i + 40) * .5, dd = d - delay; if (dd < 0) continue;
-          let y = y0 + 40 * dd + 140 * dd * dd, x = x0 + 30 * Math.sin(dd * 3 + ph) + (rnd(i + 9) - .3) * 60 * dd;
-          if (y > GY + 30) { y = GY + 30; }
-          const fade = y >= GY + 30 ? clamp(1 - (d - 3.2) / 1.3) : 1;
-          s += `<path class="leaf" d="M0,0 Q4,-9 0,-20 Q-4,-9 0,0 Z" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(dd * 180 * (rnd(i + 5) - .5) + ph * 20).toFixed(0)})" style="opacity:${fade.toFixed(2)}"/>`;
-        }
-      }
-    }
     // 风痕
     const w = wind(t);
     if (w > .02) for (let i = 0; i < 9; i++) {
@@ -187,6 +146,11 @@ const STORY = (() => {
     return s;
   }
 
-  return { dur: DUR, wu, tg, caps, moves, cues, shakes, fx, wind, fxHTML, hud, tHit: 30.05,
-    free: [{ bone: 'staffB', t: 30.05, v: [230, -430], dir: 1, c: [3, -275] }, { bone: 'staffA', t: 34.0, v: [-170, -300], dir: -1, c: [3, -130] }] };
-})();
+  return { title: '景阳冈', sub: '武松打虎', dur: DUR, scene: 'jyg', endAt: 53.5,
+    cast: [
+      { id: 'wu', bones: WU, rig: wu, pose: rigWu, init: pp => { pp.fing = pp.root.querySelector('.fing'); } },
+      { id: 'tg', bones: TG, rig: tg, pose: rigTg },
+    ],
+    caps, moves, cues, shakes, fx, wind, extraFx: windFx, tHit: 30.05,
+    free: [{ actor: 'wu', bone: 'staffB', t: 30.05, v: [230, -430], dir: 1, c: [3, -275] }, { actor: 'wu', bone: 'staffA', t: 34.0, v: [-170, -300], dir: -1, c: [3, -130] }] };
+} };
