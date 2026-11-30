@@ -13,6 +13,7 @@ PLAYS.yangzhang = { title: '程式样张', sub: '四行当', build() {
   S.push([{ who: 'lao', do: '指', to: 'jing' }, { who: 'jing', do: '怒' }]);
   S.push([{ who: 'jing', do: '笑' }, { who: 'lao', do: '摇头' }]);
   S.push([{ who: 'dan', do: '哭' }, { who: 'sheng', do: '惊' }]);
+  S.push([{ who: 'dan', do: '害羞' }, { who: 'sheng', do: '挥手', to: 'dan' }]);
   S.push([{ who: 'jing', do: '拂袖' }, { who: 'lao', do: '跪', to: 'jing' }]);
   S.push({ who: 'jing', do: '扶', to: 'lao' });
   S.push({ who: 'dan', do: '走', to: '中' });

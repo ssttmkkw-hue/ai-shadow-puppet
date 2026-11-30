@@ -181,68 +181,12 @@ function buildHall(L) {
     <path class="gold" d="M58,404 C70,400 84,404 86,414 L82,436 C72,440 62,438 56,432 Z M1222,404 C1210,400 1196,404 1194,414 L1198,436 C1208,440 1218,438 1224,432 Z"/>`);
 }
 
-/* ====================================================================
-   校园一角（现代戏用）：远处教学楼与钟楼（窗户镂空）、大树、长椅、路灯、绣球花坛
-==================================================================== */
-function buildCampus(L) {
-  const G = GROUND;
-  let win = '';
-  for (const y of [392, 452, 512]) for (let x = 272; x <= 1010; x += 54) if (Math.abs(x + 12 - 640) > 70) win += `M${x},${y} L${x + 24},${y} L${x + 24},${y + 32} L${x},${y + 32} Z `;
-  L.far.insertAdjacentHTML('beforeend', `
-        ${cloudSVG(300, 150, .9, 'cc1')}${cloudSVG(980, 110, .7, 'cc2')}
-    <path class="bldg" d="M240,360 L560,360 L560,330 L590,330 L590,250 L610,226 L670,226 L690,250 L690,330 L720,330 L720,360 L1040,360 L1040,${G - 20} L240,${G - 20} Z ${win} ${circ(640, 280, 22)}"/>
-    <path class="ln1" style="stroke:#2f5559;stroke-opacity:.5;stroke-width:1.4" d="M240,372 L1040,372 M640,262 L640,280 L652,288 M590,330 L690,330"/>
-    <path class="tree2" d="${cluster(210, 420, 90, 60, 7)} ${cluster(1100, 400, 110, 70, 8)}"/>`);
-  /* 大树（左，靠台口外侧一些，免得和站在"左"位的人叠在一起） */
-  L.tree.setAttribute('transform', 'translate(-80 0)');
-  L.tree.insertAdjacentHTML('beforeend', `
-    <path class="bark" d="M110,${G} C130,560 140,470 128,380 C120,320 132,270 150,230 L176,236 C166,280 160,330 168,390 C178,470 176,560 196,${G} Z ${circ(150, 520, 4)}${circ(148, 430, 4)}"/>
-    <g id="campusCrown" style="transform-origin:150px 300px">
-      <path class="leafy" d="${cluster(70, 260, 110, 80, 8)}"/><path class="leafy" d="${cluster(230, 240, 120, 90, 9)}"/><path class="leafy" d="${cluster(150, 170, 120, 90, 9)}"/>
-      <path class="ln1" style="stroke:#245a33;stroke-opacity:.55" d="M40,240 q14,-10 28,0 M110,210 q14,-10 28,0 M190,200 q14,-10 28,0 M250,230 q14,-10 28,0 M130,140 q14,-10 28,0 M190,130 q14,-10 28,0"/>
-    </g>`);
-  /* 长椅、路灯、花坛 */
-  const sy = G - SCENE_SEATS.campus.h;
-  let hyd = '';
-  for (let i = 0; i < 9; i++) hyd += circ(890 + i * 20 + (i % 2) * 6, G - 70 - (i % 3) * 10, 13 + (i % 2) * 3);
-  L.mid.insertAdjacentHTML('beforeend', `
-    <path class="iron" d="M500,${G} C504,${sy + 30} 506,${sy + 8} 512,${sy} L520,${sy} C516,${sy + 10} 514,${sy + 32} 512,${G} Z M780,${G} C776,${sy + 30} 774,${sy + 8} 768,${sy} L760,${sy} C764,${sy + 10} 766,${sy + 32} 768,${G} Z
-      M512,${sy} L506,${sy - 64} L514,${sy - 64} L520,${sy} Z M768,${sy} L774,${sy - 64} L766,${sy - 64} L760,${sy} Z"/>
-    <path class="bench" d="M490,${sy - 10} L790,${sy - 10} L790,${sy} L490,${sy} Z M494,${sy - 60} L786,${sy - 60} L786,${sy - 48} L494,${sy - 48} Z M494,${sy - 40} L786,${sy - 40} L786,${sy - 28} L494,${sy - 28} Z"/>
-    <path class="iron" d="M1120,${G} L1120,300 L1128,300 L1128,${G} Z M1104,${G} L1144,${G} L1140,${G - 14} L1108,${G - 14} Z M1100,300 L1148,300 L1138,282 L1110,282 Z"/>
-    <path class="lampg" d="M1108,300 L1140,300 L1134,330 L1114,330 Z"/>
-    <path class="hedge" d="M870,${G} C868,${G - 50} 880,${G - 70} 900,${G - 72} L1040,${G - 72} C1058,${G - 70} 1066,${G - 50} 1064,${G} Z"/>
-    <path class="hyd" d="${hyd}"/>`);
-  /* 地面：石板路 + 前景草 */
-  let tiles = '';
-  for (let x = 0; x < 1280; x += 64) tiles += `M${x},${G + 2} L${x - 20},720 `;
-  L.ground.insertAdjacentHTML('beforeend', `
-    <path class="path" d="M0,${G - 6} L1280,${G - 6} L1280,720 L0,720 Z"/>
-    <path class="ln1" style="stroke:#7a5a3a;stroke-opacity:.35;stroke-width:1.4" d="M0,${G + 2} L1280,${G + 2} M0,${G + 30} L1280,${G + 30} ${tiles}"/>`);
-  let g = '', k = 0;
-  for (let x = -20; x < 1300; x += 16) {
-    if (x > 300 && x < 1000 && rnd(k + 99) > .25) { k += 2; continue; }
-    const h = 16 + rnd(k++) * 26, lean = (rnd(k++) - .5) * 20;
-    g += `M${x},722 Q${x + lean * .3},${722 - h * .6} ${x + lean},${722 - h} Q${x + 9 + lean * .3},${722 - h * .5} ${x + 14},722 Z `;
-  }
-  L.fg.insertAdjacentHTML('beforeend', `<path class="grass2" d="${g}"/>`);
-}
-function animateCampus(t) {
-  document.getElementById('campusCrown').setAttribute('transform', `rotate(${(.8 * Math.sin(t * .8)).toFixed(2)} 150 300)`);
-  [['cc1', 300, 150, 7, .9], ['cc2', 980, 110, 5, .7]].forEach(([id, x, y, v, sc]) => {
-    let nx = x - v * t; nx = ((nx + 260) % 1800 + 1800) % 1800 - 260;
-    document.getElementById(id).setAttribute('transform', `translate(${nx.toFixed(1)} ${y}) scale(${sc})`);
-  });
-}
-
 // 各场景的座位（程式"坐"用）：位置 x 与座面高度
 const SCENE_SEATS = {
   hall: { at: HALL.chairs, h: HALL.seatH },
-  campus: { at: { 左椅: 548, 右椅: 732 }, h: 74 },
 };
 
 const SCENES = {
   jyg: { build: buildJingyang, animate: animateJingyang },
   hall: { build: buildHall, animate() {} },
-  campus: { build: buildCampus, animate: animateCampus },
 };
