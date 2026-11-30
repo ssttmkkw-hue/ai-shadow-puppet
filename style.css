@@ -93,3 +93,15 @@ body.noui #frame{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;box-
 #plays{display:flex;gap:1.4cqw;flex-wrap:wrap;justify-content:center}
 #plays a{font-size:1.9cqw;color:#f3cf86;text-decoration:none;border:1px solid #a7703a;border-radius:.4cqw;padding:.3cqw 1.2cqw;letter-spacing:.15em}
 #plays a.on{background:#5a2a14}
+
+/* 校园 */
+.bldg{fill:#6f9a9c;fill-opacity:.36;stroke:#2f5559;stroke-width:1.4;stroke-opacity:.55}
+.tree2{fill:#4f8f6a;fill-opacity:.45;stroke:#2a5a3e;stroke-width:1.2;stroke-opacity:.5}
+.leafy{fill:#4f9a5a;fill-opacity:.86;stroke:#1f4a2a;stroke-width:1.6}
+.bench{fill:#a8683a;fill-opacity:.94;stroke:#2b150c;stroke-width:1.6}
+.iron{fill:#2f3a3c;fill-opacity:.92;stroke:#111;stroke-width:1}
+.lampg{fill:#fff1b8;fill-opacity:.9;stroke:#2f3a3c;stroke-width:1.2}
+.hedge{fill:#3e7a4a;fill-opacity:.9;stroke:#1f4a2a;stroke-width:1.4}
+.hyd{fill:#8fa6e0;fill-opacity:.85;stroke:#3a4a80;stroke-width:1.2}
+.path{fill:#c9a77a;fill-opacity:.95}
+.grass2{fill:#3c6a3a;fill-opacity:.95}

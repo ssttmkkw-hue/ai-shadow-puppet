@@ -13,13 +13,13 @@
 ==================================================================== */
 const MARKS = { 左外: -120, 左: 250, 左中: 455, 中: 640, 右中: 825, 右: 1030, 右外: 1400 };
 const START = 3.4, GAP = .2;
-const BODY = ['lean', 'head', 'thN', 'knN', 'thF', 'knF', 'foot', 'shN', 'elN', 'shF', 'elF', 'slN', 'slF', 'hN', 'hF', 'pr', 'dip', 'y', 'tilt', 'talk', 'shake'];
+const BODY = ['lean', 'head', 'thN', 'knN', 'thF', 'knF', 'foot', 'shN', 'elN', 'shF', 'elF', 'slN', 'slF', 'hN', 'hF', 'pr', 'dip', 'y', 'tilt', 'talk', 'shake', 'eyes', 'blush'];
 
 class Actor {
   constructor(id, spec, i) {
     this.id = id; this.name = spec.name || id;
     this.cfg = roleCfg(spec); this.cfg.seed = i * 1.7;
-    this.s = this.cfg.s; this.fem = !!this.cfg.fem; this.role = this.cfg.role;
+    this.s = this.cfg.s; this.fem = !!this.cfg.fem; this.modern = !!this.cfg.modern; this.role = this.cfg.role; this.seatH = 92;
     this.stand = { ...Object.fromEntries(BODY.map(k => [k, 0])), pr: this.cfg.pr || 0, ...this.cfg.rest };
     this.rig = new Rig({ ...HU_DEF, ...this.stand, s: this.s, x: MARKS.左外 - 200 });
     this.x = MARKS.左外 - 200; this.face = 1; this.posture = 'off'; this.t = 0;
@@ -28,7 +28,7 @@ class Actor {
   restPose() {
     const s = this.stand;
     if (this.posture === 'kneel') return { ...s, thN: 0, thF: 0, knN: 94, knF: 94, foot: 150, dip: 72 * this.s, lean: 6, head: 8, shN: 30, elN: 96, shF: 34, elF: 94, hN: 0, hF: 0 };
-    if (this.posture === 'sit') return { ...s, thN: 82, knN: 84, thF: 78, knF: 84, foot: 0, dip: 146 * this.s - HALL.seatH - 6, lean: -2 };
+    if (this.posture === 'sit') return { ...s, thN: 82, knN: 84, thF: 78, knF: 84, foot: 0, dip: 146 * this.s - this.seatH - 6, lean: -2 };
     if (this.posture === 'down') return { ...s, tilt: this.downTilt, y: -30 * this.s, lean: 0, head: 4, shN: 14, elN: 12, shF: 8, elF: 10, thN: 4, knN: 8, thF: -2, knF: 4, hN: 0, hF: 0 };
     return { ...s };
   }
@@ -75,9 +75,9 @@ function facePartner(A, t, C) { const b = nearest(C, A); return b ? turnTo(A, t,
 function resolveX(A, to, C) {
   if (typeof to === 'number') return to;
   if (to in MARKS) return MARKS[to];
-  if (to in HALL.chairs) return HALL.chairs[to];
+  if (C.seats && to in C.seats.at) return C.seats.at[to];
   if (C.actors[to]) return nearX(A, C.actors[to]);
-  throw new Error(`不认识的位置 "${to}"（可用：${Object.keys(MARKS).join('、')}，或角色id）`);
+  throw new Error(`不认识的位置 "${to}"（可用：${Object.keys(MARKS).join('、')}${C.seats ? '、' + Object.keys(C.seats.at).join('、') : ''}，或角色id）`);
 }
 function target(C, id, who) {
   if (!id) return null;
@@ -123,6 +123,12 @@ const DO = {
   作揖: { need: 'stand', args: 'to?', doc: '拱手作揖（旦角自动改为"万福"）',
     run(A, t, a, C) {
       const B = target(C, a.to, A) || nearest(C, A); if (B) { t = keepSpace(A, t, B, 1.55); t = turnTo(A, t, dirTo(A, B)); }
+      if (A.modern) {    // 现代角色：鞠躬
+        A.go(t, t + .35, { shN: 14, elN: 34, shF: 16, elF: 36, hN: 0, hF: 0 });
+        A.go(t + .35, t + .8, { lean: 34, head: 16 }); C.cue(t + .75, 'clap', .5);
+        A.go(t + 1.3, t + 1.7, { lean: A.stand.lean, head: A.stand.head });
+        return A.rest(t + 1.7);
+      }
       if (A.fem) {       // 万福：双手合于右胯，屈膝低头
         A.go(t, t + .5, { shN: 4, elN: 58, shF: 8, elF: 60, thN: 4, thF: -6, knN: 26, knF: 26, dip: 12, head: 14, lean: 8 });
         C.cue(t + .45, 'clap', .6);
@@ -170,7 +176,7 @@ const DO = {
     } },
   笑: { need: 'on', args: '', doc: '仰头大笑',
     run(A, t, a, C) {
-      A.go(t, t + .4, { lean: A.restPose().lean - 10, head: -16, shN: 22, elN: 84, shF: 18, elF: 86 });
+      A.go(t, t + .4, { lean: A.restPose().lean - 10, head: -16, shN: 22, elN: 84, shF: 18, elF: 86, ...(A.modern ? { eyes: 1, blush: .7 } : {}) });
       A.go(t + .35, t + .45, { shake: .7 }); A.go(t + 1.5, t + 1.6, { shake: 0 });
       return A.rest(t + 1.6, .5);
     } },
@@ -188,13 +194,14 @@ const DO = {
     } },
   起身: { need: 'on', args: '', doc: '从跪、坐、倒地站起来',
     run(A, t) { if (A.posture === 'stand') return t; const wasDown = A.posture === 'down'; A.posture = 'stand'; return A.rest(t, wasDown ? 1.0 : .7); } },
-  坐: { need: 'stand', args: 'at', doc: '坐到椅子上：at 左椅|右椅',
+  坐: { need: 'stand', args: 'at', doc: '坐下：at 左椅|右椅（厅堂是两把椅子，校园是长椅两端）',
     run(A, t, a, C) {
-      const at = a.at || (A.x < 640 ? '左椅' : '右椅');
-      if (!(at in HALL.chairs)) throw new Error(`没有椅子 "${at}"`);
-      t = walkTo(A, t, HALL.chairs[at]);
-      t = turnTo(A, t, HALL.chairs[at] < HALL.table ? 1 : -1);
-      A.posture = 'sit'; A.go(t, t + .6, A.restPose()); C.cue(t + .55, 'clap', .5);
+      if (!C.seats) throw new Error('这个场景没有座位');
+      const at = a.at || (A.x < 640 ? '左椅' : '右椅'), x = C.seats.at[at];
+      if (x == null) throw new Error(`没有座位 "${at}"（可用：${Object.keys(C.seats.at).join('、')}）`);
+      t = walkTo(A, t, x);
+      t = turnTo(A, t, x < 640 ? 1 : -1);
+      A.seatH = C.seats.h; A.posture = 'sit'; A.go(t, t + .6, A.restPose()); C.cue(t + .55, 'clap', .5);
       return t + .7;
     } },
   扶: { need: 'stand', args: 'to', doc: '上前扶起跪着/倒地的人（双人程式）',
@@ -213,11 +220,25 @@ const DO = {
     run(A, t, a, C) {
       t = keepSpace(A, t, nearest(C, A), 1.4);
       C.cue(t, 'roll', 1); C.cue(t + .55, 'gong', 1.2);
-      if (A.fem) A.go(t, t + .5, { shN: 126, elN: 84, shF: 22, elF: 70, head: -8, lean: -6, thN: 10, knN: 16, thF: -6, knF: 10, slN: -30 }, 'out');
+      if (A.modern) A.go(t, t + .5, { shN: 70, elN: 112, hN: 1, shF: -8, elF: 96, thN: 8, knN: 14, thF: -10, knF: 4, lean: -4, head: -10, eyes: 1, blush: .6 }, 'out');   // 比个 V
+      else if (A.fem) A.go(t, t + .5, { shN: 126, elN: 84, shF: 22, elF: 70, head: -8, lean: -6, thN: 10, knN: 16, thF: -6, knF: 10, slN: -30 }, 'out');
       else A.go(t, t + .5, { shN: 150, elN: 30, hN: 1, shF: -36, elF: 20, thN: 20, knN: 12, thF: -24, knF: 18, dip: 8, lean: -4, head: -12, slF: 40 }, 'out');
       A.go(t + .5, t + .62, { head: A.fem ? -2 : -4 }, 'snap'); C.shake(t + .55, 2.5);
       if (a.name) C.moves.push([t + .4, t + 2.3, a.name]);
       return A.rest(t + 1.9, .5);
+    } },
+  挥手: { need: 'on', args: 'to?', doc: '举手挥一挥（打招呼、道别）',
+    run(A, t, a, C) {
+      const B = target(C, a.to, A); if (B && A.posture === 'stand') t = turnTo(A, t, dirTo(A, B));
+      A.go(t, t + .35, { shN: 150, elN: 30, hN: 0, head: A.restPose().head - 6, blush: A.modern ? .45 : 0 }, 'out');
+      for (let i = 0; i < 3; i++) { A.go(t + .35 + i * .36, t + .53 + i * .36, { elN: 62 }); A.go(t + .53 + i * .36, t + .71 + i * .36, { elN: 30 }); }
+      return A.rest(t + 1.5, .45);
+    } },
+  害羞: { need: 'on', args: '', doc: '低头、双手相握、脸红',
+    run(A, t, a, C) {
+      A.go(t, t + .5, { head: 18, lean: A.restPose().lean + 4, shN: 6, elN: 56, shF: 10, elF: 54, hN: 0, hF: 0, blush: 1 });
+      A.go(t + .5, t + 1.0, { head: 12 }); A.go(t + 1.0, t + 1.4, { head: 18 });
+      return A.rest(t + 1.8, .6);
     } },
   倒地: { need: 'stand', args: 'dir?', doc: '倒下：dir 后|前',
     run(A, t, a, C) {
@@ -279,6 +300,7 @@ function speak(A, t, a, C, sing) {
 function compilePlay(json) {
   const C = { actors: {}, caps: [], moves: [], cues: [[START - .4, 'gong', 1], [START - .2, 'drum']], shakes: [], fx: [], warnings: [], entered: 0,
     cue(t, k, v) { this.cues.push(v == null ? [t, k] : [t, k, v]); }, shake(t, a) { this.shakes.push({ t, a }); } };
+  C.seats = SCENE_SEATS[json.scene || 'hall'] || null;
   Object.entries(json.cast).forEach(([id, spec], i) => { C.actors[id] = new Actor(id, spec, i); });
 
   const ensure = (A, need, t, where) => {

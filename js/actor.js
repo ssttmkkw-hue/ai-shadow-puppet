@@ -20,6 +20,7 @@ const PROFILE_M = 'M 18,-284 L 18,-277 L 16,-274 L 26,-263 L 21,-259 L 22,-254 L
 const PROFILE_F = 'M 17,-284 L 18,-277 L 17,-273 L 23,-263 L 18,-260 L 19,-256 L 16,-254 L 18,-250 L 14,-245 L 8,-240';
 
 function faceShapes(c) {
+  if (c.face.kind === 'anime') return animeFace(c);   // 现代角色（js/modern.js）
   const fem = c.fem, out = [];
   const outline = fem ? FACE_F : FACE_M, prof = fem ? PROFILE_F : PROFILE_M;
   if (c.face.kind === 'hollow') {
@@ -149,14 +150,19 @@ function roleCfg(spec) {
   const base = ROLES[spec.role];
   if (!base) throw new Error(`未知行当 ${spec.role}（可用：${Object.keys(ROLES).join('、')}）`);
   const c = { ...base, ...spec };
-  for (const k of ['robe', 'face', 'rest']) c[k] = { ...base[k], ...(spec[k] || {}) };
+  for (const k of ['robe', 'face', 'rest', 'hair', 'top', 'bottom']) if (base[k] || spec[k]) c[k] = { ...base[k], ...(spec[k] || {}) };
   if (spec.beard === null) c.beard = null;
   return c;
 }
 
 /* ---------- 把配置搭成骨骼表 ---------- */
 function makeHumanBones(c) {
-  const R = c.robe, PV = HU_PIVOT;
+  return assembleBones(c, c.outfit === 'modern' ? modernParts(c) : robeParts(c));
+}
+
+// 戏服（袍、宽袖、靴）的各块皮
+function robeParts(c) {
+  const R = c.robe;
   const hs = c.handSkin || (c.face.kind === 'hollow' ? c.face.skin : '#ecc48f');   // 手、颈的肤色（实脸角色的脸是画的，手不是）
   const thigh = dx => F(sh('M -10,-150 L 11,-150 C 13,-120 11,-98 9,-82 C 6,-73 -7,-73 -9,-82 C -11,-100 -11,-125 -10,-150 Z', dx), c.legs);
   const shin = dx => F(sh('M -7,-84 C -7,-74 7,-74 7,-84 L 6,-22 L -5,-22 Z', dx), c.legs);
@@ -186,16 +192,25 @@ function makeHumanBones(c) {
   if (R.belt === 'ribbon') top.push(F('M -23,-164 L 23,-164 L 23,-154 L -23,-154 Z', R.trim, 'style="stroke-width:1.4"'));
   if (c.back === 'thorns') top.push(LN('M -22,-206 L 22,-196 M -22,-178 L 23,-170', '#7a5a2a', 3.2));   // 绑荆条的绳
 
-  // 臂：宽袖。手有三种：0 自然、1 剑指、2 拳
+  // 臂：宽袖
   const upper = F('M -10,-234 C 4,-240 17,-234 16,-220 L 16,-176 C 16,-166 -8,-166 -10,-176 Z', R.top);
   const fore = F('M -10,-178 C -10,-168 16,-168 16,-178 L 18,-128 L -12,-128 Z', R.top)
     + F('M -12,-133 L 18,-133 L 18,-123 L -12,-123 Z', c.sleeve ? '#f6ead0' : R.trim, 'style="stroke-width:1.4"');
-  const hands = k => `<g class="h${k}0">${F('M -4,-124 L 9,-124 C 14,-118 13,-106 8,-102 C 2,-99 -5,-103 -5,-112 Z', hs)}</g>`
-    + `<g class="h${k}1" style="display:none">${F('M -4,-124 L 9,-124 C 13,-118 13,-110 10,-105 L 10,-86 L 6,-86 L 5,-104 C -3,-104 -6,-112 -4,-124 Z', hs)}</g>`
-    + `<g class="h${k}2" style="display:none">${F('M -6,-124 L 10,-124 C 16,-120 16,-106 9,-102 C 1,-98 -7,-103 -6,-114 Z', hs)}${LN('M 2,-118 L 10,-118 M 2,-112 L 10,-112', '#2b150c', 1)}</g>`;
   const sleeveShape = L => F(`M -12,-128 L 18,-128 C 20,-110 22,${-128 + L * .6} 20,${-128 + L} C 8,${-128 + L + 7} -4,${-128 + L + 4} -14,${-128 + L - 2} C -15,${-128 + L * .5} -13,-112 -12,-128 Z`, c.sleeve, 'style="fill-opacity:.82;stroke-width:1.4"')
     + LN(`M 2,-124 C 4,${-128 + L * .4} 3,${-128 + L * .7} 2,${-128 + L}`, '#7a6a50', 1, 'style="opacity:.5"');
+  return { hs, thigh, shin, shoe, skirtUp, hem, top, upper, fore, sleeveShape };
+}
 
+// 组装：所有人形演员共用同一副骨架，只换每块皮的形状
+const HANDS_BIG = ['M -4,-124 L 9,-124 C 14,-118 13,-106 8,-102 C 2,-99 -5,-103 -5,-112 Z',
+  'M -4,-124 L 9,-124 C 13,-118 13,-110 10,-105 L 10,-86 L 6,-86 L 5,-104 C -3,-104 -6,-112 -4,-124 Z',
+  'M -6,-124 L 10,-124 C 16,-120 16,-106 9,-102 C 1,-98 -7,-103 -6,-114 Z'];
+function assembleBones(c, { hs, thigh, shin, shoe, skirtUp, hem, top, upper, fore, sleeveShape, handPaths }) {
+  const PV = HU_PIVOT, HP = handPaths || HANDS_BIG;
+  // 手有三种：0 自然、1 剑指、2 拳
+  const hands = k => `<g class="h${k}0">${F(HP[0], hs)}</g>`
+    + `<g class="h${k}1" style="display:none">${F(HP[1], hs)}</g>`
+    + `<g class="h${k}2" style="display:none">${F(HP[2], hs)}${LN('M 2,-118 L 8,-118 M 2,-113 L 8,-113', '#2b150c', 1)}</g>`;
   const hw = HEADWEAR[c.head](c);
   const bones = [
     { id: 'legF', parent: 'root', pivot: PV.hipF, z: -5, far: 1, shapes: [thigh(-3)] },
@@ -214,6 +229,7 @@ function makeHumanBones(c) {
     { id: 'armN', parent: 'torso', pivot: PV.shoulder, z: 3, shapes: [upper] },
     { id: 'foreN', parent: 'armN', pivot: PV.elbow, z: 1, shapes: [fore, hands('N')] },
   ];
+  if (hw.front) bones.push({ id: 'braid', parent: hw.front.parent || 'head', pivot: hw.front.pivot, z: 4, shapes: hw.front.shapes });   // 垂在胸前的辫子：画在近侧手臂之上
   if (c.sleeve) {
     bones.push({ id: 'sleeveF', parent: 'foreF', pivot: [3, -126], z: -1, far: 1, shapes: [sleeveShape(c.sleeveLen)] });
     bones.push({ id: 'sleeveN', parent: 'foreN', pivot: [3, -126], z: -1, shapes: [sleeveShape(c.sleeveLen)] });
@@ -234,11 +250,13 @@ function makeHumanBones(c) {
 /* ---------- 参数（与武松同一套约定：肢体"向前为正"，躯干/头"前倾为正"） ---------- */
 const HU_DEF = { x: -400, y: 0, face: 1, s: 1.12, walk: 0, lean: 0, head: 0,
   thN: 0, knN: 0, thF: 0, knF: 0, foot: 0, shN: 0, elN: 0, shF: 0, elF: 0,
-  slN: 0, slF: 0, hN: 0, hF: 0, pr: 0, dip: 0, tilt: 0, talk: 0, shake: 0 };
+  slN: 0, slF: 0, hN: 0, hF: 0, pr: 0, dip: 0, tilt: 0, talk: 0, shake: 0, eyes: 0, blush: 0 };
 
 function initHuman(pp) {
   pp.hand = { N: [0, 1, 2].map(i => pp.root.querySelector('.hN' + i)), F: [0, 1, 2].map(i => pp.root.querySelector('.hF' + i)) };
   pp.handNow = { N: 0, F: 0 };
+  pp.eyeO = pp.root.querySelector('.eyeO'); pp.eyeC = pp.root.querySelector('.eyeC'); pp.eyeShut = false;
+  pp.blush = pp.root.querySelector('.blush');
 }
 
 const smooth = (a, b, v) => { const u = clamp((v - a) / (b - a)); return u * u * (3 - 2 * u); };
@@ -284,7 +302,13 @@ function rigHuman(P, t, pp, c) {
   const headW = base + hd;
   rot('tails', -headW * .8 * gk + 4 * Math.sin(TAU * .9 * t + seed) + 8 * w * Math.sin(2 * ph));
   if (pp.gs.beard) rot('beard', -headW * .75 * gk + 2 * Math.sin(TAU * .6 * t + seed) + .6 * talk);
+  if (pp.gs.braid) rot('braid', -base * .85 * gk + 2.5 * Math.sin(TAU * .5 * t + seed) + 5 * w * Math.sin(2 * ph));   // 挂在躯干上
   if (pp.gs.prop) rot('prop', P.pr);
+  if (pp.eyeO) {   // 动漫脸：每 3.7 秒左右眨一次眼（仍是时间的纯函数）；eyes>0.5 时闭眼（眯眼笑）
+    const shut = P.eyes > .5 || ((t + seed * .77) % 3.7) < .11;
+    if (shut !== pp.eyeShut) { pp.eyeO.style.display = shut ? 'none' : ''; pp.eyeC.style.display = shut ? '' : 'none'; pp.eyeShut = shut; }
+  }
+  if (pp.blush) pp.blush.style.opacity = clamp(P.blush).toFixed(2);
 
   const by = P.y + P.dip - w * 3.5 * (.5 + .5 * Math.cos(2 * ph));
   pp.root.setAttribute('transform', `translate(${P.x.toFixed(1)} ${(GROUND + by).toFixed(1)}) rotate(${P.tilt.toFixed(2)}) scale(${(P.face * P.s).toFixed(3)} ${P.s})`);
