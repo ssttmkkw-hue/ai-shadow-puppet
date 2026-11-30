@@ -54,7 +54,7 @@
 | `js/audio.js` | 锣、鼓、板、风声、虎啸等，全部现场合成，没有音频文件 |
 | `js/main.js` | 引擎：画面是"时间的纯函数"，所以暂停、拖动、重播不需要额外状态 |
 | `js/util.js` | SVG 工具、缓动、关键帧轨道、剧目注册表 |
-| `tools/` | `shot.sh`（截图）、`contact.sh`（联系表，`Q="play=fujing"` 选戏）、`selftest.sh`（逐帧自检全部剧目）、`warnings.js`（打印剧本警告和每步时间）、`lint.js`（不开浏览器：编译全部剧目 + 理想剧本的缺口统计）、`gen.js` / `gen_report.js` / `gen_bundle.js`（接模型：故事 → 剧本）、`draft.js`（模型写程式草稿，实验） |
+| `tools/` | `shot.sh`（截图）、`contact.sh`（联系表，`Q="play=fujing"` 选戏）、`selftest.sh`（逐帧自检全部剧目）、`warnings.js`（打印剧本警告和每步时间）、`lint.js`（不开浏览器：编译全部剧目 + 理想剧本的缺口统计）、`gen.js` / `gen_report.js` / `gen_bundle.js`（接模型：故事 → 剧本）、`draft.js`（模型写程式草稿，实验）、`export.js`（导出 mp4 / GIF，带离线合成的锣鼓音轨） |
 | `docs/经验与想法.md` | **做这一版时的经验、踩过的坑、没验证的地方，以及对后续的想法** |
 | `CLAUDE.md` | 给 Claude Code 的交接说明 |
 

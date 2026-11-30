@@ -94,6 +94,20 @@ const AUDIO = (() => {
     init,
     mute(m) { muted = m; if (master) master.gain.value = m ? 0 : .85; },
     reset() {},
+    // 离线渲染整出戏的音轨（导出视频用）：临时换成 OfflineAudioContext，按 cue 时间排好所有声音，一次渲染出来
+    async renderOffline(ST, sr = 44100) {
+      const save = [ctx, master, noise];
+      try {
+        ctx = new OfflineAudioContext(2, Math.ceil((ST.dur + 2) * sr), sr);
+        master = ctx.createGain(); master.gain.value = .85;
+        const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5;
+        master.connect(comp); comp.connect(ctx.destination);
+        noise = ctx.createBuffer(1, sr * 2, sr);
+        const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = rnd(i * .37) * 2 - 1;
+        for (const c of ST.cues) if (S_[c[1]]) { try { S_[c[1]](c[2] == null ? 1 : c[2], Math.max(0, c[0])); } catch (e) { /* ignore */ } }
+        return await ctx.startRendering();
+      } finally { [ctx, master, noise] = save; }
+    },
     cues(ST, t0, t1) {
       if (!ctx || t1 <= t0) return;
       for (const c of ST.cues) if (c[0] > t0 && c[0] <= t1 && S_[c[1]]) {
