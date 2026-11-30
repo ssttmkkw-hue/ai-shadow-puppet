@@ -1,7 +1,21 @@
 /* 场景：每个场景 = { build(L) 往各图层里画景物, animate(t, ST) 景物随时间的小动作 }。
    stageDefs 是所有场景共用的渐变/滤镜（灯光、纸纹、暗角）。 */
 
+// 戏服镂空纹样：用 SVG 图案铺满整块皮（坐标是木偶本地坐标，所以纹样跟着骨骼一起动）。每种两版：L 浅色刻线（深色戏服）、D 深色刻线（浅色戏服）
+function carvePatterns() {
+  const P = {
+    yun: [20, 14, '<path d="M1,10 C1,5 6,3 8,6 C9,2 15,2 16,7 C18,6 20,8 19,11" fill="none" stroke-width="1.1"/><circle cx="8.5" cy="9.5" r="1.2"/>'],
+    hua: [16, 16, '<circle cx="8" cy="5.4" r="1.8"/><circle cx="10.6" cy="8" r="1.8"/><circle cx="8" cy="10.6" r="1.8"/><circle cx="5.4" cy="8" r="1.8"/><path d="M0,0 L3,3 M16,16 L13,13" fill="none" stroke-width=".9"/>'],
+    hui: [12, 12, '<path d="M1,11 L1,1 L11,1 L11,8 L4,8 L4,4 L8,4 L8,6" fill="none" stroke-width="1"/>'],   // 回纹
+    scale: [12, 9, '<path d="M0,9 Q6,1 12,9 M-6,4.5 Q0,-3.5 6,4.5 M6,4.5 Q12,-3.5 18,4.5" fill="none" stroke-width="1"/>'],
+  };
+  let s = '';
+  for (const [k, [w, h, body]] of Object.entries(P)) for (const [v, col, op] of [['L', '#fbecc4', .55], ['D', '#3a2010', .4]])
+    s += `<pattern id="carve-${k}-${v}" patternUnits="userSpaceOnUse" width="${w}" height="${h}"><g fill="${col}" stroke="${col}" opacity="${op}">${body}</g></pattern>`;
+  return s;
+}
 function stageDefs(defs) {
+  defs.insertAdjacentHTML('beforeend', carvePatterns());
   defs.insertAdjacentHTML('beforeend', `
   <radialGradient id="lamp" cx="50%" cy="46%" r="75%">
     <stop offset="0" stop-color="#fff4cf"/><stop offset=".35" stop-color="#fbdc92"/>
